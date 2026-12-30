@@ -1,0 +1,27 @@
+/**
+ * Harita alanı: tuval, işaretçi ipuçları ve zaman şeridi görünümü.
+ */
+
+.map-canvas {
+	display: block;
+	background: #ffffff;
+	cursor: grab;
+	touch-action: none;
+}
+
+.map-canvas:active {
+	cursor: grabbing;
+}
+
+/* ------------------------------------------------------------------ zaman şeridi */
+
+.timeline-slider__track:focus-visible {
+	outline: 2px solid var(--color-accent-light);
+	outline-offset: -2px;
+}
+
+/* ------------------------------------------------------------------ çekmece sayfaları */
+
+.drawer .panel {
+	min-height: 100%;
+}

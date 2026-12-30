@@ -1,0 +1,3372 @@
+[
+ {
+  "key": "selimiye-camii",
+  "name": "Selimiye Camii",
+  "district": "lefkosa",
+  "category": "cami",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": 1820,
+  "builtTo": null,
+  "wikiTitle": "Selimiye Camii (Lefkoşa)",
+  "aliases": [
+   "Selimiye Camii Lefkoşa",
+   "Ayasofya Camii Lefkoşa"
+  ],
+  "focus": "Caminin tarihî adı (Ayasofya), Osmanlı döneminde Lefkoşa'nın ana camisi olarak yapılan yeni cami hâlindeki yapı, 1894 depreminde yıkılıp yeniden inşa edilmesi, 1967-1971 arası restorasyonu.",
+  "kind": "site"
+ },
+ {
+  "key": "buyuk-han",
+  "name": "Büyük Han",
+  "district": "lefkosa",
+  "category": "han",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": 1550,
+  "builtTo": null,
+  "wikiTitle": "Büyük Han",
+  "aliases": [
+   "Büyük Han Lefkoşa"
+  ],
+  "focus": "Kervansaray tipi avlusu, üzerindeki odaları, Lefkoşa tarihî çarşısındaki konumu, Osmanlı döneminde kervan yolcularının konaklama ve ticaret merkezi olarak kullanılması.",
+  "kind": "site"
+ },
+ {
+  "key": "kumarcilar-hani",
+  "name": "Kumarcılar Hanı",
+  "district": "lefkosa",
+  "category": "han",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": 1580,
+  "builtTo": null,
+  "wikiTitle": "Kumarcılar Hanı",
+  "aliases": [
+   "Kumarcılar Hanı Lefkoşa",
+   "Asmaaltı Hanı"
+  ],
+  "focus": "Asmaaltı Meydanı'ndaki konumu, adının ticaretle (kuma, baharat) ilişkisi, avlu ve üst kat düzeni.",
+  "kind": "site"
+ },
+ {
+  "key": "asmaalti-meydani",
+  "name": "Asmaaltı Meydanı",
+  "district": "lefkosa",
+  "category": "cari",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": 1600,
+  "builtTo": null,
+  "wikiTitle": "Asmaaltı Meydanı",
+  "aliases": [
+   "Asmaaltı Meydanı Lefkoşa"
+  ],
+  "focus": "Lefkoşa tarihî çarşısının merkezindeki meydan, çevresindeki hanlar, kervan yolu üzerindeki konumu, günümüzdeki kullanımı.",
+  "kind": "site"
+ },
+ {
+  "key": "bedesten",
+  "name": "Bedesten",
+  "district": "lefkosa",
+  "category": "cari",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": 1571,
+  "builtTo": null,
+  "wikiTitle": "Bedesten (Lefkoşa)",
+  "aliases": [
+   "Bedesten Lefkoşa",
+   "Sarayönü Bedesten"
+  ],
+  "focus": "Kapalı çarşı tipindeki bedesten, Lefkoşa'nın Osmanlı dönemi ticaret merkezi, günümüzde hangi dükkânlarla yaşadığı.",
+  "kind": "site"
+ },
+ {
+  "key": "sarayonu",
+  "name": "Sarayönü",
+  "district": "lefkosa",
+  "category": "cari",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": 1571,
+  "builtTo": null,
+  "wikiTitle": "Sarayönü",
+  "aliases": [
+   "Sarayönü Lefkoşa"
+  ],
+  "focus": "Sarayönü Çarşısı'nın Osmanlı dönemi kervan yolu üzerindeki konumu, zanaatkârlar ve dükkân kültürü.",
+  "kind": "site"
+ },
+ {
+  "key": "baraka-koprusu",
+  "name": "Baraka Köprüsü (Köprübaşı)",
+  "district": "lefkosa",
+  "category": "cari",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": 1800,
+  "builtTo": null,
+  "wikiTitle": "Baraka Köprüsü",
+  "aliases": [
+   "Köprübaşı Lefkoşa",
+   "Baraka Köprüsü Lefkoşa"
+  ],
+  "focus": "Köprübaşı'nın tarihî adı, üzerindeki barakaların (dükkânların) geleneksel ticaret düzeni, nehir üzerindeki köprü.",
+  "kind": "site"
+ },
+ {
+  "key": "haydarpasa-camii",
+  "name": "Haydarpaşa Camii",
+  "district": "lefkosa",
+  "category": "cami",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": 1820,
+  "builtTo": null,
+  "wikiTitle": "Haydarpaşa Camii",
+  "aliases": [
+   "Haydarpaşa Camii Lefkoşa"
+  ],
+  "focus": "1820'de yapılan caminin adının sadrazam Haydar Paşa'dan gelmesi, kesme taş ve kubbe mimarisi, 1950'lerdeki onarımı.",
+  "kind": "site"
+ },
+ {
+  "key": "arabahce-camii",
+  "name": "Arabahçe Camii",
+  "district": "lefkosa",
+  "category": "cami",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": 1785,
+  "builtTo": null,
+  "wikiTitle": "Arabahçe Camii",
+  "aliases": [
+   "Veffalılar Camii",
+   "Arabahçe Camii Lefkoşa"
+  ],
+  "focus": "Tarihsel adıyla Veffalılar Camii, 1785 tarihli yapının Lefkoşa'daki en eski camilerden biri olması, adının Arap bahçesi anlamına gelmesi.",
+  "kind": "site"
+ },
+ {
+  "key": "kibris-bayrakli-camii",
+  "name": "Kıbrıs Bayraklı Camii",
+  "district": "lefkosa",
+  "category": "cami",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": 1851,
+  "builtTo": null,
+  "wikiTitle": "Kıbrıs Bayraklı Camii",
+  "aliases": [
+   "Bayraklı Camii Lefkoşa",
+   "Kıbrıs Bayraklı Camii"
+  ],
+  "focus": "1851-1853 yıllarında İngiliz sömürge döneminin ilk yıllarında yaptırılan cami, adının 'Kıbrıs Bayrağı' motifinden gelmesi, İngiliz dönemi mimarisi.",
+  "kind": "site"
+ },
+ {
+  "key": "fatih-camii",
+  "name": "Fatih Camii (Emekkiler Camii)",
+  "district": "lefkosa",
+  "category": "cami",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": 1580,
+  "builtTo": null,
+  "wikiTitle": "Fatih Camii (Lefkoşa)",
+  "aliases": [
+   "Emekkiler Camii",
+   "Fatih Camii Lefkoşa"
+  ],
+  "focus": "Emekkiler mahallesindeki cami, Fatih Sultan adına yaptırılması, 1580 tarihli yapı ve sonraki onarımları.",
+  "kind": "site"
+ },
+ {
+  "key": "yeni-cami",
+  "name": "Yeni Cami",
+  "district": "lefkosa",
+  "category": "cami",
+  "eraSlug": "cografya-antalya",
+  "builtFrom": 1954,
+  "builtTo": 1960,
+  "wikiTitle": "Yeni Cami (Lefkoşa)",
+  "aliases": [
+   "Yeni Cami Lefkoşa"
+  ],
+  "focus": "1954-1960 yıllarında inşa edilen modern cami, 1960'larda Kıbrıs Türklerinin kendi mimari kimliğini kurma çabası, şehre yeni bir simge.",
+  "kind": "site"
+ },
+ {
+  "key": "kurtulus-savasi-muzesi",
+  "name": "Kurtuluş Savaşı Müzesi ve Şehitlik",
+  "district": "lefkosa",
+  "category": "muze",
+  "eraSlug": "cografya-antalya",
+  "builtFrom": 1956,
+  "builtTo": null,
+  "wikiTitle": "Kurtuluş Savaşı Müzesi",
+  "aliases": [
+   "Kurtuluş Savaşı Müzesi ve Şehitlik Lefkoşa",
+   "Kurtuluş Savaşı Müzesi"
+  ],
+  "focus": "1950'lerde yükselen Kıbrıs Türk Mücadelesi hareketinin anısına kurulan müze-şehitlik alanı, müzedeki nesneler ve anma törenleri.",
+  "kind": "site"
+ },
+ {
+  "key": "kibris-sehitlikleri",
+  "name": "Kıbrıs Şehitlikleri",
+  "district": "lefkosa",
+  "category": "cari",
+  "eraSlug": "cografya-antalya",
+  "builtFrom": 1956,
+  "builtTo": null,
+  "wikiTitle": "Kıbrıs Şehitlikleri",
+  "aliases": [
+   "Lefkoşa Şehitliği",
+   "Kıbrıs Şehitlikleri Lefkoşa"
+  ],
+  "focus": "1956'da düzenlenen şehitlik, Atatürk anıtı ve 1960'tan sonra Kıbrıs'ta hayatını kaybedenler için yapılan anma alanı.",
+  "kind": "site"
+ },
+ {
+  "key": "burhan-nalbentoglu-evi",
+  "name": "Dr. Burhan Nalbantoğlu Evi",
+  "district": "lefkosa",
+  "category": "ev",
+  "eraSlug": "cografya-antalya",
+  "builtFrom": 1930,
+  "builtTo": null,
+  "wikiTitle": "Dr. Burhan Nalbantoğlu Evi",
+  "aliases": [
+   "Burhan Nalbantoğlu Evi Lefkoşa"
+  ],
+  "focus": "Kıbrıs Türklerinin örgütlenme sürecinin önemli isimlerinden Dr. Burhan Nalbantoğlu'nun evi, evin toplantı ve çalışma mekânı olarak kullanılması.",
+  "kind": "site"
+ },
+ {
+  "key": "fazil-kucuk-evi",
+  "name": "Dr. Fazıl Küçük Evi",
+  "district": "lefkosa",
+  "category": "ev",
+  "eraSlug": "bolunme-1974",
+  "builtFrom": 1960,
+  "builtTo": null,
+  "wikiTitle": "Dr. Fazıl Küçük Evi",
+  "aliases": [
+   "Fazıl Küçük Evi Lefkoşa"
+  ],
+  "focus": "Kıbrıs Türklerinin siyasi hayatında belirleyici rol oynayan Dr. Fazıl Küçük'ün evi ve sonraki yıllardaki müze hâline gelişi.",
+  "kind": "site"
+ },
+ {
+  "key": "aslanli-han",
+  "name": "Aslanlı Han",
+  "district": "lefkosa",
+  "category": "han",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": 1900,
+  "builtTo": null,
+  "wikiTitle": "Aslanlı Han",
+  "aliases": [
+   "Aslanlı Han Lefkoşa"
+  ],
+  "focus": "Lefkoşa'da konaklama ve ticaret için kullanılan han, adının sahibi Aslanlı'dan gelmesi, İngiliz dönemi sonrası kullanımı.",
+  "kind": "site"
+ },
+ {
+  "key": "taksim-meydani",
+  "name": "Taksim Meydanı",
+  "district": "lefkosa",
+  "category": "cari",
+  "eraSlug": "cografya-antalya",
+  "builtFrom": 1950,
+  "builtTo": null,
+  "wikiTitle": "Taksim Meydanı",
+  "aliases": [
+   "Taksim Meydanı Lefkoşa"
+  ],
+  "focus": "1950'lerde Lefkoşa'da oluşturulan meydan, şehrin modern merkezi olarak düzenlenmesi, çevresindeki kamu yapıları.",
+  "kind": "site"
+ },
+ {
+  "key": "lefkosa-kalesi",
+  "name": "Lefkoşa Kalesi",
+  "district": "lefkosa",
+  "category": "kale",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": 1571,
+  "builtTo": null,
+  "wikiTitle": "Lefkoşa Kalesi",
+  "aliases": [
+   "Kıbrıs Kalesi",
+   "Lefkoşa Kalesi"
+  ],
+  "focus": "1571'de Osmanlı'ya geçişten sonra güçlendirilen kale, Venedik dönemi surları, sonradan yapılan burç ve tabya katmanları.",
+  "kind": "site"
+ },
+ {
+  "key": "kibris-turk-maarif-vakfi",
+  "name": "Kıbrıs Türk Maarif Vakfı",
+  "district": "lefkosa",
+  "category": "diger",
+  "eraSlug": "cografya-antalya",
+  "builtFrom": 1950,
+  "builtTo": null,
+  "wikiTitle": "Kıbrıs Türk Maarif Vakfı",
+  "aliases": [
+   "Kıbrıs Türk Maarif Vakfı Lefkoşa",
+   "Türk Maarif Vakfı"
+  ],
+  "focus": "Kıbrıs Türklerinin eğitim vakfı, kuruluş amacı, okul ve öğretmen yetiştirme çalışmaları, merkezi binası.",
+  "kind": "site"
+ },
+ {
+  "key": "burhan-nalbentoglu-kutuphanesi",
+  "name": "Dr. Burhan Nalbantoğlu Kütüphanesi",
+  "district": "lefkosa",
+  "category": "diger",
+  "eraSlug": "cografya-antalya",
+  "builtFrom": 1930,
+  "builtTo": null,
+  "wikiTitle": "Dr. Burhan Nalbantoğlu Kütüphanesi",
+  "aliases": [
+   "Burhan Nalbantoğlu Kütüphanesi Lefkoşa"
+  ],
+  "focus": "Kütüphanenin kuruluş amacı, Kıbrıs Türklerinin sözlü ve yazılı kültürünü derleme çalışmaları, bugünkü konumu.",
+  "kind": "site"
+ },
+ {
+  "key": "ortakoy-koyu",
+  "name": "Ortaköy",
+  "district": "lefkosa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Ortaköy, Lefkoşa",
+  "aliases": [
+   "Ortaköy Lefkoşa",
+   "Ortaköy Kıbrıs"
+  ],
+  "focus": "Lefkoşa'ya bağlı Türk köyü, köydeki cami, okul ve geleneksel konut düzeni, tarımsal geçmiş.",
+  "kind": "site"
+ },
+ {
+  "key": "girne-kalesi",
+  "name": "Girne Kalesi ve Saray Müzesi",
+  "district": "girne",
+  "category": "kale",
+  "eraSlug": "osmanli-oncesi",
+  "builtFrom": 1100,
+  "builtTo": null,
+  "wikiTitle": "Girne Kalesi",
+  "aliases": [
+   "Girne Kalesi",
+   "Keryneia Kalesi"
+  ],
+  "focus": "Farklı çağların üst üste binmesiyle oluşan kale, Bizans surlarından Osmanlı burçlarına geçiş, limanın savunulmasındaki rolü, saray müzesi.",
+  "kind": "site"
+ },
+ {
+  "key": "girne-tekke",
+  "name": "Girne Tekke (Mevlevî Tekkesi)",
+  "district": "girne",
+  "category": "tekke",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": 1600,
+  "builtTo": null,
+  "wikiTitle": "Girne Tekke",
+  "aliases": [
+   "Girne Tekkesi",
+   "Girne Mevlevî Tekkesi"
+  ],
+  "focus": "Mevlevî geleneğinin Kıbrıs'taki temsilcisi, semahhane ve dervan odaları, musiki geleneğiyle ilişkisi, 1950'lerdeki onarımı.",
+  "kind": "site"
+ },
+ {
+  "key": "girne-ataturk-evi",
+  "name": "Atatürk Evi (Girne)",
+  "district": "girne",
+  "category": "ev",
+  "eraSlug": "ingiliz-donem-2",
+  "builtFrom": 1937,
+  "builtTo": null,
+  "wikiTitle": "Atatürk Evi (Girne)",
+  "aliases": [
+   "Atatürk Evi Girne",
+   "Girne Atatürk Evi"
+  ],
+  "focus": "Atatürk'ün 1937'deki Kıbrıs ziyaretinde kaldığı ev, evin bugün müze olarak kullanılması.",
+  "kind": "site"
+ },
+ {
+  "key": "girne-eski-limani",
+  "name": "Eski Saray Limanı",
+  "district": "girne",
+  "category": "diger",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": 1900,
+  "builtTo": null,
+  "wikiTitle": "Girne Limanı",
+  "aliases": [
+   "Eski Saray Limanı Girne",
+   "Girne Limanı"
+  ],
+  "focus": "Kale önündeki tarihî liman, Osmanlı ve İngiliz dönemlerindeki ticaret, günümüzdeki turistik ve balıkçılık kullanımı.",
+  "kind": "site"
+ },
+ {
+  "key": "alsancak-limani",
+  "name": "Alsancak Limanı",
+  "district": "girne",
+  "category": "diger",
+  "eraSlug": "ingiliz-donem-2",
+  "builtFrom": 1946,
+  "builtTo": null,
+  "wikiTitle": "Alsancak Limanı",
+  "aliases": [
+   "Alsancak Limanı Girne"
+  ],
+  "focus": "1940'larda Girne'nin yeni limanı olarak yapılan, tarım ve ihracat yüklerinin taşındığı liman, İngiliz dönemi limancılık yatırımları.",
+  "kind": "site"
+ },
+ {
+  "key": "girne-dunya-haritasi",
+  "name": "Dünya Haritası Müzesi",
+  "district": "girne",
+  "category": "muze",
+  "eraSlug": "ingiliz-donem-2",
+  "builtFrom": 1930,
+  "builtTo": null,
+  "wikiTitle": "Dünya Haritası Müzesi",
+  "aliases": [
+   "Girne Dünya Haritası Müzesi",
+   "Dünya Haritası"
+  ],
+  "focus": "1930'larda Girne'de hazırlanan dünya haritasının sergilendiği vakıf yapısı, haritanın hazırlanış amacı ve eğitim değeri.",
+  "kind": "site"
+ },
+ {
+  "key": "benli-evi",
+  "name": "Benli Evi",
+  "district": "girne",
+  "category": "ev",
+  "eraSlug": "ingiliz-donem-2",
+  "builtFrom": 1930,
+  "builtTo": null,
+  "wikiTitle": "Benli Evi",
+  "aliases": [
+   "Benli Evi Girne"
+  ],
+  "focus": "Girne merkezinde vakıf eliyle restore edilen konut, geleneksel Girne evi mimarisi ve iç mekân düzeni.",
+  "kind": "site"
+ },
+ {
+  "key": "girne-hamami",
+  "name": "Girne Hamamı",
+  "district": "girne",
+  "category": "diger",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": 1600,
+  "builtTo": null,
+  "wikiTitle": "Girne Hamamı",
+  "aliases": [
+   "Vakıf Hamamı Girne",
+   "Girne Hamamı"
+  ],
+  "focus": "Osmanlı dönemi hamamı, kubbeli soğunluk ve sekileri, şehrin su düzeni içindeki yeri, restorasyon çalışmaları.",
+  "kind": "site"
+ },
+ {
+  "key": "ciftlik-evleri-girne",
+  "name": "Çiftlik Evleri (Girne)",
+  "district": "girne",
+  "category": "koy",
+  "eraSlug": "cografya-antalya",
+  "builtFrom": 1947,
+  "builtTo": null,
+  "wikiTitle": "Çiftlik Evleri",
+  "aliases": [
+   "Girne Çiftlik Evleri",
+   "Çiftlik Evleri Girne"
+  ],
+  "focus": "1947'de planlanarak inşa edilen 'Yeni Doğu' tipi toplu konut yerleşimi, Türk köy mimarisinin modernleşmesi ve bugünkü kullanımı.",
+  "kind": "site"
+ },
+ {
+  "key": "girne-turk-spor-kulubu",
+  "name": "Kıbrıs Türk Spor Kulübü",
+  "district": "girne",
+  "category": "diger",
+  "eraSlug": "cografya-antalya",
+  "builtFrom": 1950,
+  "builtTo": null,
+  "wikiTitle": "Kıbrıs Türk Spor Kulübü",
+  "aliases": [
+   "Girne Türk Spor Kulübü",
+   "Türk Spor Kulübü Girne"
+  ],
+  "focus": "Kıbrıs Türklerinin sporla örgütlenmesi, kulübün kuruluş amacı, stadyum ve tesis yapıları, milli takımlar.",
+  "kind": "site"
+ },
+ {
+  "key": "girne-kordonu",
+  "name": "Girne Kordon Boyu",
+  "district": "girne",
+  "category": "diger",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": 1900,
+  "builtTo": null,
+  "wikiTitle": "Girne Kordon",
+  "aliases": [
+   "Girne Kordon Boyu",
+   "Girne sahili"
+  ],
+  "focus": "Kale karşısındaki liman sahilinin gelişimi, İngiliz dönemi ve sonrasında kıyı düzenlemesi, günümüzdeki kullanımı.",
+  "kind": "site"
+ },
+ {
+  "key": "hala-sultan-tekke",
+  "name": "Hala Sultan Tekke",
+  "district": "larnaka",
+  "category": "tekke",
+  "eraSlug": "cografya-antalya",
+  "builtFrom": 1969,
+  "builtTo": 1971,
+  "wikiTitle": "Hala Sultan Tekke",
+  "aliases": [
+   "Hala Sultan Tekkesi",
+   "Hala Sultan Tekke Larnaka"
+  ],
+  "focus": "Larnaka Tuz Gölü kıyısındaki külliye, 1969-1971 inşası, adının Hala Sultan (Hz. Ümmü Seleme) ile ilişkisi, Hac ibadetinin merkezi olması.",
+  "kind": "site"
+ },
+ {
+  "key": "larnaka-tuz-golu",
+  "name": "Larnaka Tuz Gölü",
+  "district": "larnaka",
+  "category": "dogal",
+  "eraSlug": "gunumuz",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Larnaka Tuz Gölü",
+  "aliases": [
+   "Tuz Gölü Larnaka"
+  ],
+  "focus": "Gölün ekolojisi, göçmen kuşlar, geleneksel balıkçılık, yöresel yemek ve halk anlatılarındaki yeri.",
+  "kind": "site"
+ },
+ {
+  "key": "palmatiye",
+  "name": "Palmatiye",
+  "district": "larnaka",
+  "category": "diger",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": 1600,
+  "builtTo": null,
+  "wikiTitle": "Palmatiye",
+  "aliases": [
+   "Palmatiye Larnaka",
+   "Akrotiri"
+  ],
+  "focus": "Larnaka'nın tuz gölü kıyısındaki balıkçı yerleşimi, adının hurma ağaçlarından gelmesi, geleneksel balıkçılık ve yöresel mutfak.",
+  "kind": "site"
+ },
+ {
+  "key": "larnaka-kordonu",
+  "name": "Larnaka Kordon Boyu",
+  "district": "larnaka",
+  "category": "diger",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": 1900,
+  "builtTo": null,
+  "wikiTitle": "Larnaka Kordon",
+  "aliases": [
+   "Larnaka Kordon Boyu"
+  ],
+  "focus": "Larnaka limanının kıyı düzenlemesi, kordonun gelişimi ve Türk kesimindeki yaşam.",
+  "kind": "site"
+ },
+ {
+  "key": "buyuk-hamam-larnaka",
+  "name": "Büyük Hamam (Larnaka)",
+  "district": "larnaka",
+  "category": "diger",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": 1580,
+  "builtTo": null,
+  "wikiTitle": "Büyük Hamam (Larnaka)",
+  "aliases": [
+   "Larnaka Büyük Hamam",
+   "Vakıf Hamamı Larnaka"
+  ],
+  "focus": "Larnaka'daki Osmanlı dönemi hamamı, yapı sistemi ve şehrin su altyapısındaki yeri.",
+  "kind": "site"
+ },
+ {
+  "key": "salamis-antik-kenti",
+  "name": "Salamis (Mağusa) Antik Kenti",
+  "district": "magusa",
+  "category": "antik-kent",
+  "eraSlug": "osmanli-oncesi",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Salamis, Kıbrıs",
+  "aliases": [
+   "Salamis Antik Kenti",
+   "Salamis"
+  ],
+  "focus": "Mağusa'nın yakınındaki antik kent, Roma dönemi tiyatrosu ve hamamları, Akdeniz uygarlıkları arasındaki geçiş, Türk dönemindeki kullanımı.",
+  "kind": "site"
+ },
+ {
+  "key": "magusa-sancak-kalesi",
+  "name": "Mağusa Sanjak Kalesi",
+  "district": "magusa",
+  "category": "kale",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": 1580,
+  "builtTo": null,
+  "wikiTitle": "Mağusa Kalesi",
+  "aliases": [
+   "Mağusa Sanjak Kalesi",
+   "Othello Kalesi",
+   "Kümral Kalesi"
+  ],
+  "focus": "Lala Mustafa Paşa Camii'nin bulunduğu külliye içindeki sanca kalesi, 1571 sonrası Osmanlı garnizonu, adının 'Kümral' anlamına gelmesi.",
+  "kind": "site"
+ },
+ {
+  "key": "gulnur-camii",
+  "name": "Gülnur Camii",
+  "district": "magusa",
+  "category": "cami",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": 1820,
+  "builtTo": null,
+  "wikiTitle": "Gülnur Camii",
+  "aliases": [
+   "Gülnur Camii Mağusa",
+   "Mağusa Gülnur Camii"
+  ],
+  "focus": "Mağusa merkezindeki cami, adının 'gül nuru' anlamına gelmesi, Osmanlı dönemi camileri arasındaki yeri.",
+  "kind": "site"
+ },
+ {
+  "key": "namik-kemal-lisesi",
+  "name": "Namık Kemal Lisesi (Mağusa)",
+  "district": "magusa",
+  "category": "mektep",
+  "eraSlug": "cografya-antalya",
+  "builtFrom": 1950,
+  "builtTo": null,
+  "wikiTitle": "Mağusa Türk Maarif Vakfı Namık Kemal Lisesi",
+  "aliases": [
+   "Namık Kemal Lisesi Mağusa",
+   "Mağusa Namık Kemal Lisesi"
+  ],
+  "focus": "Mağusa'da Türk Maarif Vakfı tarafından kurulan lise, adını Namık Kemal'den alması, Türk eğitim sistemindeki yeri ve mezunları.",
+  "kind": "site"
+ },
+ {
+  "key": "magusa-turk-kultur-merkezi",
+  "name": "Mağusa Türk Kültür Merkezi",
+  "district": "magusa",
+  "category": "diger",
+  "eraSlug": "gunumuz",
+  "builtFrom": 2000,
+  "builtTo": null,
+  "wikiTitle": "Mağusa Türk Kültür Merkezi",
+  "aliases": [
+   "Mağusa Türk Kültür Merkezi"
+  ],
+  "focus": "Mağusa'da kültür etkinliklerine, sergilere ve müzik programlarına ev sahipliği yapan kurum, bölgedeki kültürel yaşamın merkezi.",
+  "kind": "site"
+ },
+ {
+  "key": "magusa-turk-spor-kulubu",
+  "name": "Mağusa Türk Spor Kulübü",
+  "district": "magusa",
+  "category": "diger",
+  "eraSlug": "cografya-antalya",
+  "builtFrom": 1950,
+  "builtTo": null,
+  "wikiTitle": "Mağusa Türk Spor Kulübü",
+  "aliases": [
+   "Mağusa Türk Spor Kulübü"
+  ],
+  "focus": "Mağusa'da kurulan spor kulübü, bölgenin spor geleneği ve stadyum yapıları.",
+  "kind": "site"
+ },
+ {
+  "key": "tatlisu-koyu",
+  "name": "Tatlısu",
+  "district": "magusa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Tatlısu, Mağusa",
+  "aliases": [
+   "Tatlısu Mağusa",
+   "Tatlısu Kıbrıs"
+  ],
+  "focus": "Mağusa'ya bağlı kıyı köyü, adının tatlı su kaynaklarıyla ilişkisi, köydeki cami ve geleneksel konut düzeni.",
+  "kind": "site"
+ },
+ {
+  "key": "lefke-sarayi",
+  "name": "Lefke Sarayı",
+  "district": "lefke",
+  "category": "saray",
+  "eraSlug": "osmanli-oncesi",
+  "builtFrom": 1492,
+  "builtTo": null,
+  "wikiTitle": "Lefke Sarayı",
+  "aliases": [
+   "Lefke Sarayı Kıbrıs"
+  ],
+  "focus": "1492'de Venedikliler tarafından yaptırılan saray, sonraki dönemlerde kışla ve okul olarak kullanılması, Lefke yerleşiminin merkezi olması.",
+  "kind": "site"
+ },
+ {
+  "key": "hoca-mustafa-efendi-camii",
+  "name": "Hoca Mustafa Efendi Camii",
+  "district": "lefke",
+  "category": "cami",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": 1830,
+  "builtTo": null,
+  "wikiTitle": "Hoca Mustafa Efendi Camii",
+  "aliases": [
+   "Lefke Hoca Mustafa Efendi Camii"
+  ],
+  "focus": "Lefke merkezindeki cami, adını verdiği Hoca Mustafa Efendi ile Osmanlı âlim geleneğinin bağlantısı, 1890 depremindeki onarımı.",
+  "kind": "site"
+ },
+ {
+  "key": "taskin-değirmeni",
+  "name": "Taşkın Değirmeni",
+  "district": "lefke",
+  "category": "diger",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": 1750,
+  "builtTo": null,
+  "wikiTitle": "Taşkın Değirmeni",
+  "aliases": [
+   "Taşkın Değirmeni Kıbrıs",
+   "Değirmen Kıbrıs"
+  ],
+  "focus": "1750-1752'de yapılan değirmen, su gücüyle çalışan değirmenlerin Kıbrıs'taki örneklerinden biri, un sanayiinin geçmişi.",
+  "kind": "site"
+ },
+ {
+  "key": "lefke-turk-tarim-mektebi",
+  "name": "Lefke Türk Tarım Mektebi",
+  "district": "lefke",
+  "category": "mektep",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": 1890,
+  "builtTo": null,
+  "wikiTitle": "Lefke Türk Tarım Mektebi",
+  "aliases": [
+   "Lefke Türk Ziraat Mektebi",
+   "Lefke Türk Tarım Mektebi"
+  ],
+  "focus": "Lefke'de kurulan tarım eğitimi kurumu, Osmanlı döneminde ada tarımının modernleşmesi, bugünkü tarım okullarıyla ilişkisi.",
+  "kind": "site"
+ },
+ {
+  "key": "akdeniz-limani",
+  "name": "Akdeniz Limanı",
+  "district": "lefke",
+  "category": "diger",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": 1900,
+  "builtTo": null,
+  "wikiTitle": "Akdeniz, Lefke",
+  "aliases": [
+   "Akdeniz Limanı Kıbrıs",
+   "Yeniköy Limanı"
+  ],
+  "focus": "Lefke'nin kuzeyindeki kıyı yerleşimi ve limanı, ada kuzeyinin en az gelişmiş limanlarından birinin geleneksel balıkçılık ve deniz ulaşımı.",
+  "kind": "site"
+ },
+ {
+  "key": "iskele-carsi",
+  "name": "İskele Çarşısı",
+  "district": "iskele",
+  "category": "cari",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": 1900,
+  "builtTo": null,
+  "wikiTitle": "İskele, Kıbrıs",
+  "aliases": [
+   "İskele Çarşısı ve Liman",
+   "Atunun Çarşısı"
+  ],
+  "focus": "İskele'nin liman çarşısı, ada kuzeyinin en önemli balıkçılık ve deniz ticareti merkezi, çarşı geleneği.",
+  "kind": "site"
+ },
+ {
+  "key": "iskele-limani",
+  "name": "İskele Limanı",
+  "district": "iskele",
+  "category": "diger",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": 1900,
+  "builtTo": null,
+  "wikiTitle": "İskele Limanı",
+  "aliases": [
+   "İskele Limanı Kıbrıs"
+  ],
+  "focus": "İskele limanının gelişimi, ada kuzeyi deniz ticaretindeki yeri, balıkçılık kültürü.",
+  "kind": "site"
+ },
+ {
+  "key": "akova",
+  "name": "Akova",
+  "district": "iskele",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Akova, İskele",
+  "aliases": [
+   "Akova Kıbrıs",
+   "Akova İskele"
+  ],
+  "focus": "İskele'ye bağlı kuzey kıyı köyü, Türk kıyı yerleşimleri arasındaki yeri, köydeki cami ve geleneksel ev düzeni.",
+  "kind": "site"
+ },
+ {
+  "key": "kaleburnu",
+  "name": "Kaleburnu",
+  "district": "iskele",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Kaleburnu",
+  "aliases": [
+   "Kaleburnu Kıbrıs",
+   "Kaleburnu İskele"
+  ],
+  "focus": "Karpaşa yarımadasının kuzey ucundaki balıkçı köyü, Rumca adının Kalo Burnu anlamına gelmesi, Türk kıyı kültürü.",
+  "kind": "site"
+ },
+ {
+  "key": "maras-erenkoy",
+  "name": "Maraş / Erenköy Yeniden Yerleştirme Köyü",
+  "district": "iskele",
+  "category": "koy",
+  "eraSlug": "bolunme-1974",
+  "builtFrom": 1975,
+  "builtTo": null,
+  "wikiTitle": "Maraş, Kıbrıs",
+  "aliases": [
+   "Erenköy Kıbrıs",
+   "Maraş Erenköy"
+  ],
+  "focus": "1974 sonrası Maraş'tan İskele'ye taşınan Türk köyünün yeniden yerleştirilmesi, yeni köyün kuruluşu ve geleneksel mimarisinin sürdürülmesi.",
+  "kind": "site"
+ },
+ {
+  "key": "bogazici",
+  "name": "Boğaziçi",
+  "district": "iskele",
+  "category": "diger",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": 1900,
+  "builtTo": null,
+  "wikiTitle": "Boğaziçi, Kıbrıs",
+  "aliases": [
+   "Boğaziçi İskele",
+   "Boğaziçi Kıbrıs"
+  ],
+  "focus": "Boğaziçi koyu ve kıyı yerleşimleri, Maraş bölgesinin yeniden yerleştirme sonrası yeni düzeni.",
+  "kind": "site"
+ },
+ {
+  "key": "ciglik-sarniclari",
+  "name": "Çiğlik Sarnıçları",
+  "district": "iskele",
+  "category": "diger",
+  "eraSlug": "bolunme-1974",
+  "builtFrom": 1974,
+  "builtTo": null,
+  "wikiTitle": "Çiğlik Sarnıçları",
+  "aliases": [
+   "Çiğlik Sarnıçları İskele"
+  ],
+  "focus": "1974'te terk edilen yerleşimde kullanılan su sarnıçları, mimari hafıza ve geçmişe dönük ziyaret alanı.",
+  "kind": "site"
+ },
+ {
+  "key": "turkmeneli",
+  "name": "Türkmeneli (Mehmetçik)",
+  "district": "iskele",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": 1600,
+  "builtTo": null,
+  "wikiTitle": "Türkmeneli",
+  "aliases": [
+   "Mehmetçik",
+   "Türkmeneli Kıbrıs"
+  ],
+  "focus": "Ada kuzeyindeki Türkmen ağırlıklı köy, adının Türkmen göçüyle ilişkisi, 1974 sonrası nüfus değişimi, yöresel müzik geleneği.",
+  "kind": "site"
+ },
+ {
+  "key": "yeni-dogu-turk-evleri",
+  "name": "Yeni Doğu Türk Evleri",
+  "district": "mesul",
+  "category": "koy",
+  "eraSlug": "cografya-antalya",
+  "builtFrom": 1950,
+  "builtTo": null,
+  "wikiTitle": "Yeni Doğu",
+  "aliases": [
+   "Yeni Doğu Türk Evleri",
+   "Yeni Doğu Yerleşimi"
+  ],
+  "focus": "1950'lerde planlanan modern Türk köy yapı tipi, ada geneline etkisi, köy yaşamının ve sosyal düzenin yeniden kurulması.",
+  "kind": "site"
+ },
+ {
+  "key": "kibris-turk-spor-kulubu-lefkosa",
+  "name": "Lefkoşa Türk Spor Kulübü",
+  "district": "lefkosa",
+  "category": "diger",
+  "eraSlug": "cografya-antalya",
+  "builtFrom": 1950,
+  "builtTo": null,
+  "wikiTitle": "Lefkoşa Türk Spor Kulübü",
+  "aliases": [
+   "Lefkoşa Türk Spor Kulübü"
+  ],
+  "focus": "Lefkoşa'daki Türk spor kulübü, şehrin spor altyapısı ve gençlerin örgütlenmesindeki rolü.",
+  "kind": "site"
+ },
+ {
+  "key": "lefkosa-belediyesi",
+  "name": "Lefkoşa Türk Belediyesi",
+  "district": "lefkosa",
+  "category": "diger",
+  "eraSlug": "bolunme-1974",
+  "builtFrom": 1960,
+  "builtTo": null,
+  "wikiTitle": "Lefkoşa Belediyesi",
+  "aliases": [
+   "Lefkoşa Türk Belediyesi",
+   "Lefkoşa Belediye Binası"
+  ],
+  "focus": "Kıbrıs Türklerinin yönetim birimi olarak kurduğu belediye, 1960 sonrası yerel yönetim düzeni, şehrin imar ve düzenleme çalışmaları.",
+  "kind": "site"
+ },
+ {
+  "key": "kibris-is-bankasi-lefkosa",
+  "name": "Lefkoşa Şehir Merkezi",
+  "district": "lefkosa",
+  "category": "diger",
+  "eraSlug": "cografya-antalya",
+  "builtFrom": 1950,
+  "builtTo": null,
+  "wikiTitle": "Lefkoşa Şehir Merkezi",
+  "aliases": [],
+  "focus": "1950'lerde Lefkoşa'da kurulan modern şehir merkezi, savaş sonrası kentin imar düzenindeki yeri.",
+  "kind": "site"
+ },
+ {
+  "key": "baf-pazari",
+  "name": "Baf Pazaryeri",
+  "district": "mesul",
+  "category": "cari",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": 1900,
+  "builtTo": null,
+  "wikiTitle": "Baf",
+  "aliases": [
+   "Baf pazaryeri",
+   "Baf Kıbrıs"
+  ],
+  "focus": "Baf bölgesinin haftalık pazaryeri, güneydeki Türk topluluklarının ticaret ve sosyal düzeni, pazarlık gelenekleri.",
+  "kind": "site"
+ },
+ {
+  "key": "karpaz-manastir-okulu",
+  "name": "Karpaz Manastır Okulu",
+  "district": "iskele",
+  "category": "mektep",
+  "eraSlug": "ingiliz-donem-2",
+  "builtFrom": 1930,
+  "builtTo": null,
+  "wikiTitle": "Karpaz Manastır",
+  "aliases": [
+   "Karpaz Manastırı",
+   "Karpaz Apostolos Andreas Manastırı"
+  ],
+  "focus": "Karpaz yarımadasındaki manastır ve çevresindeki okul, ada kuzeyinde manastırın eğitim ve kültür alanındaki işlevi.",
+  "kind": "site"
+ },
+ {
+  "key": "dipharkaz-milli-parki",
+  "name": "Dipkarpaz Millî Parkı",
+  "district": "iskele",
+  "category": "dogal",
+  "eraSlug": "gunumuz",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Dipkarpaz Millî Parkı",
+  "aliases": [
+   "Dipkarpaz Milli Parkı"
+  ],
+  "focus": "Karpaz yarımadasındaki milli park, ada kuzeyinin doğal mirası, yürüyüş rotaları ve geleneksel köy hayatı.",
+  "kind": "site"
+ },
+ {
+  "key": "akincilar",
+  "name": "Akıncılar",
+  "district": "lefkosa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Akıncılar, Kıbrıs",
+  "aliases": [
+   "Lurucina"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "alaykoy",
+  "name": "Alayköy",
+  "district": "lefkosa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Alayköy",
+  "aliases": [
+   "Yerolakko"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "balikesir",
+  "name": "Balıkesir",
+  "district": "lefkosa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Balıkesir (köy)",
+  "aliases": [
+   "Balikitre"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "beykoy",
+  "name": "Beyköy",
+  "district": "lefkosa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Beyköy, Kıbrıs",
+  "aliases": [
+   "Beyköy"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "cihangir-abohor",
+  "name": "Cihangir - Abohor",
+  "district": "lefkosa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Cihangir, Kıbrıs",
+  "aliases": [],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "cukurova",
+  "name": "Çukurova",
+  "district": "lefkosa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Çukurova, Kıbrıs",
+  "aliases": [
+   "Kuru Manastır"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "degirmenlik",
+  "name": "Değirmenlik",
+  "district": "lefkosa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Değirmenlik",
+  "aliases": [
+   "Kitrea"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "demirhan",
+  "name": "Demirhan",
+  "district": "lefkosa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Demirhan, Kıbrıs",
+  "aliases": [
+   "Tirfon"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "dilekkaya",
+  "name": "Dilekkaya",
+  "district": "lefkosa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Dilekkaya, Lefkoşa",
+  "aliases": [
+   "Aya"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "duzova",
+  "name": "Düzova",
+  "district": "lefkosa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Düzova, Lefkoşa",
+  "aliases": [
+   "Eksomedoş"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "erdemli",
+  "name": "Erdemli",
+  "district": "lefkosa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Erdemli, Kıbrıs",
+  "aliases": [
+   "Tremeşe"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "gayretkoy",
+  "name": "Gayretköy",
+  "district": "lefkosa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Gayretköy",
+  "aliases": [
+   "Avlona"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "gaziler",
+  "name": "Gaziler",
+  "district": "lefkosa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Gaziler, Kıbrıs",
+  "aliases": [
+   "Piroyi"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "gazikoy",
+  "name": "Gaziköy",
+  "district": "lefkosa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Gaziköy, Kıbrıs",
+  "aliases": [
+   "Afanya"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "gokhan",
+  "name": "Gökhan",
+  "district": "lefkosa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Gökhan (köy)",
+  "aliases": [
+   "Voni"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "gonyeli",
+  "name": "Gönyeli",
+  "district": "lefkosa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Gönyeli",
+  "aliases": [
+   "Gönyeli"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "gurpinar",
+  "name": "Gürpınar",
+  "district": "lefkosa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Gürpınar, Kıbrıs",
+  "aliases": [
+   "Aymarina"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "hamitkoy",
+  "name": "Hamitköy",
+  "district": "lefkosa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Hamitköy, Lefkoşa",
+  "aliases": [
+   "Mandırez"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "akdogan",
+  "name": "Akdoğan",
+  "district": "magusa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Akdoğan, Mağusa",
+  "aliases": [
+   "Lisi"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "alanici",
+  "name": "Alaniçi",
+  "district": "magusa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Alaniçi, Gazimağusa",
+  "aliases": [
+   "Piperisterona"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "aridami",
+  "name": "Arıdamı",
+  "district": "magusa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Arıdamı",
+  "aliases": [
+   "Artemi"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "aslankoy",
+  "name": "Aslanköy",
+  "district": "magusa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Aslanköy, Kıbrıs",
+  "aliases": [
+   "Angastina"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "atlilar",
+  "name": "Atlılar",
+  "district": "magusa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Atlılar, Mağusa",
+  "aliases": [
+   "Aloda"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "beyarmudu",
+  "name": "Beyarmudu",
+  "district": "magusa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Beyarmudu",
+  "aliases": [
+   "Pergama"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "baykal",
+  "name": "Baykal",
+  "district": "magusa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Baykal, Kıbrıs",
+  "aliases": [],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "camlica",
+  "name": "Çamlıca",
+  "district": "magusa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Çamlıca, Kıbrıs",
+  "aliases": [
+   "Küfez"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "canakkale",
+  "name": "Çanakkale",
+  "district": "magusa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Çanakkale, Mağusa",
+  "aliases": [],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "cayonu",
+  "name": "Çayönü",
+  "district": "magusa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Çayönü, Gazimağusa",
+  "aliases": [
+   "Kalopsida"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "cinarli",
+  "name": "Çınarlı",
+  "district": "magusa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Çınarlı, Kıbrıs",
+  "aliases": [
+   "Bladan"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "dortyol",
+  "name": "Dörtyol",
+  "district": "magusa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Dörtyol, Kıbrıs",
+  "aliases": [
+   "Prastyo"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "duzce",
+  "name": "Düzce",
+  "district": "magusa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Düzce, Kıbrıs",
+  "aliases": [
+   "Ahna"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "ergenekon",
+  "name": "Ergenekon",
+  "district": "magusa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Ergenekon, Kıbrıs",
+  "aliases": [
+   "Ayharida"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "gecitkale",
+  "name": "Geçitkale",
+  "district": "magusa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Geçitkale",
+  "aliases": [
+   "Lefkonuk"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "gonendere",
+  "name": "Gönendere",
+  "district": "magusa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Gönendere",
+  "aliases": [
+   "Gonedra"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "gornec",
+  "name": "Görneç",
+  "district": "magusa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Görneç",
+  "aliases": [
+   "Görneç"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "guvercinlik",
+  "name": "Güvercinlik",
+  "district": "magusa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Güvercinlik, Mağusa",
+  "aliases": [
+   "Aheridu"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "inonu",
+  "name": "İnönü",
+  "district": "magusa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "İnönü, Mağusa",
+  "aliases": [
+   "Sinde"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "korkuteli",
+  "name": "Korkuteli",
+  "district": "magusa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Korkuteli, Kıbrıs",
+  "aliases": [
+   "Gaydura"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "koprulu",
+  "name": "Köprülü",
+  "district": "magusa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Köprülü, Kıbrıs",
+  "aliases": [
+   "Kukla"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "kurudere",
+  "name": "Kurudere",
+  "district": "magusa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Kurudere, Kıbrıs",
+  "aliases": [
+   "Musulida"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "mallidag",
+  "name": "Mallıdağ",
+  "district": "magusa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Mallıdağ",
+  "aliases": [
+   "Melunda"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "mormenekse",
+  "name": "Mormenekşe",
+  "district": "magusa",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Mormenekşe",
+  "aliases": [
+   "Limya"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "agirdag",
+  "name": "Ağırdağ",
+  "district": "girne",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Ağırdağ",
+  "aliases": [
+   "Ağırdağ"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "akcicek",
+  "name": "Akçiçek",
+  "district": "girne",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Akçiçek, Kıbrıs",
+  "aliases": [
+   "Sisglibo"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "akdeniz",
+  "name": "Akdeniz",
+  "district": "girne",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Akdeniz, Girne",
+  "aliases": [
+   "Ay. İrini"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "alemdag",
+  "name": "Alemdağ",
+  "district": "girne",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Alemdağ, Kıbrıs",
+  "aliases": [
+   "Agridaci"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "alsancak",
+  "name": "Alsancak",
+  "district": "girne",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Alsancak, Girne",
+  "aliases": [
+   "Karava"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "arapkoy",
+  "name": "Arapköy",
+  "district": "girne",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Arapköy",
+  "aliases": [
+   "Arapkoy"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "asagi-dikmen",
+  "name": "Aşağı Dikmen",
+  "district": "girne",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Aşağı Dikmen",
+  "aliases": [
+   "Digomo"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "asagi-taskent",
+  "name": "Aşağı Taşkent",
+  "district": "girne",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Aşağı Taşkent",
+  "aliases": [
+   "Sihari"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "bahceli",
+  "name": "Bahçeli",
+  "district": "girne",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Bahçeli, Kıbrıs",
+  "aliases": [
+   "Kalturga"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "besparmak",
+  "name": "Beşparmak",
+  "district": "girne",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Beşparmak, Girne",
+  "aliases": [
+   "Trabeza"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "beylerbeyi",
+  "name": "Beylerbeyi",
+  "district": "girne",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Beylerbeyi, Kıbrıs",
+  "aliases": [
+   "Balabayıs"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "bogazkoy",
+  "name": "Boğazköy",
+  "district": "girne",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Boğazköy, Kıbrıs",
+  "aliases": [
+   "Boğaz"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "camlibel",
+  "name": "Çamlıbel",
+  "district": "girne",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Çamlıbel, Girne",
+  "aliases": [
+   "Mirtu"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "catalkoy",
+  "name": "Çatalköy",
+  "district": "girne",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Çatalköy",
+  "aliases": [
+   "Çatalköy"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "dagyolu",
+  "name": "Dağyolu",
+  "district": "girne",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Dağyolu, Kıbrıs",
+  "aliases": [
+   "Fota"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "dogankoy",
+  "name": "Doğanköy",
+  "district": "girne",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Doğanköy, Kıbrıs",
+  "aliases": [
+   "Thermia"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "edremit",
+  "name": "Edremit",
+  "district": "girne",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Edremit, Kıbrıs",
+  "aliases": [
+   "Trimit"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "esentepe",
+  "name": "Esentepe",
+  "district": "girne",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Esentepe, Girne",
+  "aliases": [
+   "Ay Guruş"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "gecitkoy",
+  "name": "Geçitköy",
+  "district": "girne",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Geçitköy, Kıbrıs",
+  "aliases": [
+   "Panagra"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "goceri",
+  "name": "Göçeri",
+  "district": "girne",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Göçeri, Girne",
+  "aliases": [
+   "Bilelle"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "akcay",
+  "name": "Akçay",
+  "district": "mesul",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Akçay, Güzelyurt",
+  "aliases": [
+   "Argaca"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "asagi-bostanci",
+  "name": "Aşağı Bostancı",
+  "district": "mesul",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Aşağı Bostancı",
+  "aliases": [
+   "Aşağı Zodya"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "aydinkoy",
+  "name": "Aydınköy",
+  "district": "mesul",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Aydınköy, Güzelyurt",
+  "aliases": [
+   "Prastyo"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "guneskoy",
+  "name": "Güneşköy",
+  "district": "mesul",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Güneşköy, Güzelyurt",
+  "aliases": [
+   "Nikita"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "guzelyurt",
+  "name": "Güzelyurt",
+  "district": "mesul",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Güzelyurt İlçesi",
+  "aliases": [
+   "Omorfo"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "kalkanli",
+  "name": "Kalkanlı",
+  "district": "mesul",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Kalkanlı, Güzelyurt",
+  "aliases": [
+   "Gabudi"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "adacay",
+  "name": "Adaçay",
+  "district": "iskele",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Adaçay, Kıbrıs",
+  "aliases": [
+   "Melanağra"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "agillar",
+  "name": "Ağıllar",
+  "district": "iskele",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Ağıllar, Kıbrıs",
+  "aliases": [
+   "Mandres"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "altinova",
+  "name": "Altınova",
+  "district": "iskele",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Altınova, Kıbrıs",
+  "aliases": [
+   "Aynakofo"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "ardahan",
+  "name": "Ardahan",
+  "district": "iskele",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Ardahan, Kıbrıs",
+  "aliases": [
+   "Ardana"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "avtepe",
+  "name": "Avtepe",
+  "district": "iskele",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Avtepe",
+  "aliases": [
+   "Ay Simon"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "aygun",
+  "name": "Aygün",
+  "district": "iskele",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Aygün, Kıbrıs",
+  "aliases": [
+   "Ayorgi"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "bafra",
+  "name": "Bafra",
+  "district": "iskele",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Bafra, Kıbrıs",
+  "aliases": [
+   "Vogolida"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "balalan",
+  "name": "Balalan",
+  "district": "iskele",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Balalan, Kıbrıs",
+  "aliases": [
+   "Planadinissa"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "boltasli",
+  "name": "Boltaşlı",
+  "district": "iskele",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Boltaşlı",
+  "aliases": [
+   "Litrangomi"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "bogaz",
+  "name": "Boğaz",
+  "district": "iskele",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Boğaz, Kıbrıs",
+  "aliases": [
+   "Boğaz"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "bogaztepe",
+  "name": "Boğaztepe",
+  "district": "iskele",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Boğaztepe",
+  "aliases": [
+   "Monarga"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "buyukkonuk",
+  "name": "Büyükkonuk",
+  "district": "iskele",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Büyükkonuk",
+  "aliases": [
+   "Komikebir"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "aplic",
+  "name": "Aplıç",
+  "district": "lefke",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Aplıç, Kıbrıs",
+  "aliases": [
+   "Apliki"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "bademlikoy",
+  "name": "Bademliköy",
+  "district": "lefke",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Bademliköy, Kıbrıs",
+  "aliases": [
+   "Lutro"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "baglikoy",
+  "name": "Bağlıköy",
+  "district": "lefke",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Bağlıköy, Kıbrıs",
+  "aliases": [
+   "Ambeligu"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "cengizkoy",
+  "name": "Cengizköy",
+  "district": "lefke",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Cengizköy, Kıbrıs",
+  "aliases": [
+   "Peristeronari"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "camlikoy",
+  "name": "Çamlıköy",
+  "district": "lefke",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Çamlıköy, Kıbrıs",
+  "aliases": [
+   "Kalo Horyo"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "denizli",
+  "name": "Denizli",
+  "district": "lefke",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Denizli, Kıbrıs",
+  "aliases": [
+   "İksero"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "doganci",
+  "name": "Doğancı",
+  "district": "lefke",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Doğancı, Kıbrıs",
+  "aliases": [
+   "Elye"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "erenkoy",
+  "name": "Erenköy",
+  "district": "lefke",
+  "category": "koy",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "wikiTitle": "Erenköy, Kıbrıs",
+  "aliases": [
+   "Koççina"
+  ],
+  "focus": "Köyün kuruluşu, eski adı, cami/tekke/okul geleneği, 1974 sonrası nüfus ve yeniden yerleştirme ilişkisi, yöresel üretim ve mutfak geleneği.",
+  "kind": "village"
+ },
+ {
+  "key": "akkavuk-mescidi",
+  "name": "Akkavuk Mescidi",
+  "wikiTitle": "Akkavuk Mescidi",
+  "category": "cami",
+  "eraSlug": "osmanli-oncesi",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Kıbrıs'ın en eski mescitlerinden biri; Anadolu Selçuklu ve Bizans dönemi izleri taşıması, Akkavuk bölgesindeki Türk yerleşimi ve 1974 sonrası köyün yeniden kurulması.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "arap-ahmed-medresesi",
+  "name": "Arap Ahmed Medresesi",
+  "wikiTitle": "Arap Ahmed Medresesi",
+  "category": "medrese",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Osmanlı döneminde Arap Ahmed Paşa tarafından yaptırılan medrese; Kıbrıs'ta İslam eğitim kurumlarının erken örneklerinden biri ve mimari özellikleri.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "araplar-camii",
+  "name": "Araplar Camii",
+  "wikiTitle": "Araplar Camii",
+  "category": "cami",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Araplar bölgesindeki cami, Osmanlı dönemi yapı geleneği ve bölgedeki Arap/Rum karışık yerleşiminin izleri.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "aziziye-tekkesi",
+  "name": "Aziziye Tekkesi",
+  "wikiTitle": "Aziziye Tekkesi",
+  "category": "tekke",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Tekke-mescit yapısı, Osmanlı döneminde Anadolu'dan Kıbrıs'a yayılan tarikat yapılarının ada örneği; semahane ve dervan odaları.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "aga-cafer-pasa-camii",
+  "name": "Ağa Cafer Paşa Camii",
+  "wikiTitle": "Ağa Cafer Paşa Camii",
+  "category": "cami",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Camii, adını verdiği Ağa Cafer Paşa döneminde inşa edilmiş olması; Osmanlı vakıf kayıtlarındaki bağlantısı.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "bayraktar-camii",
+  "name": "Bayraktar Camii",
+  "wikiTitle": "Bayraktar Camii",
+  "category": "cami",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Bayraktar bölgesindeki cami, Osmanlı dönemi camilerinin mahalle ölçeğindeki örneği ve toplumsal kullanımı.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "bogaz-sehitligi",
+  "name": "Boğaz Şehitliği",
+  "wikiTitle": "Boğaz Şehitliği",
+  "category": "cari",
+  "eraSlug": "bolunme-1974",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "1974 sonrası Boğaz bölgesinde düzenlenen şehitlik, Kıbrıs Türkü için anma ve ziyaret geleneği.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "buyuk-hamam-lefkosa",
+  "name": "Büyük Hamam (Lefkoşa)",
+  "wikiTitle": "Büyük Hamam (Lefkoşa)",
+  "category": "diger",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Lefkoşa'daki büyük hamam; şehrin su düzeni, kubbeli soğunluk ve sekileri, Osmanlı döneminden günümüze kullanımı.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "buyuk-medrese-lefkosa",
+  "name": "Büyük Medrese (Lefkoşa)",
+  "wikiTitle": "Büyük Medrese (Lefkoşa)",
+  "category": "medrese",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Lefkoşa'daki medrese; Osmanlı eğitim mimarisinin ada örneği, sonraki dönemlerde okul olarak kullanılması.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "deveciler-hani",
+  "name": "Deveciler Hanı (Lefkoşa)",
+  "wikiTitle": "Deveciler Hanı (Lefkoşa)",
+  "category": "han",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Deve kervanlarının konakladığı han, Lefkoşa'daki han geleneğinin parçası; avlu düzeni ve ticaret işlevi.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "girne-antik-limani",
+  "name": "Girne Antik Limanı",
+  "wikiTitle": "Girne Antik Limanı",
+  "category": "diger",
+  "eraSlug": "osmanli-oncesi",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Girne Kalesi'nin önündeki antik limanın kıyı düzeni; limanın tarihî derinliği ve ada ticaretindeki yeri.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "girne-kapisi",
+  "name": "Girne Kapısı",
+  "wikiTitle": "Girne Kapısı",
+  "category": "diger",
+  "eraSlug": "osmanli-oncesi",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Lefkoşa surlarının kuzeydoğu kapısı; şehrin tarihî giriş-çıkış noktası ve 1571 sonrası düzenlenmesi.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "girne-ikon-muzesi",
+  "name": "Girne İkon Müzesi",
+  "wikiTitle": "Girne İkon Müzesi",
+  "category": "muze",
+  "eraSlug": "gunumuz",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Girne'deki ikon ve dinî sanat müzesi; Osmanlı dönemi ile Kıbrıs'ın Hristiyan ve Müslüman sanatının kesiştiği nokta.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "hazreti-omer-turbesi",
+  "name": "Hazreti Ömer Türbesi",
+  "wikiTitle": "Hazreti Ömer Türbesi",
+  "category": "diger",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Türbe ve çevresindeki ziyaret geleneği; Kıbrıs'ta İslamî anma mimarisi ve halk inancı.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "kertikli-hamam",
+  "name": "Kertikli Hamam",
+  "wikiTitle": "Kertikli Hamam",
+  "category": "diger",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Kertikli bölgesindeki hamam; ada hamam geleneğinin taş işçiliği örneği ve 1890 depremindeki onarımı.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "kanli-mescit",
+  "name": "Kanlı Mescit",
+  "wikiTitle": "Kanlı Mescit",
+  "category": "cami",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Kanlıköy'deki mescit; adının halk anlatılarıyla ilişkisi ve Osmanlı dönemi mescit geleneği.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "karaoglanoğlu-sehitligi",
+  "name": "Karaoğlanoğlu Şehitliği",
+  "wikiTitle": "Karaoğlanoğlu Şehitliği",
+  "category": "cari",
+  "eraSlug": "cografya-antalya",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Karaoğlanoğlu bölgesindeki şehitlik; Kıbrıs Türklerinin şehitlik geleneği ve anma törenleri.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "kolos-kalesi",
+  "name": "Koloş Kalesi",
+  "wikiTitle": "Koloş Kalesi",
+  "category": "kale",
+  "eraSlug": "osmanli-oncesi",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Ada kuzeyindeki kale; Kıbrıs'ın erken dönem savunma sistemi ve Bizans/Lusignan dönemi katmanları.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "korkut-hamami",
+  "name": "Korkut Hamamı",
+  "wikiTitle": "Korkut Hamamı",
+  "category": "diger",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Korkut bölgesindeki hamam; ada hamam geleneğinin mimarisi, adının Korkut'a bağlanması.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "kucuk-medrese",
+  "name": "Küçük Medrese",
+  "wikiTitle": "Küçük Medrese",
+  "category": "medrese",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Küçük medrese; eğitim yapılarının ölçek farkı üzerinden karşılaştırması ve vakıf yapısı.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "lala-mustafa-pasa-camii",
+  "name": "Lala Mustafa Paşa Camii (Mağusa)",
+  "wikiTitle": "Lala Mustafa Paşa Camii (Mağusa)",
+  "category": "cami",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": 1571,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Sanca kalesinin Cuma camisinin Lala Mustafa Paşa döneminde yeniden inşası; adının Kıbrıs tarihindeki yeri, Ayasofya'dan dönüştürülmesi.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "lefkosa-mevlevihanesi",
+  "name": "Lefkoşa Mevlevihanesi",
+  "wikiTitle": "Lefkoşa Mevlevihanesi",
+  "category": "tekke",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Mevlevî tekkesinin semahane ve dervan odaları, Kıbrıs Türklerinin musiki geleneğindeki yeri, 20. yüzyıl yenilemesi.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "lefkosa-su-kemeri",
+  "name": "Lefkoşa Su Kemeri",
+  "wikiTitle": "Lefkoşa Su Kemeri",
+  "category": "diger",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Kentin su taşıma sistemindeki su kemeri; Osmanlı şehir su düzeni ve Lefkoşa çevresindeki su yapıları.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "lefkosa-surlari",
+  "name": "Lefkoşa Surları",
+  "wikiTitle": "Lefkoşa Surları",
+  "category": "kale",
+  "eraSlug": "osmanli-oncesi",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Venedik surlarının Osmanlı dönemindeki güçlendirilmesi, burç ve tabyaların yapım evreleri.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "lefkosa-sehitligi",
+  "name": "Lefkoşa Şehitliği",
+  "wikiTitle": "Lefkoşa Şehitliği",
+  "category": "cari",
+  "eraSlug": "cografya-antalya",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Lefkoşa'daki şehitlik ve anma alanı; Kıbrıs Türklerinin şehitlik geleneği.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "lokmaci-kapisi",
+  "name": "Lokmacı Kapısı",
+  "wikiTitle": "Lokmacı Kapısı",
+  "category": "diger",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Sur kapısı ve çevresindeki mahalle; adının eski mesleklerle ilişkisi, şehrin giriş-çıkış düzeni.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "minia-kibris-muzesi",
+  "name": "Minia Kıbrıs Müzesi",
+  "wikiTitle": "Minia Kıbrıs Müzesi",
+  "category": "muze",
+  "eraSlug": "gunumuz",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Minia bölgesindeki müze; bölgenin kıbrısî kültürünün ve arkeolojik mirasının sergilenmesi.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "nurettin-ersin-pasa-camii",
+  "name": "Nurettin Ersin Paşa Camii",
+  "wikiTitle": "Nurettin Ersin Paşa Camii",
+  "category": "cami",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Caminin adını verdiği Nurettin Ersin Paşa ve Osmanlı vakıf düzeniyle ilişkisi.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "peristerona-camii",
+  "name": "Peristerona Camii",
+  "wikiTitle": "Peristerona Camii",
+  "category": "cami",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Peristerona (bugünkü Alaniçi) köyündeki cami; Osmanlı dönemi köy camilerinin örneği ve köyün geçmiş adıyla bağlantısı.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "peristerona-medresesi",
+  "name": "Peristerona Medresesi",
+  "wikiTitle": "Peristerona Medresesi",
+  "category": "medrese",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Peristerona köyündeki medrese; kırsal eğitim yapıları geleneği ve Osmanlı vakıf kayıtlarındaki yeri.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "piri-mehmed-pasa-camii",
+  "name": "Pîrî Mehmed Paşa Camii (Lefke)",
+  "wikiTitle": "Pîrî Mehmed Paşa Camii (Lefke)",
+  "category": "cami",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Lefke'deki cami; adını verdiği Pîrî Mehmed Paşa'nın vakıf bağlantısı ve yapının mimarisi.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "sarayonu-camii",
+  "name": "Sarayönü Camii",
+  "wikiTitle": "Sarayönü Camii",
+  "category": "cami",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Lefkoşa Sarayönü'ndeki cami; tarihî çarşı merkeziyle birlikte anılan mekân.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "sarayonu-meydani",
+  "name": "Sarayönü Meydanı",
+  "wikiTitle": "Sarayönü Meydanı",
+  "category": "cari",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Lefkoşa'nın tarihî çarşı meydanı; bedesten, hanlar ve camiler ile birlikte oluşan kentsel doku.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "seyit-mehmet-aga-camii",
+  "name": "Seyit Mehmet Ağa Camii",
+  "wikiTitle": "Seyit Mehmet Ağa Camii",
+  "category": "cami",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Caminin adını verdiği Seyit Mehmet Ağa ile Osmanlı vakıf bağlantısı ve mahalle camii geleneği.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "tabakhane-mescidi",
+  "name": "Tabakhane Mescidi (Gazimağusa)",
+  "wikiTitle": "Tabakhane Mescidi (Gazimağusa)",
+  "category": "cami",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Gazimağusa'daki mescit; adının mahalledeki tabakhane (deri tabakhanesi) ile ilişkisi ve zanaat tarihi.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "tandinin-hamami",
+  "name": "Tandi'nin Hamamı",
+  "wikiTitle": "Tandi'nin Hamamı",
+  "category": "diger",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Tandi bölgesindeki hamam; ada hamam geleneğinin yerel örneği ve restorasyon çalışmaları.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "silihtar-suyolu",
+  "name": "Silihtar Suyolu",
+  "wikiTitle": "Silihtar Suyolu",
+  "category": "diger",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Ada kuzeyindeki su yolu; Osmanlı dönemi su altyapısı, adının taş ustaları (silihtar) geleneğiyle ilişkisi.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "sacakli-ev",
+  "name": "Saçaklı Ev",
+  "wikiTitle": "Saçaklı Ev",
+  "category": "ev",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Geleneksel saçaklı mimari örneği; ahşap iskelet, taş dolgu ve yerel yaşam biçimi.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "selimiye-meydani",
+  "name": "Selimiye Meydanı",
+  "wikiTitle": "Selimiye Meydanı",
+  "category": "cari",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Selimiye Camii'nin çevresindeki meydan; Lefkoşa tarihî çarşısının kalbi.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "sesta",
+  "name": "Sesta",
+  "wikiTitle": "Sesta",
+  "category": "dogal",
+  "eraSlug": "osmanli-oncesi",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Ada kuzeyindeki Sesta tepesi/yarımadası; adının eski adıyla bağlantısı, kıyı ve doğa mirası.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "venedik-sarayi",
+  "name": "Venedik Sarayı (Kıbrıs)",
+  "wikiTitle": "Venedik Sarayı (Kıbrıs)",
+  "category": "saray",
+  "eraSlug": "osmanli-oncesi",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Venedik dönemi sarayının Osmanlı sonrası kullanımı; ada saray mimarisinin katmanlı yapısı.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "zafer-burnu",
+  "name": "Zafer Burnu",
+  "wikiTitle": "Zafer Burnu",
+  "category": "dogal",
+  "eraSlug": "gunumuz",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Ada kuzeyindeki burnu; adının 1974 sonrası dönemle ilişkisi ve kıyı doğası.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "zehri-cemmesi",
+  "name": "Zehri Çeşmesi",
+  "wikiTitle": "Zehri Çeşmesi",
+  "category": "dogal",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Kıbrıs'ta su kültürü ve ziyaret geleneğiyle ilişkilendirilen çeşme; halk anlatılarındaki yeri.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "incirli-magarasi",
+  "name": "İncirli Mağarası",
+  "wikiTitle": "İncirli Mağarası",
+  "category": "dogal",
+  "eraSlug": "osmanli-oncesi",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "İncirli bölgesindeki mağara; doğa mirası, halk anlatıları ve ziyaret geleneği.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "ittik-dede-turbesi",
+  "name": "İttik Dede Türbesi",
+  "wikiTitle": "İttik Dede Türbesi",
+  "category": "diger",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Türbe, adı ve anlatısıyla Kıbrıs'taki yerel dinî kültürün örneği; ziyaret ve adak gelenekleri.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "omeriye-camii",
+  "name": "Ömeriye Camii",
+  "wikiTitle": "Ömeriye Camii",
+  "category": "cami",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Ömeriye'deki cami; adının mahalle adıyla ilişkisi, Osmanlı dönemi yapı geleneği.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "omeriye-hamami",
+  "name": "Ömeriye Hamamı",
+  "wikiTitle": "Ömeriye Hamamı",
+  "category": "diger",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Ömeriye'deki hamam; yerel su düzeni ve sosyal yaşamın merkezi olarak hamamlar.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "camlikoy-tren-istasyonu",
+  "name": "Çamlıköy Tren İstasyonu",
+  "wikiTitle": "Çamlıköy Tren İstasyonu",
+  "category": "diger",
+  "eraSlug": "ingiliz-donem-2",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "İngiliz döneminde demiryoluyla Kıbrıs'ın Anadolu'ya bağlandığı dönemin mirası; istasyonun mimarisi ve 1974 sonrası kullanımı.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "akdogan-kutuphanesi",
+  "name": "Akdoğan Kütüphanesi",
+  "wikiTitle": "Akdoğan Kütüphanesi",
+  "category": "diger",
+  "eraSlug": "cografya-antalya",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Akdoğan'daki kütüphane; Kıbrıs Türklerinin yazılı kültürünü derleme ve koruma çalışmaları.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "arif-pasa-su-kemerleri",
+  "name": "Arif Paşa Su Kemerleri",
+  "wikiTitle": "Arif Paşa Su Kemerleri",
+  "category": "diger",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Su kemerleri ve su düzeni; Lefkoşa çevresindeki Osmanlı su altyapısının örnekleri.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "bekir-pasa-su-kemeri",
+  "name": "Bekir Paşa Su Kemeri",
+  "wikiTitle": "Bekir Paşa Su Kemeri",
+  "category": "diger",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Bekir Paşa'nın yaptırdığı su kemeri; yapının mimarisi ve kent su düzenine katkısı.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "bandabuliya-girne",
+  "name": "Bandabuliya (Girne)",
+  "wikiTitle": "Bandabuliya (Girne)",
+  "category": "diger",
+  "eraSlug": "ingiliz-donem-2",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Girne'deki tarihî kahvehane; Osmanlı kahvehane geleneği, savaş sonrası Lefkoşa'ya taşınan kurumlar ve müzik buluşmaları.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "bandabuliya-lefkosa",
+  "name": "Bandabuliya (Lefkoşa)",
+  "wikiTitle": "Bandabuliya (Lefkoşa)",
+  "category": "diger",
+  "eraSlug": "ingiliz-donem-2",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Lefkoşa'daki bandabuliya; kahvehane kültürü, edebiyat sohbetleri ve Kıbrıs Türklerinin toplumsal hayatındaki yeri.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "cumhuriyet-parki-lefkosa",
+  "name": "Cumhuriyet Parkı (Lefkoşa)",
+  "wikiTitle": "Cumhuriyet Parkı (Lefkoşa)",
+  "category": "diger",
+  "eraSlug": "cografya-antalya",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Lefkoşa'daki kent parkı; 1960 sonrası kentleşme ve kamusal alan düzeni.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "dereboyu-lefkosa",
+  "name": "Dereboyu (Lefkoşa)",
+  "wikiTitle": "Dereboyu (Lefkoşa)",
+  "category": "cari",
+  "eraSlug": "cografya-antalya",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Dereboyu bölgesi; şehrin geleneksel mahalle dokusu, 1950'ler-70'ler yapılaşması ve zanaatkârlar.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "larnaka-kalesi",
+  "name": "Larnaka Kalesi",
+  "wikiTitle": "Larnaka Kalesi",
+  "category": "kale",
+  "eraSlug": "osmanli-oncesi",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Larnaka'daki kale; adanın en eski sur parçalarından biri, Akdeniz liman savunması.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "lambusa-antik-kenti",
+  "name": "Lambusa Antik Kenti",
+  "wikiTitle": "Lambusa Antik Kenti",
+  "category": "antik-kent",
+  "eraSlug": "osmanli-oncesi",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Mağusa-Larnaka yönündeki antik kent; Geç Bronz Çağı'ndan Bizans'a uzanan yerleşim katmanları.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "kibris-muzesi",
+  "name": "Kıbrıs Müzesi",
+  "wikiTitle": "Kıbrıs Müzesi",
+  "category": "muze",
+  "eraSlug": "gunumuz",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Ada müzesi; Osmanlı dönemi eserleriyle Türk kültürel mirasının sergilenmesi.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "taskent-doga-parki",
+  "name": "Taşkent Doğa Parkı",
+  "wikiTitle": "Taşkent Doğa Parkı",
+  "category": "dogal",
+  "eraSlug": "gunumuz",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Girne yönündeki doğa parkı; ada kuzeyinin orman ve doğa mirası, piknik ve eğitim alanları.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "guzelyurt-egitim-ciftligi",
+  "name": "Güzelyurt Eğitim ve Öğretim Çiftliği",
+  "wikiTitle": "Güzelyurt Eğitim ve Öğretim Çiftliği",
+  "category": "mektep",
+  "eraSlug": "ingiliz-donem-2",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "İngiliz döneminde kurulan eğitim çiftliği; tarım ve hayvancılık eğitiminin Türk köy hayatına katkısı.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "guzelyurt-turk-maarif-koleji",
+  "name": "Güzelyurt Türk Maarif Koleji",
+  "wikiTitle": "Güzelyurt Türk Maarif Koleji",
+  "category": "mektep",
+  "eraSlug": "cografya-antalya",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Türk Maarif Vakfı bünyesindeki kolej; Türk eğitiminin ada köylerine yayılması.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "20-temmuz-fen-lisesi",
+  "name": "20 Temmuz Fen Lisesi",
+  "wikiTitle": "20 Temmuz Fen Lisesi",
+  "category": "mektep",
+  "eraSlug": "cografya-antalya",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Adını 20 Temmuz 1974'teki askerî harekâttan alan lise; Kıbrıs Türklerinin eğitim dili ve okul geleneği mücadelesi.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "ataturk-ogretmen-akademisi",
+  "name": "Atatürk Öğretmen Akademisi",
+  "wikiTitle": "Atatürk Öğretmen Akademisi",
+  "category": "mektep",
+  "eraSlug": "ingiliz-donem-2",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Öğretmen yetiştiren akademi; Kıbrıs Türklerinin öğretmen kadrosu ve eğitim mücadelesi tarihi.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "lefke-gazi-lisesi-kutuphanesi",
+  "name": "Lefke Gazi Lisesi Kütüphanesi",
+  "wikiTitle": "Lefke Gazi Lisesi Kütüphanesi",
+  "category": "diger",
+  "eraSlug": "cografya-antalya",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Lefke'deki lise kütüphanesi; okul kütüphanelerinin Kıbrıs Türkçesinin kayıt altına alınmasındaki rolü.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "poli-hurriyet-ortaokulu-kutuphanesi",
+  "name": "Poli Hürriyet Ortaokulu Kütüphanesi",
+  "wikiTitle": "Poli Hürriyet Ortaokulu Kütüphanesi",
+  "category": "diger",
+  "eraSlug": "cografya-antalya",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Mağusa'daki okul kütüphanesi; eğitim kurumlarının kültür aktarımındaki işlevi.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "yenicami-ilkokulu",
+  "name": "Yenicami İlkokulu",
+  "wikiTitle": "Yenicami İlkokulu",
+  "category": "mektep",
+  "eraSlug": "cografya-antalya",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Yeni Cami ile birlikte anılan ilkokul; mahalle ölçeğinde eğitim ve cami bütünlüğü.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "kibris-turk-tarih-kurumu",
+  "name": "Kıbrıs Türk Tarih Kurumu",
+  "wikiTitle": "Kıbrıs Türk Tarih Kurumu",
+  "category": "diger",
+  "eraSlug": "gunumuz",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Kıbrıs Türk tarihinin araştırılması ve belgelenmesini amaçlayan kurum; kültürel mirasın kayıt altına alınması.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "kibris-turk-egitim-vakfi",
+  "name": "Kıbrıs Türk Eğitim Vakfı",
+  "wikiTitle": "Kıbrıs Türk Eğitim Vakfı",
+  "category": "diger",
+  "eraSlug": "gunumuz",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Eğitim vakfının kuruluş amacı, burs ve okul destekleri, ada genelinde eğitimin kurumsallaşması.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "kibris-vakiflar-idaresi-binasi",
+  "name": "Kıbrıs Vakıflar İdaresi Binası",
+  "wikiTitle": "Kıbrıs Vakıflar İdaresi Binası",
+  "category": "diger",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Osmanlı vakıf idaresinin yapısı, vakıf geleneğinin Kıbrıs'a yerleşmesi ve tarihî eserlerin korunmasındaki rolü.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "kral-mezarlari-tuzla",
+  "name": "Kral Mezarları (Tuzla)",
+  "wikiTitle": "Kral Mezarları (Tuzla)",
+  "category": "antik-kent",
+  "eraSlug": "osmanli-oncesi",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Tuzla bölgesindeki antik mezarlık; ada kuzeyinin erken dönem nekropolü ve kıyı yerleşimi.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "lefke-maden-ocagi",
+  "name": "Lefke Maden Ocağı",
+  "wikiTitle": "Lefke Maden Ocağı",
+  "category": "diger",
+  "eraSlug": "osmanli-ottoman",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Lefke'deki maden ocağı; ada sanayisinin Osmanlı dönemindeki temeli ve işçilik hayatı.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "eski-eserler-ve-anitlar-yuksek-kurulu",
+  "name": "Eski Eserler ve Anıtlar Yüksek Kurulu",
+  "wikiTitle": "Eski Eserler ve Anıtlar Yüksek Kurulu",
+  "category": "diger",
+  "eraSlug": "gunumuz",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Tarihî eser ve anıtların korunmasıyla görevli kurum; ada kültürel mirasının yasal ve teknik korunumu.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "bandabuliya-arkasi-ev",
+  "name": "Yenicami Mahallesi Evleri",
+  "wikiTitle": "Yeni Cami (Lefkoşa)",
+  "category": "ev",
+  "eraSlug": "cografya-antalya",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Yeni Cami çevresindeki 1950'ler-70'ler konut dokusu; modern Türk mimarisinin günlük hayattaki yansıması.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "kibris-turk-kuvvetleri-alay-sehitligi",
+  "name": "Kıbrıs Türk Kuvvetleri Alayı Şehitliği",
+  "wikiTitle": "Kıbrıs Türk Kuvvetleri Alayı Şehitliği",
+  "category": "cari",
+  "eraSlug": "bolunme-1974",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "1974 ve sonrasındaki şehitlikler; Kıbrıs Türklerinin milli anma geleneği ve devletin kurumsal anma biçimi.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "lefkosa-ataturk-stadyumu",
+  "name": "Lefkoşa Atatürk Stadyumu",
+  "wikiTitle": "Lefkoşa Atatürk Stadyumu",
+  "category": "diger",
+  "eraSlug": "cografya-antalya",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Şehrin stadyumu; Türk sporunun ve milli maçların unutulmaz anları, adının Atatürk'e verilmesi.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "girne-20-temmuz-stadyumu",
+  "name": "Girne 20 Temmuz Mete Adanır Stadyumu",
+  "wikiTitle": "Girne 20 Temmuz Mete Adanır Stadyumu",
+  "category": "diger",
+  "eraSlug": "cografya-antalya",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Girne'nin stadyumu; adını 20 Temmuz 1974'te şehit düşen futbolcu Mete Adanır'dan alması ve Türk spor kültüründeki yeri.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "kuzey-kibris-muzik-festivali",
+  "name": "Kuzey Kıbrıs Müzik Festivali",
+  "wikiTitle": "Kuzey Kıbrıs Müzik Festivali",
+  "category": "diger",
+  "eraSlug": "gunumuz",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Yerel müzik ve halk oyunları geleneğinin yaşatıldığı festival; Kıbrıs Türk müziğinin kuşaktan kuşağa aktarımı.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "magusa-kultur-sanat-festivali",
+  "name": "Uluslararası Mağusa Kültür ve Sanat Festivali",
+  "wikiTitle": "Uluslararası Mağusa Kültür ve Sanat Festivali",
+  "category": "diger",
+  "eraSlug": "gunumuz",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Mağusa'da düzenlenen kültür ve sanat festivali; şehrin yaşayan kültürünün sunumu ve turizm-kültür ilişkisi.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "goneli-halk-danslari-festivali",
+  "name": "Uluslararası Gönyeli Halk Dansları Festivali",
+  "wikiTitle": "Uluslararası Gönyeli Halk Dansları Festivali",
+  "category": "diger",
+  "eraSlug": "gunumuz",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Halk dansları festivali; Kıbrıs Türk halk dansları geleneğinin korunması ve sahnelenmesi.",
+  "district": "",
+  "kind": "site"
+ },
+ {
+  "key": "duzkaya-kultur-ocagi",
+  "name": "Düzkaya Kültür Ocağı",
+  "wikiTitle": "Düzkaya Kültür Ocağı SK",
+  "category": "diger",
+  "eraSlug": "gunumuz",
+  "builtFrom": null,
+  "builtTo": null,
+  "aliases": [],
+  "focus": "Kültür ocaklarının köylerdeki toplumsal hayatın merkezi olması; halk dansları, semah ve müzik çalışmaları.",
+  "district": "",
+  "kind": "site"
+ }
+]

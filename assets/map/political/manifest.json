@@ -1,0 +1,207 @@
+{
+ "name": "siyasi-harita",
+ "description": "Dönemlere göre değişen Kıbrıs siyasi haritası tanımları",
+ "attribution": "Sınır verisi: © OpenStreetMap katkıcıları (ODbL) — https://www.openstreetmap.org/copyright",
+ "islandAttribution": "Ada sınır verisi: © Kıbrıs Cumhuriyeti İçişleri Bakanlığı, Kadastro ve Harita Dairesi (CC BY 4.0) · Sınır çizgisi: © OpenStreetMap katkıcıları (ODbL)",
+ "source": "https://www.openstreetmap.org",
+ "borders": [
+  {
+   "name": "1974 fiilî sınır çizgisi",
+   "file": "overlays/1974-sinir-cizgisi.geojson",
+   "color": "#B91C1C",
+   "width": 2.6,
+   "dashed": true,
+   "fromYear": 1974
+  }
+ ],
+ "eras": [
+  {
+   "eraSlug": "osmanli-oncesi",
+   "title": "Osmanlı Öncesi Kıbrıs",
+   "caption": "1571'e kadar ada Osmanlı hâkimiyetine girmemiş, Kıbrıs Krallığı'nın sınırları içindedir.",
+   "regions": [
+    {
+     "name": "Kıbrıs Krallığı",
+     "geometry": "ada",
+     "fill": "#FDE2E2",
+     "outline": "#B91C1C",
+     "outlineWidth": 1.6,
+     "labelPoint": [
+      33.42,
+      35.12
+     ],
+     "description": "Ada Osmanlı öncesi dönemde pek çok farklı siyasi yapıya ev sahipliği yapmıştır. Bunların başlıcaları Roma İmparatorluğu, Kıbrıs Kırallığı, Ceneviz ve Venediktir. Ada üzerindeki antik limanlar, kaleler ve kentler bu dönemde inşa edilmiştir."
+    }
+   ]
+  },
+  {
+   "eraSlug": "osmanli-ottoman",
+   "title": "Kıbrıs Beyliktimesi / Osmanlı Dönemi",
+   "caption": "1571–1878 arasında ada Osmanlı İmparatorluğu'nun bir eyaleti olarak yönetilir.",
+   "regions": [
+    {
+     "name": "Osmanlı Kıbrısı",
+     "geometry": "ada",
+     "fill": "#FBC7C7",
+     "outline": "#B91C1C",
+     "outlineWidth": 1.6,
+     "labelPoint": [
+      33.42,
+      35.12
+     ],
+     "description": "1571–1878 arasında ada, Osmanlı İmparatorluğu'nun bir eyaleti olarak yönetilmişir. Lefkoşa'daki camiler, hanlar, mektep ve hamam yapıları bu dönemin mirasıdır."
+    }
+   ]
+  },
+  {
+   "eraSlug": "ingiliz",
+   "title": "İngiliz Yönetimi",
+   "caption": "1878'de adanın yönetimi İngilizlere devredilir.",
+   "regions": [
+    {
+     "name": "İngiliz Kıbrısı",
+     "geometry": "ada",
+     "fill": "#CCFBF1",
+     "outline": "#0F766E",
+     "outlineWidth": 1.6,
+     "labelPoint": [
+      33.42,
+      35.12
+     ],
+     "description": "1878'de adanın yönetimi İngilizlere kiralanmış, sömürgecilik döneminde hukuk, eğitim ve idari düzen baştan kurulmuşdur."
+    }
+   ]
+  },
+  {
+   "eraSlug": "ingiliz-donem-2",
+   "title": "İngiliz Dönemi (İlk Cumhuriyet Dönemi)",
+   "caption": "İngiliz dönemi, özellikle Lefkoşa'da 1931'de kurulan ilk cumhuriyet ile 1930'lu yıllarda zirvesindedir.",
+   "regions": [
+    {
+     "name": "İngiliz Kıbrısı",
+     "geometry": "ada",
+     "fill": "#B2F4EA",
+     "outline": "#0F766E",
+     "outlineWidth": 1.6,
+     "labelPoint": [
+      33.42,
+      35.12
+     ],
+     "description": "1914–1945 arasında da ada İngiliz idaresinde kalmış, 1925'te Lefkoşa'da Cumhuriyet ilan edilmiştir. 1930'larda modern yapılaşmada ve maarif çalışmalarında hızlanma görülmüştür."
+    }
+   ]
+  },
+  {
+   "eraSlug": "cografya-antalya",
+   "title": "Dönüm Noktası: 1950'ler–1974",
+   "caption": "1960'da Kıbrıs Cumhuriyeti kurulur; 1974'e kadar ada tek devletin sınırları içindedir.",
+   "regions": [
+    {
+     "name": "Kıbrıs Cumhuriyeti",
+     "geometry": "ada",
+     "fill": "#99F6E4",
+     "outline": "#0F766E",
+     "outlineWidth": 1.6,
+     "labelPoint": [
+      33.42,
+      35.12
+     ],
+     "description": "1960'da Kıbrıs Cumhuriyeti kurulurmuş ve 1974'e kadar ada tek devletin sınırları içinde yönetilmiştir. Bu dönemde Kıbrıs Türklerinin kültürel kimliği belirginleşmiştir."
+    }
+   ]
+  },
+  {
+   "eraSlug": "bolunme-1974",
+   "title": "Bölünme ve Yeni Dönem",
+   "caption": "1974 Kıbrıs Harekâtı'nın ardından ada iki yönetim arasında bölünür; fiilî sınır çizgisi oluşur.",
+   "regions": [
+    {
+     "name": "Güney Kıbrıs Rum Yönetimi",
+     "geometry": "ada",
+     "fill": "#99F6E4",
+     "outline": "#0F766E",
+     "outlineWidth": 1.6,
+     "labelPoint": [
+      32.95,
+      34.88
+     ],
+     "description": "1974'te Türklere karşı artan baskılar ve saldırganlık sonrası Türkiye Cumhuriyeti, Kıbrıs Barış Harekâtı'nı düzenlemiş; ardından adanın güney kesimi Güney Kıbrıs Rum Yönetiminde, kuzey kesimi ise Türkiye Cumhuriyetinde kalır."
+    },
+    {
+     "name": "Kuzey Kıbrıs Türk Cumhuriyeti",
+     "geometry": "kuzey",
+     "fill": "#FECACA",
+     "outline": "#B91C1C",
+     "outlineWidth": 2.0,
+     "labelPoint": [
+      33.45,
+      35.28
+     ],
+     "description": "1974'ten sonra adanın kuzey kesiminde Türk kuvvetlerinin kontrolünde ayrı bir yönetim alanı oluşturulur. 1983'te Kuzey Kıbrıs Türk Cumhuriyeti ilan edilmiştir."
+    }
+   ]
+  },
+  {
+   "eraSlug": "kibris-turkiye",
+   "title": "Kıbrıs Türkiye Cumhuriyeti Dönemi",
+   "caption": "1983'te Kuzey Kıbrıs Türk Cumhuriyeti ilan edilir; bölünme kalıcı hâle gelir.",
+   "regions": [
+    {
+     "name": "Güney Kıbrıs Rum Yönetimi",
+     "geometry": "ada",
+     "fill": "#99F6E4",
+     "outline": "#0F766E",
+     "outlineWidth": 1.6,
+     "labelPoint": [
+      32.95,
+      34.88
+     ],
+     "description": "1983'te Kuzey Kıbrıs Türk Cumhuriyeti ilan edilir ve bölünme kalıcı hâle gelir. Güneyde GKRY, kuzeyde KKTC kendi yönetim düzenini sürdürür."
+    },
+    {
+     "name": "Kuzey Kıbrıs Türk Cumhuriyeti",
+     "geometry": "kuzey",
+     "fill": "#FECACA",
+     "outline": "#B91C1C",
+     "outlineWidth": 2.0,
+     "labelPoint": [
+      33.45,
+      35.28
+     ],
+     "description": "1983'te ilan edilen Kuzey Kıbrıs Türk Cumhuriyeti, Lefkoşa'dan yönetilen kendi siyasi düzenini kurar; eğitim, kültür ve bayındırlık alanında kurumsal yapılanma hızlanır."
+    }
+   ]
+  },
+  {
+   "eraSlug": "gunumuz",
+   "title": "Günümüz ve Yaşayan Miras",
+   "caption": "Günümüzde ada, Kıbrıs Cumhuriyeti ile Kuzey Kıbrıs Türk Cumhuriyeti arasındaki fiilî sınırla ikiye ayrılmış durumdadır.",
+   "regions": [
+    {
+     "name": "Güney Kıbrıs Rum Yönetimi",
+     "geometry": "ada",
+     "fill": "#99F6E4",
+     "outline": "#0F766E",
+     "outlineWidth": 1.6,
+     "labelPoint": [
+      32.95,
+      34.88
+     ],
+     "description": "Günümüzde adanın güney kesimi GKRY'nin yönetimindedir. Larnaka ve Mağusa bu alanın doğusunda yer alır."
+    },
+    {
+     "name": "Kuzey Kıbrıs Türk Cumhuriyeti",
+     "geometry": "kuzey",
+     "fill": "#FECACA",
+     "outline": "#B91C1C",
+     "outlineWidth": 2.0,
+     "labelPoint": [
+      33.45,
+      35.28
+     ],
+     "description": "Günümüzde adanın kuzey kesimi Kuzey Kıbrıs Türk Cumhuriyeti tarafından yönetilir. Yaşayan müzik geleneği, halk dansları ve el sanatları bu dönemin yasayan mirasıdır."
+    }
+   ]
+  }
+ ]
+}

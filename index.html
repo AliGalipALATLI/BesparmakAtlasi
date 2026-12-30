@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="tr">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Kıbrıs Türk Kültürel Mirası — Etkileşimli Dijital Harita</title>
+		<meta
+			name="description"
+			content="Kıbrıs'taki tarihî ve kültürel mekânların konumlarını, taşıdığı değerlerini, tarihî hafızasını ve musiki değerlerini tek bir eş zamanlı zaman çizelgesi üzerinde keşfettiren çevrimdışı eğitim materyali."
+		/>
+		<link rel="stylesheet" href="css/tokens.css" />
+		<link rel="stylesheet" href="css/base.css" />
+		<link rel="stylesheet" href="css/layout.css" />
+		<link rel="stylesheet" href="css/components.css" />
+		<link rel="stylesheet" href="css/map.css" />
+	</head>
+	<body>
+		<div class="app" id="app">
+			<header class="topbar">
+				<div class="topbar__group topbar__group--left">
+					<img
+						class="topbar__logo"
+						src="assets/brand/logo-mark.png"
+						alt=""
+						aria-hidden="true"
+						width="94"
+						height="44"
+					/>
+					<img
+						class="topbar__wordmark"
+						src="assets/brand/logo-wordmark.png"
+						alt="Beşparmak Atlası"
+						width="82"
+						height="19"
+					/>
+				</div>
+				<div class="topbar__group topbar__group--center">
+					<button id="music-button" class="circle-button" type="button" title="Müzik arşivi (çekmece)" aria-label="Müzik arşivi">
+						<span aria-hidden="true">♪</span>
+					</button>
+					<div class="mode-toggle" role="group" aria-label="Harita modu">
+						<button id="mode-political" class="mode-toggle__pill is-active" type="button" aria-pressed="true">
+							Siyasi Harita
+						</button>
+						<button id="mode-monuments" class="mode-toggle__pill" type="button" aria-pressed="false">
+							Eserler Haritası
+						</button>
+					</div>
+				</div>
+			</header>
+
+			<main class="map-area">
+				<aside id="state-panel" class="state-panel" aria-live="polite">
+					<div class="state-panel__head">
+						<h2 class="state-panel__title" id="state-panel-title">—</h2>
+						<button id="state-panel-close" class="state-panel__close" type="button" title="Paneli kapat" aria-label="Paneli kapat">×</button>
+					</div>
+					<p class="state-panel__text" id="state-panel-text"></p>
+				</aside>
+				<aside id="work-panel" class="work-panel" aria-live="polite" aria-hidden="true" hidden>
+					<div class="work-panel__head">
+						<h2 class="work-panel__title" id="work-panel-title">Eserler</h2>
+						<button id="work-panel-close" class="work-panel__close" type="button" title="Paneli kapat" aria-label="Paneli kapat">×</button>
+					</div>
+					<p class="work-panel__meta" id="work-panel-meta"></p>
+					<ul class="work-panel__list" id="work-panel-list"></ul>
+				</aside>
+				<div class="map-canvas-host">
+					<canvas id="map-canvas" class="map-canvas" aria-label="Kıbrıs kültürel miras haritası"></canvas>
+				</div>
+				<div class="drawer-host" id="drawer-host">
+					<div class="drawer" id="drawer"></div>
+				</div>
+			</main>
+
+			<footer class="bottombar">
+				<section class="timeline-slider" id="timeline-slider" aria-label="Zaman çizelgesi">
+					<header class="timeline-slider__head">
+						<div class="timeline-slider__heading">
+							<span class="timeline-slider__year" id="year-readout">—</span>
+							<span class="timeline-slider__suffix" id="year-suffix"></span>
+						</div>
+
+						<div class="timeline-slider__actions">
+							<button
+								id="timeline-play"
+								class="timeline-slider__button timeline-slider__button--play"
+								type="button"
+								title="Zamanı oynat"
+								aria-pressed="false"
+							>
+								Oynat
+							</button>
+							<button id="timeline-prev" class="timeline-slider__button" type="button" title="Önceki döneme geç">
+								‹
+							</button>
+							<button id="timeline-next" class="timeline-slider__button" type="button" title="Sonraki döneme geç">
+								›
+							</button>
+						</div>
+					</header>
+
+					<canvas
+						id="timeline-rail"
+						class="timeline-slider__track"
+						role="slider"
+						tabindex="0"
+						aria-label="Zaman çizelgesi: sürükleyerek yıl seçin, ok tuşlarıyla dönemler arasında gezinin."
+						aria-valuemin="-1389"
+						aria-valuemax="2026"
+						aria-valuenow="2026"
+					></canvas>
+				</section>
+			</footer>
+		</div>
+
+		<dialog id="quiz-dialog" class="modal" aria-labelledby="quiz-title">
+			<h2 id="quiz-title" class="visually-hidden">Eğitim Modülü — Kıbrıs Kültürel Mirası</h2>
+		</dialog>
+
+		<dialog id="about-dialog" class="modal" aria-labelledby="about-title">
+			<h2 id="about-title" class="visually-hidden">Hakkımızda</h2>
+		</dialog>
+
+		<script type="module" src="js/main.js"></script>
+	</body>
+</html>

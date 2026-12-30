@@ -1,0 +1,3051 @@
+{
+	"note": "TÜBİTAK 'Eserler' klasöründeki kayıtların elle derlenmiş üst verisi. Her kayıt bir belge dosyasındaki (doc/num) maddeye karşılık gelir; açıklama metni belge dosyasından okunur. Koordinatlar tools/geocode_works.py ile OpenStreetMap/Nominatim'den çözülür.",
+	"records": [
+		{
+			"doc": "camiler",
+			"num": 1,
+			"docName": "ARABAHMET PAŞA CAMİİ",
+			"slug": "arabahmet-pasa-camii",
+			"name": "Arabahmet Paşa Camii",
+			"aliases": [
+				"Arap Ahmet Paşa Camii",
+				"Arapahmet Camii"
+			],
+			"district": "lefkosa",
+			"category": "cami",
+			"builtFrom": 1600,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Arapahmet Camii Lefkoşa",
+				"Arabahmet Paşa Camii Lefkoşa",
+				"Arap Ahmet Mosque Lefkoşa"
+			],
+			"note": "Yapım tarihi 16. yüzyıl sonu – 17. yüzyıl başı olarak tahmin edilmektedir. Arapahmet Mahallesi merkezi (OpenStreetMap). Arapahmet Mahallesi merkezi (OpenStreetMap). Arapahmet Mahallesi merkezi (OpenStreetMap). Arapahmet Mahallesi merkezi (OpenStreetMap). Arapahmet Mahallesi merkezi (OpenStreetMap). Arapahmet Mahallesi merkezi (OpenStreetMap). Arapahmet Mahallesi merkezi (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.176848,
+				"lng": 33.357368,
+				"wikiUrls": [
+					"https://tr.wikipedia.org/wiki/Arabahmet_Camii",
+					"https://www.openstreetmap.org/way/322111057"
+				]
+			},
+			"sourceQueries": [
+				"Arapahmet Mahallesi Lefkoşa"
+			]
+		},
+		{
+			"doc": "camiler",
+			"num": 2,
+			"docName": "BAYRAKTAR CAMİSİ",
+			"slug": "bayraktar-camisi",
+			"name": "Bayraktar Camisi",
+			"aliases": [
+				"Bayraktar Burcu Camii",
+				"Bayrakdar Gazi Camii"
+			],
+			"district": "lefkosa",
+			"category": "cami",
+			"builtFrom": 1571,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Bayraktar Camii Lefkoşa",
+				"Bayraktar Tower Lefkoşa",
+				"Bayraktar Burcu Lefkoşa"
+			],
+			"note": "Önce türbe, sonra cami olarak yapılmıştır.",
+			"coordinates": {
+				"lat": 35.169047,
+				"lng": 33.365424,
+				"osmUrl": "https://www.openstreetmap.org/way/723143896",
+				"wikiUrls": []
+			}
+		},
+		{
+			"doc": "camiler",
+			"num": 3,
+			"docName": "DÜKKANLARÖNÜ (TEYFİK-KARAMANZADE) CAMİSİ",
+			"slug": "dukkanlaronu-camisi",
+			"name": "Dükkanlarönü Camisi",
+			"aliases": [
+				"Teyfik-Karamanzade Camisi"
+			],
+			"district": "lefkosa",
+			"category": "cami",
+			"builtFrom": 1816,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Dükkanlarönü Camii Lefkoşa",
+				"Teyfik Karamanzade Camisi Lefkoşa"
+			],
+			"note": "1816 tarihli mermer yazıtta cami ve çeşmenin Tüccarbaşı Muhammed Bey tarafından yaptırıldığı yazılıdır. Baf Kapısı / Ermu Caddesi (OpenStreetMap). Baf Kapısı / Ermu Caddesi (OpenStreetMap). Baf Kapısı / Ermu Caddesi (OpenStreetMap). Baf Kapısı / Ermu Caddesi (OpenStreetMap). Baf Kapısı / Ermu Caddesi (OpenStreetMap). Baf Kapısı / Ermu Caddesi (OpenStreetMap). Baf Kapısı / Ermu Caddesi (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.173734,
+				"lng": 33.356723,
+				"osmUrl": "https://www.openstreetmap.org/way/1086932111"
+			},
+			"sourceQueries": [
+				"Baf Kapısı Lefkoşa"
+			]
+		},
+		{
+			"doc": "camiler",
+			"num": 4,
+			"docName": "HAYDARPAŞA (AĞALAR) CAMİSİ",
+			"slug": "haydarpaasa-camisi",
+			"name": "Haydarpaşa Camisi",
+			"aliases": [
+				"Ağalar Camisi",
+				"Haydar Ağa Camii"
+			],
+			"district": "lefkosa",
+			"category": "cami",
+			"builtFrom": 1573,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Haydarpaşa Camii Lefkoşa",
+				"Ağalar Camii Lefkoşa",
+				"Haydar Ağa Camii Lefkoşa"
+			],
+			"note": "XIV. yüzyıl sonlarında Güney Fransa Gotik-Alevi stilinde kilise olarak yapılmış, 1573'te camiye çevrilmiştir.",
+			"coordinates": {
+				"lat": 35.177476,
+				"lng": 33.366062,
+				"osmUrl": "https://www.openstreetmap.org/way/467058787",
+				"wikiUrls": []
+			}
+		},
+		{
+			"doc": "camiler",
+			"num": 5,
+			"docName": "İPLİK PAZARI CAMİSİ (KIBRIS MUHASILI HACI AHMET AĞA CAMİSİ)",
+			"slug": "iplik-pazari-camisi",
+			"name": "İplik Pazarı Camisi",
+			"aliases": [
+				"Kıbrıs Muhasılı Hacı Ahmet Ağa Camisi"
+			],
+			"district": "lefkosa",
+			"category": "cami",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"İplik Pazarı Camii Lefkoşa",
+				"Iplik Pazari Camii Lefkosa"
+			],
+			"note": "Yapım tarihi kayıtlarda yoktur; 1879 tarihli vakıf malları listesinde adı geçmektedir. İplik Pazarı Sokak, Büyük Hamam (OpenStreetMap). İplik Pazarı Sokak, Büyük Hamam (OpenStreetMap). İplik Pazarı Sokak, Büyük Hamam (OpenStreetMap). İplik Pazarı Sokak, Büyük Hamam (OpenStreetMap). İplik Pazarı Sokak, Büyük Hamam (OpenStreetMap). İplik Pazarı Sokak, Büyük Hamam (OpenStreetMap). İplik Pazarı Sokak, Büyük Hamam (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.176781,
+				"lng": 33.36168,
+				"osmUrl": "https://www.openstreetmap.org/way/238377747"
+			},
+			"sourceQueries": [
+				"Büyük Hamam Lefkoşa"
+			]
+		},
+		{
+			"doc": "camiler",
+			"num": 6,
+			"docName": "SARAYÖNÜ CAMİSİ (SARAY CAMİSİ-ORDUÖNÜ MESCİDİ) VE OKULU",
+			"slug": "sarayonu-camisi",
+			"name": "Sarayönü Camisi",
+			"aliases": [
+				"Saray Camisi",
+				"Orduönü Mescidi",
+				"Atatürk Meydanı Camisi"
+			],
+			"district": "lefkosa",
+			"category": "cami",
+			"builtFrom": 1820,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Saray Camisi Lefkoşa",
+				"Sarayönü Camii Lefkoşa",
+				"Atatürk Meydanı Lefkoşa cami"
+			],
+			"note": "Yapım 1820–1824 yıllarında Ali Paşa adına gerçekleştirilmiştir. Sarayönü Camii (OpenStreetMap). Sarayönü Camii (OpenStreetMap). Sarayönü Camii (OpenStreetMap). Sarayönü Camii (OpenStreetMap). Sarayönü Camii (OpenStreetMap). Sarayönü Camii (OpenStreetMap). Sarayönü Camii (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.177727,
+				"lng": 33.360575,
+				"osmUrl": "https://www.openstreetmap.org/way/399320051"
+			},
+			"sourceQueries": [
+				"Sarayönü Camii Lefkoşa"
+			]
+		},
+		{
+			"doc": "camiler",
+			"num": 7,
+			"docName": "SELİMİYE-AYASOFYA CAMİSİ",
+			"slug": "selimiye-ayasofya-camii",
+			"name": "Selimiye-Ayasofya Camii",
+			"aliases": [
+				"Selimiye Camii",
+				"Ayasofya Camii",
+				"Lefkoşa Ayasofyası"
+			],
+			"district": "lefkosa",
+			"category": "cami",
+			"builtFrom": 570,
+			"builtTo": null,
+			"eraSlug": "osmanli-oncesi",
+			"queries": [
+				"Selimiye Camii Lefkoşa",
+				"Ayasofya Camii Lefkoşa",
+				"Saint Sophia Cathedral Nicosia"
+			],
+			"note": "Yapı M.S. 6. yüzyılda Bizans döneminde bir Ortodox kilisesi olarak kurulmuş, 1570'te camiye çevrilmiştir.",
+			"coordinates": {
+				"lat": 35.176389,
+				"lng": 33.364444,
+				"osmUrl": "https://www.openstreetmap.org/way/28958071",
+				"wikiUrls": [
+					"https://tr.wikipedia.org/wiki/Selimiye_Camii_(Lefko%C5%9Fa)"
+				]
+			}
+		},
+		{
+			"doc": "camiler",
+			"num": 8,
+			"docName": "TAHTAGALA (TAHTAKALE) CAMİSİ",
+			"slug": "tahtagala-camisi",
+			"name": "Tahtagala Camisi",
+			"aliases": [
+				"Tahtakale Camisi",
+				"Taht-ul Kale Camisi"
+			],
+			"district": "lefkosa",
+			"category": "cami",
+			"builtFrom": 1827,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Tahtagala Camii Lefkoşa",
+				"Tahtakale Camii Lefkoşa"
+			],
+			"note": "18 Ocak 1827 tarihinde kurulan vakıf aracılığıyla yapılmıştır.",
+			"coordinates": {
+				"lat": 35.175076,
+				"lng": 33.369021,
+				"osmUrl": "https://www.openstreetmap.org/way/723143899",
+				"wikiUrls": []
+			}
+		},
+		{
+			"doc": "camiler",
+			"num": 9,
+			"docName": "TURUNÇLU (FETHİYE) CAMİSİ",
+			"slug": "turunclu-camisi",
+			"name": "Turunçlu Camisi",
+			"aliases": [
+				"Fethiye Camisi"
+			],
+			"district": "lefkosa",
+			"category": "cami",
+			"builtFrom": 1824,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Turunçlu Camii Lefkoşa",
+				"Fethiye Camii Lefkoşa"
+			],
+			"note": "1824/1825 yılında Kıbrıs muhassılı Seyyid Mehmet Emin Ağa tarafından yaptırılmıştır. Turunçlu Cami Sokak (OpenStreetMap). Turunçlu Cami Sokak (OpenStreetMap). Turunçlu Cami Sokak (OpenStreetMap). Turunçlu Cami Sokak (OpenStreetMap). Turunçlu Cami Sokak (OpenStreetMap). Turunçlu Cami Sokak (OpenStreetMap). Turunçlu Cami Sokak (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.175549,
+				"lng": 33.360796,
+				"osmUrl": "https://www.openstreetmap.org/way/527577933"
+			},
+			"sourceQueries": [
+				"Turunçlu Lefkoşa"
+			]
+		},
+		{
+			"doc": "camiler",
+			"num": 10,
+			"docName": "YENİ CAMİİ",
+			"slug": "yeni-camii-lefkosa",
+			"name": "Yeni Camii (Lefkoşa)",
+			"aliases": [
+				"Lefkoşa Yeni Camii"
+			],
+			"district": "lefkosa",
+			"category": "cami",
+			"builtFrom": 1571,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Yeni Camii Lefkoşa",
+				"Lefkoşa Yeni Cami",
+				"New Mosque Nicosia"
+			],
+			"note": "M.S. 14. yüzyılda St. Katerin Katedrali örneğinde gotik üslupta bir kilise olarak yapılmış, 1571'de camiye çevrilmiştir.",
+			"coordinates": {
+				"lat": 35.182287,
+				"lng": 33.373673,
+				"osmUrl": "https://www.openstreetmap.org/relation/18748081",
+				"wikiUrls": []
+			}
+		},
+		{
+			"doc": "camiler",
+			"num": 11,
+			"docName": "ABOHOR (CİHANGİR) CAMİSİ",
+			"slug": "abohor-camii",
+			"name": "Abohor Camii",
+			"aliases": [
+				"Cihangir Camii"
+			],
+			"village": "Abohor",
+			"district": "lefkosa",
+			"category": "cami",
+			"builtFrom": 1750,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Abohor Camii",
+				"Cihangir Camii Lefkoşa"
+			],
+			"note": "Mevcut caminin 18. yüzyılın ikinci yarısında inşa edildiği anlaşılmaktadır.",
+			"coordinates": {
+				"lat": 35.227483,
+				"lng": 33.513494,
+				"osmUrl": "https://www.openstreetmap.org/relation/16283786",
+				"wikiUrls": []
+			}
+		},
+		{
+			"doc": "camiler",
+			"num": 12,
+			"docName": "AFANYA (GAZİKÖY) CAMİSİ",
+			"slug": "afanya-camii",
+			"name": "Afanya Camisi",
+			"aliases": [
+				"Gaziköy Camisi"
+			],
+			"village": "Afanya",
+			"district": "magusa",
+			"category": "cami",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Afanya Camii Lefkoşa",
+				"Gaziköy Camii Lefkoşa"
+			],
+			"note": "Yapım tarihi bilinmemektedir; 1882'de mütevellileri Mustafa Çavuş ile Mehmet Çavuş olarak kayıtlıdır.",
+			"coordinates": {
+				"lat": 35.158119,
+				"lng": 33.586351,
+				"osmUrl": "https://www.openstreetmap.org/relation/16283794",
+				"wikiUrls": []
+			}
+		},
+		{
+			"doc": "camiler",
+			"num": 13,
+			"docName": "AMBELİGU (BAĞLIKÖY) MUSTAFA BİN ABDÜL AZİZ CAMİSİ",
+			"slug": "ambeligu-camii",
+			"name": "Ambeligu Camisi",
+			"aliases": [
+				"Bağlıköy Camii",
+				"Mustafa bin Abdül Aziz Camii"
+			],
+			"village": "Bağlıköy",
+			"district": "lefkosa",
+			"category": "cami",
+			"builtFrom": 1919,
+			"builtTo": null,
+			"eraSlug": "ingiliz-donem-2",
+			"queries": [
+				"Bağlıköy Camii Lefkoşa",
+				"Ambeligu Camii"
+			],
+			"note": "1919'da yıpranan caminin yeniden inşa edildiği kayıtlıdır.",
+			"coordinates": {
+				"lat": 35.120319,
+				"lng": 32.804057,
+				"osmUrl": "https://www.openstreetmap.org/relation/16264681",
+				"wikiUrls": []
+			}
+		},
+		{
+			"doc": "camiler",
+			"num": 14,
+			"docName": "ARÇOZ (YİĞİTLER) CAMİSİ",
+			"slug": "arcoz-camisi",
+			"name": "Arçoz Camisi",
+			"aliases": [
+				"Yiğitler Camii"
+			],
+			"village": "Yiğitler",
+			"district": "larnaka",
+			"category": "cami",
+			"builtFrom": 1900,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"queries": [
+				"Yiğitler Camii Lefkoşa",
+				"Arçoz Camisi"
+			],
+			"note": "Cami 1900'de köy okulunun yanına yaptırılmıştır.",
+			"coordinates": {
+				"lat": 35.089919,
+				"lng": 33.627897,
+				"osmUrl": "https://www.openstreetmap.org/relation/16283803",
+				"wikiUrls": []
+			}
+		},
+		{
+			"doc": "camiler",
+			"num": 15,
+			"docName": "AYAKEBİR (AYA-DİLEKKAYA) CAMİSİ",
+			"slug": "ayakebir-camii",
+			"name": "Ayakebir Camisi",
+			"aliases": [
+				"Aya-Dilekkaya Camii",
+				"Dilekkaya Camii"
+			],
+			"village": "Ayakebir",
+			"district": "lefkosa",
+			"category": "cami",
+			"builtFrom": 1890,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"queries": [
+				"Ayakebir Camii",
+				"Aya Dilekkaya Camii"
+			],
+			"note": "Yapımına 1891'den hemen önce başlanmış, yarım kalmıştır. Dilekkaya (Ayakebir) köyü (OpenStreetMap). Dilekkaya (Ayakebir) köyü (OpenStreetMap). Dilekkaya (Ayakebir) köyü (OpenStreetMap). Dilekkaya (Ayakebir) köyü (OpenStreetMap). Dilekkaya (Ayakebir) köyü (OpenStreetMap). Dilekkaya (Ayakebir) köyü (OpenStreetMap). Dilekkaya (Ayakebir) köyü (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.10911,
+				"lng": 33.564412,
+				"osmUrl": "https://www.openstreetmap.org/node/12833862100"
+			},
+			"sourceQueries": [
+				"Dilekkaya Camii"
+			]
+		},
+		{
+			"doc": "camiler",
+			"num": 16,
+			"docName": "BODAMYA (DERELİKÖY) CAMİSİ VE OKULU",
+			"slug": "bodamya-camii",
+			"name": "Bodamya Camisi",
+			"aliases": [
+				"Dereliköy Camii"
+			],
+			"village": "Bodamya",
+			"district": "lefkosa",
+			"category": "cami",
+			"builtFrom": 1931,
+			"builtTo": null,
+			"eraSlug": "ingiliz-donem-2",
+			"queries": [
+				"Bodamya Camii",
+				"Dereliköy Camii Lefkoşa"
+			],
+			"note": "Caminin inşası 7.1.1931 tarihli yazıyla belgelenmiştir.",
+			"coordinates": {
+				"lat": 35.042349,
+				"lng": 33.445564,
+				"osmUrl": "https://www.openstreetmap.org/node/5621692665",
+				"wikiUrls": []
+			}
+		},
+		{
+			"doc": "camiler",
+			"num": 17,
+			"docName": "DİZDARKÖY (NİSU) CAMİSİ",
+			"slug": "dizdarkoy-camii",
+			"name": "Dizdarköy Camisi",
+			"aliases": [
+				"Nisu Camii"
+			],
+			"village": "Nisu",
+			"district": "lefkosa",
+			"category": "cami",
+			"builtFrom": 1905,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"queries": [
+				"Nisu Camii Lefkoşa",
+				"Dizdarköy Camii"
+			],
+			"note": "Kapı üstündeki yazıt Ocak 1905 tarihlidir.",
+			"coordinates": {
+				"lat": 35.021139,
+				"lng": 33.389249,
+				"osmUrl": "https://www.openstreetmap.org/node/2109601903",
+				"wikiUrls": []
+			}
+		},
+		{
+			"doc": "camiler",
+			"num": 18,
+			"docName": "ELYE (DOĞANCI) CAMİSİ",
+			"slug": "elye-camii",
+			"name": "Elye Camisi",
+			"aliases": [
+				"Doğancı Camii"
+			],
+			"village": "Elye",
+			"district": "lefke",
+			"category": "cami",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Elye Camii Lefke",
+				"Doğancı Camii Lefke"
+			],
+			"note": "1841 tarihli muhasebe defterinde yer alan, 1893'ten önce varlığını sürdüren yapıdır. Lefke kasabası (köy adı kayıtlarda yok; OpenStreetMap). Lefke kasabası (köy adı kayıtlarda yok; OpenStreetMap). Lefke kasabası (köy adı kayıtlarda yok; OpenStreetMap). Lefke kasabası (köy adı kayıtlarda yok; OpenStreetMap). Lefke kasabası (köy adı kayıtlarda yok; OpenStreetMap). Lefke kasabası (köy adı kayıtlarda yok; OpenStreetMap). Lefke kasabası (köy adı kayıtlarda yok; OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.113781,
+				"lng": 32.849597,
+				"osmUrl": "https://www.openstreetmap.org/relation/16264693"
+			},
+			"sourceQueries": [
+				"Lefke"
+			]
+		},
+		{
+			"doc": "camiler",
+			"num": 19,
+			"docName": "GÖNYELİ CAMİSİ",
+			"slug": "gonyeli-camii",
+			"name": "Gönyeli Camisi",
+			"aliases": [],
+			"village": "Gönyeli",
+			"district": "lefkosa",
+			"category": "cami",
+			"builtFrom": 1905,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"queries": [
+				"Gönyeli Camii Lefkoşa"
+			],
+			"note": "Mevcut cami 1906'dan önce inşa edilmiştir; daha önce küçük bir mescit vardı.",
+			"coordinates": {
+				"lat": 35.216417,
+				"lng": 33.305817,
+				"osmUrl": "https://www.openstreetmap.org/relation/16283616",
+				"wikiUrls": []
+			}
+		},
+		{
+			"doc": "camiler",
+			"num": 20,
+			"docName": "KALAVAÇ CAMİSİ",
+			"slug": "kalavac-camii",
+			"name": "Kalavaç Camisi",
+			"aliases": [],
+			"village": "Kalavaç",
+			"district": "lefkosa",
+			"category": "cami",
+			"builtFrom": 1900,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"queries": [
+				"Kalavaç Camii Lefkoşa"
+			],
+			"note": "1900'de minare amacıyla yüksek bir platform yapılması için Evkaf İdaresi'nden yardım istenmiştir.",
+			"coordinates": {
+				"lat": 35.257759,
+				"lng": 33.548667,
+				"osmUrl": "https://www.openstreetmap.org/relation/16283783",
+				"wikiUrls": []
+			}
+		},
+		{
+			"doc": "camiler",
+			"num": 21,
+			"docName": "AĞA CAFER PAŞA CAMİSİ",
+			"slug": "aga-cafer-pasa-camii",
+			"name": "Ağa Cafer Paşa Camisi",
+			"aliases": [],
+			"district": "girne",
+			"category": "cami",
+			"builtFrom": 1589,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Ağa Cafer Paşa Camii Girne",
+				"Cafer Paşa Camii Girne"
+			],
+			"note": "1589/1590'da yaptırılmış, yanına sıbyan okulu inşa ettirilmiştir.",
+			"coordinates": {
+				"lat": 35.341212,
+				"lng": 33.320594,
+				"osmUrl": "https://www.openstreetmap.org/way/205139721",
+				"wikiUrls": [
+					"https://tr.wikipedia.org/wiki/A%C4%9Fa_Cafer_Pa%C5%9Fa_Camii"
+				]
+			}
+		},
+		{
+			"doc": "camiler",
+			"num": 22,
+			"docName": "AĞIRDAĞ CAMİSİ",
+			"slug": "agirdag-camii",
+			"name": "Ağırdağ Camisi",
+			"aliases": [],
+			"district": "girne",
+			"category": "cami",
+			"builtFrom": 1886,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"queries": [
+				"Ağırdağ Camii Girne"
+			],
+			"note": "Mevcut caminin 1886'da yapıldığı tahmin edilmektedir; minaresi 1971'de yapılmıştır. Ağırdağ köyü (OpenStreetMap). Ağırdağ köyü (OpenStreetMap). Ağırdağ köyü (OpenStreetMap). Ağırdağ köyü (OpenStreetMap). Ağırdağ köyü (OpenStreetMap). Ağırdağ köyü (OpenStreetMap). Ağırdağ köyü (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.296568,
+				"lng": 33.267723,
+				"osmUrl": "https://www.openstreetmap.org/relation/16272303"
+			},
+			"sourceQueries": [
+				"Ağırdağ"
+			]
+		},
+		{
+			"doc": "camiler",
+			"num": 23,
+			"docName": "FOTA (DAĞYOLU) CAMİSİ",
+			"slug": "fota-camii",
+			"name": "Fota Camisi",
+			"aliases": [
+				"Dağyolu Camii"
+			],
+			"district": "girne",
+			"category": "cami",
+			"builtFrom": 1906,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"queries": [
+				"Fota Camii Girne",
+				"Dağyolu Camii Girne"
+			],
+			"note": "21.6.1906 tarihli Evkaf kaydına dayanılarak yapıldığı kabul edilir; minaresi 1970'li yılların başında yapılmıştır. Dağyolu (Fota) köyü (OpenStreetMap). Dağyolu (Fota) köyü (OpenStreetMap). Dağyolu (Fota) köyü (OpenStreetMap). Dağyolu (Fota) köyü (OpenStreetMap). Dağyolu (Fota) köyü (OpenStreetMap). Dağyolu (Fota) köyü (OpenStreetMap). Dağyolu (Fota) köyü (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.264564,
+				"lng": 33.222091,
+				"osmUrl": "https://www.openstreetmap.org/relation/16272300"
+			},
+			"sourceQueries": [
+				"Dağyolu"
+			]
+		},
+		{
+			"doc": "camiler",
+			"num": 24,
+			"docName": "KAMBİLLİ (HİSARKÖY) HATİCE HATUN BİN MUSA CAMİSİ",
+			"slug": "kambilli-camii",
+			"name": "Kambilli Camisi",
+			"aliases": [
+				"Hisarköy Hatice Hatun Bin Musa Camii"
+			],
+			"village": "Hisarköy",
+			"district": "girne",
+			"category": "cami",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Hisarköy Camii Girne",
+				"Kambilli Camii"
+			],
+			"note": "Köyün en eski camisidir; Osmanlı döneminde yapıldığı belirtilmektedir.",
+			"coordinates": {
+				"lat": 35.301416,
+				"lng": 33.10786,
+				"osmUrl": "https://www.openstreetmap.org/relation/16272271",
+				"wikiUrls": []
+			}
+		},
+		{
+			"doc": "camiler",
+			"num": 25,
+			"docName": "KAZAFANA (OZANKÖY) HÜSEYİN BİN İSMAİL AĞA CAMİSİ (ÖMERİYE CAMİSİ)",
+			"slug": "kazafana-camii",
+			"name": "Kazafana Camisi",
+			"aliases": [
+				"Özanköy Camisi",
+				"Ömeriye Camisi (Özanköy)"
+			],
+			"village": "Kazafana",
+			"district": "girne",
+			"category": "cami",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Kazafana Camii Girne",
+				"Özanköy Camii Girne"
+			],
+			"note": "1917'den itibaren adı Ömeriye Camisi olarak geçmektedir. Özanköy (Kazafana) köyü (OpenStreetMap). Özanköy (Kazafana) köyü (OpenStreetMap). Özanköy (Kazafana) köyü (OpenStreetMap). Özanköy (Kazafana) köyü (OpenStreetMap). Özanköy (Kazafana) köyü (OpenStreetMap). Özanköy (Kazafana) köyü (OpenStreetMap). Özanköy (Kazafana) köyü (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.319551,
+				"lng": 33.353352,
+				"osmUrl": "https://www.openstreetmap.org/relation/16272380"
+			},
+			"sourceQueries": [
+				"Özanköy"
+			]
+		},
+		{
+			"doc": "camiler",
+			"num": 26,
+			"docName": "LAPTA HAYDARPAŞAZEDE MEHMET BEY CAMİSİ (LAPTA AŞAĞI CAMİ)",
+			"slug": "lapta-asagi-camii",
+			"name": "Lapta Aşağı Camisi",
+			"aliases": [
+				"Haydarpaşazede Mehmet Bey Camisi"
+			],
+			"district": "girne",
+			"category": "cami",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Lapta Aşağı Camii",
+				"Haydar Paşa Camii Lapta"
+			],
+			"note": "1875 tarihli arşiv belgesinde cami yanında sıbyan okulunun bulunduğu kayıtlıdır. Lapta köyü (OpenStreetMap). Lapta köyü (OpenStreetMap). Lapta köyü (OpenStreetMap). Lapta köyü (OpenStreetMap). Lapta köyü (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.338732,
+				"lng": 33.172279,
+				"osmUrl": "https://www.openstreetmap.org/relation/16272275"
+			},
+			"sourceQueries": [
+				"Lapta"
+			]
+		},
+		{
+			"doc": "camiler",
+			"num": 27,
+			"docName": "LAPTA SEYYİT MEHMET AĞA CAMİSİ (LAPTA YUKARI CAMİ)",
+			"slug": "lapta-yukari-camii",
+			"name": "Lapta Yukarı Camisi",
+			"aliases": [
+				"Seyyit Mehmet Ağa Camisi (Lapta)"
+			],
+			"district": "girne",
+			"category": "cami",
+			"builtFrom": 1888,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"queries": [
+				"Lapta Yukarı Camii",
+				"Seyyit Mehmet Ağa Camii Lapta"
+			],
+			"note": "Tamirine 28 Nisan 1888'de onay verilmiştir; asıl minaresi 1974'te yıkılmış, bugünkü minare 1976'da yapılmıştır. Lapta köyü (OpenStreetMap). Lapta köyü (OpenStreetMap). Lapta köyü (OpenStreetMap). Lapta köyü (OpenStreetMap). Lapta köyü (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.338732,
+				"lng": 33.172279,
+				"osmUrl": "https://www.openstreetmap.org/relation/16272275"
+			},
+			"sourceQueries": [
+				"Lapta"
+			]
+		},
+		{
+			"doc": "camiler",
+			"num": 28,
+			"docName": "TEMPLOS (ZEYTİNLİK) CAMİSİ",
+			"slug": "templos-camii",
+			"name": "Templos Camisi",
+			"aliases": [
+				"Zeytinlik Camii"
+			],
+			"village": "Zeytinlik",
+			"district": "girne",
+			"category": "cami",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Templos Camii Girne",
+				"Zeytinlik Camii Girne"
+			],
+			"note": "Vakıf muhasebesinin 1925'te tutulmuş olması yapımdan önce olduğunu gösterir; minaresi 1974'ten sonra yapılmıştır.",
+			"coordinates": {
+				"lat": 35.333183,
+				"lng": 33.291486,
+				"osmUrl": "https://www.openstreetmap.org/relation/16272387",
+				"wikiUrls": []
+			}
+		},
+		{
+			"doc": "camiler",
+			"num": 29,
+			"docName": "VASİLYA (KARŞIYAKA) CAMİSİ",
+			"slug": "vasilya-camii",
+			"name": "Vasilya Camisi",
+			"aliases": [
+				"Karşıyaka Camii"
+			],
+			"village": "Karşıyaka",
+			"district": "girne",
+			"category": "cami",
+			"builtFrom": 1571,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Vasilya Camii Girne",
+				"Karşıyaka Camii Girne"
+			],
+			"note": "Venedik dönemine ait temeller üzerine 1571'den sonra mescit ve okul binası yapılmış, 1940'ta üstüne oda eklenmiştir.",
+			"coordinates": {
+				"lat": 35.353306,
+				"lng": 33.118522,
+				"osmUrl": "https://www.openstreetmap.org/relation/16272269",
+				"wikiUrls": []
+			}
+		},
+		{
+			"doc": "camiler",
+			"num": 30,
+			"docName": "YORGOZ (TEPEBAŞI) BELİĞ PAŞA CAMİSİ",
+			"slug": "yorgoz-camisi",
+			"name": "Yorgoz Camisi",
+			"aliases": [
+				"Tepebaşı Camisi",
+				"Beliğ Paşa Camisi"
+			],
+			"village": "Tepebaşı",
+			"district": "girne",
+			"category": "cami",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Yorgoz Camii",
+				"Tepebaşı Camii Girne"
+			],
+			"note": "Yapımcı Ahmet Beliğ Paşa'dır (1851–1924); yapım tarihi kayıtlarda yoktur. Tepebaşı (Yorgoz) köyü (OpenStreetMap). Tepebaşı (Yorgoz) köyü (OpenStreetMap). Tepebaşı (Yorgoz) köyü (OpenStreetMap). Tepebaşı (Yorgoz) köyü (OpenStreetMap). Tepebaşı (Yorgoz) köyü (OpenStreetMap). Tepebaşı (Yorgoz) köyü (OpenStreetMap). Tepebaşı (Yorgoz) köyü (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.306155,
+				"lng": 33.053771,
+				"osmUrl": "https://www.openstreetmap.org/relation/16272264"
+			},
+			"sourceQueries": [
+				"Tepebaşı"
+			]
+		},
+		{
+			"doc": "camiler",
+			"num": 31,
+			"docName": "LALA MUSTAFA PAŞA CAMİSİ",
+			"slug": "lala-mustafa-pasa-camii",
+			"name": "Lala Mustafa Paşa Camisi",
+			"aliases": [
+				"Büyük Cami (Mağusa)",
+				"Mağusa Ayasofyası",
+				"Küçük Ayasofya"
+			],
+			"district": "magusa",
+			"category": "cami",
+			"builtFrom": 1358,
+			"builtTo": null,
+			"eraSlug": "osmanli-oncesi",
+			"queries": [
+				"Lala Mustafa Paşa Camii Mağusa",
+				"Saint Nicholas Cathedral Famagusta"
+			],
+			"note": "Lüzinyan döneminde gotik nizamda St. Nikolas Katedrali olarak yapılmış, 1571'de camiye çevrilmiştir; adı 1954'te verilmiştir.",
+			"coordinates": {
+				"lat": 35.125,
+				"lng": 33.942778,
+				"osmUrl": "https://www.openstreetmap.org/way/31746104",
+				"wikiUrls": [
+					"https://tr.wikipedia.org/wiki/Lala_Mustafa_Pa%C5%9Fa_Camii_(Ma%C4%9Fusa)"
+				]
+			}
+		},
+		{
+			"doc": "camiler",
+			"num": 32,
+			"docName": "ŞAM MÜFTÜSÜ MEHMET ÖMER EFENDİ (İBRAHİM EFENDİ) TÜRBESİ",
+			"slug": "sam-muftusu-mehmet-omer-efendi-turbesi",
+			"name": "Şam Müftüsü Mehmet Ömer Efendi Türbesi",
+			"aliases": [
+				"İbrahim Efendi Türbesi"
+			],
+			"district": "magusa",
+			"category": "turbe",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Şam Müftüsü Türbesi Mağusa",
+				"Mehmet Ömer Efendi Türbesi"
+			],
+			"coordinates": {
+				"lat": 35.125,
+				"lng": 33.942778,
+				"wikiUrls": [
+					"https://tr.wikipedia.org/wiki/Lala_Mustafa_Pa%C5%9Fa_Camii_(Ma%C4%9Fusa)"
+				]
+			},
+			"note": "Türbe, Namık Kemal Meydanı ile Lala Mustafa Paşa Camii arasındadır; koordinat cami kompleksinin merkezidir."
+		},
+		{
+			"doc": "camiler",
+			"num": 33,
+			"docName": "MUSTAFA ZÜHTÜ EFENDİ TÜRBESİ",
+			"slug": "mustafa-zuhtu-efendi-turbesi",
+			"name": "Mustafa Zühtü Efendi Türbesi",
+			"aliases": [],
+			"district": "magusa",
+			"category": "turbe",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Mustafa Zühtü Efendi Türbesi Mağusa"
+			],
+			"coordinates": {
+				"lat": 35.125,
+				"lng": 33.942778,
+				"wikiUrls": [
+					"https://tr.wikipedia.org/wiki/Lala_Mustafa_Pa%C5%9Fa_Camii_(Ma%C4%9Fusa)"
+				]
+			},
+			"note": "Türbe Lala Mustafa Paşa Camii'nin avlusunda bulunur; koordinat cami kompleksinin merkezidir."
+		},
+		{
+			"doc": "camiler",
+			"num": 32,
+			"docName": "SİNAN PAŞA CAMİSİ (BUĞDAY CAMİSİ)",
+			"slug": "sinan-pasa-camisi",
+			"name": "Sinan Paşa Camisi",
+			"aliases": [
+				"Buğday Camisi",
+				"St. Peter ve St. Paul Kilisesi"
+			],
+			"district": "magusa",
+			"category": "cami",
+			"builtFrom": 1358,
+			"builtTo": null,
+			"eraSlug": "osmanli-oncesi",
+			"queries": [
+				"Sinan Paşa Camii Mağusa",
+				"Buğday Camisi Mağusa",
+				"Saint Peter and Paul Church Famagusta"
+			],
+			"note": "Kilise 1358–1369 yılları arasında inşa edilmiş, Osmanlı fethi sonrası camiye çevrilmiştir.",
+			"coordinates": {
+				"lat": 35.124004,
+				"lng": 33.940576,
+				"osmUrl": "https://www.openstreetmap.org/way/116925189",
+				"wikiUrls": []
+			}
+		},
+		{
+			"doc": "camiler",
+			"num": 33,
+			"docName": "ARNAİ (KUZUCUK) CAMİSİ",
+			"slug": "arnai-camii",
+			"name": "Arnai Camisi",
+			"aliases": [
+				"Kuzucuk Camisi",
+				"Hacı Bahire Halil Kuzucuk Camisi"
+			],
+			"village": "Kuzucuk",
+			"district": "magusa",
+			"category": "cami",
+			"builtFrom": 1905,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"queries": [
+				"Arnai Camii Mağusa",
+				"Kuzucuk Camisi Mağusa"
+			],
+			"note": "İnşa 7.2.1905 tarihinde tamamlanmış, 1991'de İskender Hoca tarafından tazelenmiştir. Kuzucuk (Arnai) köyü (OpenStreetMap). Kuzucuk (Arnai) köyü (OpenStreetMap). Kuzucuk (Arnai) köyü (OpenStreetMap). Kuzucuk (Arnai) köyü (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.237347,
+				"lng": 33.860965,
+				"osmUrl": "https://www.openstreetmap.org/relation/16334942"
+			},
+			"sourceQueries": [
+				"Kuzucuk"
+			]
+		},
+		{
+			"doc": "camiler",
+			"num": 34,
+			"docName": "AVGALİDA (KURTULUŞ) CAMİSİ",
+			"slug": "avgalida-camii",
+			"name": "Avgalida Camisi",
+			"aliases": [
+				"Kurtuluş Camisi"
+			],
+			"village": "Kurtuluş",
+			"district": "magusa",
+			"category": "cami",
+			"builtFrom": 1919,
+			"builtTo": null,
+			"eraSlug": "ingiliz-donem-2",
+			"queries": [
+				"Avgalida Camisi Mağusa",
+				"Kurtuluş Camisi Mağusa"
+			],
+			"note": "Kilit taşında 1919 tarihi vardır. Kurtuluş (Avgalida) köyü (OpenStreetMap). Kurtuluş (Avgalida) köyü (OpenStreetMap). Kurtuluş (Avgalida) köyü (OpenStreetMap). Kurtuluş (Avgalida) köyü (OpenStreetMap). Kurtuluş (Avgalida) köyü (OpenStreetMap). Kurtuluş (Avgalida) köyü (OpenStreetMap). Kurtuluş (Avgalida) köyü (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.355337,
+				"lng": 33.962417,
+				"osmUrl": "https://www.openstreetmap.org/relation/16334933"
+			},
+			"sourceQueries": [
+				"Avgolida"
+			]
+		},
+		{
+			"doc": "camiler",
+			"num": 35,
+			"docName": "AYİOS ANDRONİKOS (YEŞİLKÖY) CAMİSİ VE OKULU",
+			"slug": "ayios-andronikos-camii",
+			"name": "Ayios Andronikos Camisi",
+			"aliases": [
+				"Yeşilköy Camii"
+			],
+			"village": "Yeşilköy",
+			"district": "magusa",
+			"category": "cami",
+			"builtFrom": 1936,
+			"builtTo": null,
+			"eraSlug": "ingiliz-donem-2",
+			"queries": [
+				"Yeşilköy Camii Karpaz",
+				"Ayios Andronikos Camii"
+			],
+			"note": "Şimdiki caminin yapımına 1936'da başlanmış, aynı yıl içinde tamamlanmıştır. Yeşilköy köyü (OpenStreetMap). Yeşilköy köyü (OpenStreetMap). Yeşilköy köyü (OpenStreetMap). Yeşilköy köyü (OpenStreetMap). Yeşilköy köyü (OpenStreetMap). Yeşilköy köyü (OpenStreetMap). Yeşilköy köyü (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.505035,
+				"lng": 34.162471,
+				"osmUrl": "https://www.openstreetmap.org/relation/16337164"
+			},
+			"sourceQueries": [
+				"Yeşilköy"
+			]
+		},
+		{
+			"doc": "camiler",
+			"num": 36,
+			"docName": "AY. THEODOROS (ÇAYOROVA) CAMİSİ",
+			"slug": "ay-theodoros-camii",
+			"name": "Ay. Theodoros Camisi",
+			"aliases": [
+				"Çayırova Camii"
+			],
+			"village": "Çayırova",
+			"district": "magusa",
+			"category": "cami",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Ay. Theodoros Camii",
+				"Çayırova Camii Karpaz"
+			],
+			"note": "Karpaz yarımadasındaki Çayırova köyünde yer alan caminin yapım tarihi kayıtlarda yoktur. Çayırova köyü (OpenStreetMap). Çayırova köyü (OpenStreetMap). Çayırova köyü (OpenStreetMap). Çayırova köyü (OpenStreetMap). Çayırova köyü (OpenStreetMap). Çayırova köyü (OpenStreetMap). Çayırova köyü (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.366036,
+				"lng": 34.029785,
+				"osmUrl": "https://www.openstreetmap.org/relation/16335164"
+			},
+			"sourceQueries": [
+				"Çayırova"
+			]
+		},
+		{
+			"doc": "camiler",
+			"num": 37,
+			"docName": "BLADAN (PLATANİ-ÇINARLI) CAMİSİ (YUSUF BİN OSMAN MESCİDİ)",
+			"slug": "bladan-camii",
+			"name": "Bladan Camisi",
+			"aliases": [
+				"Çınarlı Camii",
+				"Yusuf bin Osman Mescidi"
+			],
+			"village": "Çınarlı",
+			"district": "magusa",
+			"category": "cami",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Çınarlı Camii Mağusa",
+				"Bladan Camisi Mağusa"
+			],
+			"note": "Yapılış tarihi bilinmemektedir; 1905 tarihli belgede cami yapımı için arazi bağışı kayıtlıdır. Çınarlı köyü (OpenStreetMap). Çınarlı köyü (OpenStreetMap). Çınarlı köyü (OpenStreetMap). Çınarlı köyü (OpenStreetMap). Çınarlı köyü (OpenStreetMap). Çınarlı köyü (OpenStreetMap). Çınarlı köyü (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.333446,
+				"lng": 33.751508,
+				"osmUrl": "https://www.openstreetmap.org/relation/16300859"
+			},
+			"sourceQueries": [
+				"Çınarlı"
+			]
+		},
+		{
+			"doc": "camiler",
+			"num": 38,
+			"docName": "BLADANİSYO (PLADANİSYO-BALALAN) CAMİSİ",
+			"slug": "bladanisyo-camii",
+			"name": "Bladanisiyo Camisi",
+			"aliases": [
+				"Pladani Camisi",
+				"Balalan Camii"
+			],
+			"district": "magusa",
+			"category": "cami",
+			"builtFrom": 1641,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Balalan Camii Karpaz",
+				"Pladani Camisi Karpaz"
+			],
+			"note": "1641 tarihli caminin 11 Mart 1904 tarihli dilekçede harabeye döndüğü kayıtlıdır; kuzeydoğudaki minare 2000'de inşa edilmiştir. Balalan köyü (OpenStreetMap). Balalan köyü (OpenStreetMap). Balalan köyü (OpenStreetMap). Balalan köyü (OpenStreetMap). Balalan köyü (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.478357,
+				"lng": 34.106953,
+				"osmUrl": "https://www.openstreetmap.org/relation/16335160"
+			},
+			"sourceQueries": [
+				"Balalan"
+			]
+		},
+		{
+			"doc": "camiler",
+			"num": 39,
+			"docName": "ERGENEKON (AY. KHARTİON) CAMİSİ",
+			"slug": "ergenekon-camii",
+			"name": "Ergenekon Camisi",
+			"aliases": [
+				"Ay. Khartion Camisi"
+			],
+			"village": "Ergenekon",
+			"district": "magusa",
+			"category": "cami",
+			"builtFrom": 1905,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"queries": [
+				"Ergenekon Camisi Mağusa",
+				"Ay. Khartion Camii"
+			],
+			"note": "Yapımına Lefkoşa Ayasofya imamı Mehmet Salahi öncülük etmiştir; 1905'ten sonra yapıldığı tahmin edilmektedir. Ergenekon köyü (OpenStreetMap). Ergenekon köyü (OpenStreetMap). Ergenekon köyü (OpenStreetMap). Ergenekon köyü (OpenStreetMap). Ergenekon köyü (OpenStreetMap). Ergenekon köyü (OpenStreetMap). Ergenekon köyü (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.305117,
+				"lng": 33.604111,
+				"osmUrl": "https://www.openstreetmap.org/relation/16300864"
+			},
+			"sourceQueries": [
+				"Ergenekon"
+			]
+		},
+		{
+			"doc": "camiler",
+			"num": 40,
+			"docName": "GALATYA (MEHMETÇİK) CAMİSİ",
+			"slug": "galatya-camii",
+			"name": "Galatya Camisi",
+			"aliases": [
+				"Mehmetçik Camii"
+			],
+			"village": "Galatya",
+			"district": "magusa",
+			"category": "cami",
+			"builtFrom": 1875,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Galatya Camisi Dipkarpaz",
+				"Mehmetçik Camii"
+			],
+			"note": "Yapım tarihi 19. yüzyılın son çeyreğine denk gelmektedir. Galatya (Mehmetçik) köyü (OpenStreetMap). Galatya (Mehmetçik) köyü (OpenStreetMap). Galatya (Mehmetçik) köyü (OpenStreetMap). Galatya (Mehmetçik) köyü (OpenStreetMap). Galatya (Mehmetçik) köyü (OpenStreetMap). Galatya (Mehmetçik) köyü (OpenStreetMap). Galatya (Mehmetçik) köyü (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.422124,
+				"lng": 34.069327,
+				"osmUrl": "https://www.openstreetmap.org/way/697993991"
+			},
+			"sourceQueries": [
+				"Galatya"
+			]
+		},
+		{
+			"doc": "camiler",
+			"num": 41,
+			"docName": "KALEBURNU CAMİSİ",
+			"slug": "kaleburnu-camii",
+			"name": "Kaleburnu Camisi",
+			"aliases": [
+				"Yedi Şehitler Camisi"
+			],
+			"village": "Kaleburnu",
+			"district": "magusa",
+			"category": "cami",
+			"builtFrom": 1887,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"queries": [
+				"Kaleburnu Camisi Karpaz"
+			],
+			"note": "7.12.1887 tarihli belgede tamir gerektiği kayıtlıdır; minaresi 1968'de yapılmıştır. Kaleburnu köyü (OpenStreetMap). Kaleburnu köyü (OpenStreetMap). Kaleburnu köyü (OpenStreetMap). Kaleburnu köyü (OpenStreetMap). Kaleburnu köyü (OpenStreetMap). Kaleburnu köyü (OpenStreetMap). Kaleburnu köyü (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.522438,
+				"lng": 34.302665,
+				"osmUrl": "https://www.openstreetmap.org/relation/16337169"
+			},
+			"sourceQueries": [
+				"Kaleburnu"
+			]
+		},
+		{
+			"doc": "camiler",
+			"num": 42,
+			"docName": "KOMİKEBİR (BÜYÜK KONUK) CAMİSİ",
+			"slug": "komikebir-camii",
+			"name": "Komikebir Camisi",
+			"aliases": [
+				"Büyük Konuk Camii"
+			],
+			"village": "Komikebir",
+			"district": "magusa",
+			"category": "cami",
+			"builtFrom": 1952,
+			"builtTo": null,
+			"eraSlug": "cografya-antalya",
+			"queries": [
+				"Komikebir Camisi Karpaz",
+				"Büyük Konuk Camii"
+			],
+			"note": "11.2.1952 tarihinde eski caminin yıkılıp yenisinin yapılmasına karar verilmiştir. Büyükkonuk belediyesi merkezi (OpenStreetMap). Büyükkonuk belediyesi merkezi (OpenStreetMap). Büyükkonuk belediyesi merkezi (OpenStreetMap). Büyükkonuk belediyesi merkezi (OpenStreetMap). Büyükkonuk belediyesi merkezi (OpenStreetMap). Büyükkonuk belediyesi merkezi (OpenStreetMap). Büyükkonuk belediyesi merkezi (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.410439,
+				"lng": 33.993557,
+				"osmUrl": "https://www.openstreetmap.org/relation/16335157"
+			},
+			"sourceQueries": [
+				"Büyükkonuk"
+			]
+		},
+		{
+			"doc": "camiler",
+			"num": 43,
+			"docName": "MORA CAMİSİ",
+			"slug": "mora-camii",
+			"name": "Mora Camisi",
+			"aliases": [],
+			"village": "Mora",
+			"district": "lefkosa",
+			"category": "cami",
+			"builtFrom": 1909,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"queries": [
+				"Mora Camisi Mağusa"
+			],
+			"note": "Eski mescit 1901'de tehlikeli duruma geldiği için yıkılmış, yerine 1909'da yeni cami yapılmıştır. Meriç (Mora) köyü (OpenStreetMap). Meriç (Mora) köyü (OpenStreetMap). Meriç (Mora) köyü (OpenStreetMap). Meriç (Mora) köyü (OpenStreetMap). Meriç (Mora) köyü (OpenStreetMap). Meriç (Mora) köyü (OpenStreetMap). Meriç (Mora) köyü (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.173001,
+				"lng": 33.544184,
+				"osmUrl": "https://www.openstreetmap.org/relation/16283793"
+			},
+			"sourceQueries": [
+				"Mora"
+			]
+		},
+		{
+			"doc": "camiler",
+			"num": 44,
+			"docName": "YENNAĞRA (NERGİSLİ) CAMİSİ",
+			"slug": "yennagra-camii",
+			"name": "Yennağra Camisi",
+			"aliases": [
+				"Nergisli Camii"
+			],
+			"village": "Nergisli",
+			"district": "magusa",
+			"category": "cami",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Nergisli Camisi Mağusa",
+				"Yennağra Camisi"
+			],
+			"note": "Osmanlı dönemine ait çok eski bir camidir; vakıf malları listesinde Penaghra köy camisi olarak geçer.",
+			"coordinates": {
+				"lat": 35.218012,
+				"lng": 33.6985,
+				"osmUrl": "https://www.openstreetmap.org/relation/16300872",
+				"wikiUrls": []
+			}
+		},
+		{
+			"doc": "camiler",
+			"num": 45,
+			"docName": "LARNAKA CAM-İ KEBİR (LARNAKA ULU CAMİ)",
+			"slug": "larnaka-ulu-camii",
+			"name": "Larnaka Ulu Camii",
+			"aliases": [
+				"Larnaka Cam-i Kebir",
+				"Larnaka Büyük Camii"
+			],
+			"district": "larnaka",
+			"category": "cami",
+			"builtFrom": 1835,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Larnaka Ulu Camii",
+				"Cam-i Kebir Larnaka",
+				"Great Mosque Larnaca"
+			],
+			"note": "1835/1836'da Seyyit Elhaç Mehmet Ağa tarafından yaptırılmıştır; 16. yüzyıla ait bir Latin kilisesinden camiye çevrildiği düşünülmektedir. Larnaka Ulu Cami külliyesi (Büyük Hamam mekân kaydı). Larnaka Ulu Cami külliyesi (Büyük Hamam mekân kaydı). Larnaka Ulu Cami külliyesi (Büyük Hamam mekân kaydı). Larnaka Ulu Cami külliyesi (Büyük Hamam mekân kaydı). Larnaka Ulu Cami külliyesi (Büyük Hamam mekân kaydı). Larnaka Ulu Cami külliyesi (Büyük Hamam mekân kaydı). Larnaka Ulu Cami külliyesi (Büyük Hamam mekân kaydı).",
+			"coordinates": {
+				"lat": 34.91917,
+				"lng": 33.63083,
+				"wikiUrls": [
+					"https://tr.wikipedia.org/wiki/Larnaka"
+				]
+			},
+			"sourceQueries": [
+				"Larnaka Kalesi"
+			]
+		},
+		{
+			"doc": "camiler",
+			"num": 46,
+			"docName": "AYTOTTORO (BOĞAZİÇİ) CAMİSİ VE MEKTEBİ",
+			"slug": "ayottoro-camii",
+			"name": "Ayottoro Camisi",
+			"aliases": [
+				"Boğaziçi Camisi"
+			],
+			"village": "Boğaziçi",
+			"district": "magusa",
+			"category": "cami",
+			"builtFrom": 1896,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"queries": [
+				"Boğaziçi Camii Larnaka",
+				"Ayottoro Camisi"
+			],
+			"note": "Cami inşaatının 22.7.1896 tarihi civarında tamamlandığı kayıtlıdır.",
+			"coordinates": {
+				"lat": 35.269357,
+				"lng": 33.825688,
+				"osmUrl": "https://www.openstreetmap.org/relation/16334939",
+				"wikiUrls": []
+			}
+		},
+		{
+			"doc": "camiler",
+			"num": 47,
+			"docName": "DALİ ZİYA PAŞA CAMİSİ",
+			"slug": "ziya-pasa-camisi",
+			"name": "Ziya Paşa Camisi",
+			"aliases": [
+				"Dali Ziya Paşa Camisi"
+			],
+			"district": "larnaka",
+			"category": "cami",
+			"builtFrom": 1837,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Ziya Paşa Camisi Larnaka",
+				"Dali Camii Larnaka"
+			],
+			"note": "1837'de yaptırılmış, 1862/1863'te Sultan Abdülaziz adına düzenlenmiştir. Larnaka ilçe merkezi (köy adı kayıtlarda yok). Larnaka ilçe merkezi (köy adı kayıtlarda yok). Larnaka ilçe merkezi (köy adı kayıtlarda yok). Larnaka ilçe merkezi (köy adı kayıtlarda yok). Larnaka ilçe merkezi (köy adı kayıtlarda yok). Larnaka ilçe merkezi (köy adı kayıtlarda yok). Larnaka ilçe merkezi (köy adı kayıtlarda yok).",
+			"coordinates": {
+				"lat": 34.91917,
+				"lng": 33.63083,
+				"wikiUrls": [
+					"https://tr.wikipedia.org/wiki/Larnaka"
+				]
+			},
+			"sourceQueries": [
+				"Larnaka Kalesi"
+			]
+		},
+		{
+			"doc": "camiler",
+			"num": 48,
+			"docName": "LEFKARA CAMİSİ",
+			"slug": "lefkara-camii",
+			"name": "Lefkara Camisi",
+			"aliases": [
+				"Yukarı Lefkara Camisi"
+			],
+			"village": "Lefkara",
+			"district": "larnaka",
+			"category": "cami",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Lefkara Camisi Larnaka",
+				"Yukarı Lefkara Camisi"
+			],
+			"note": "Köyün eski camisinin adı 1879 tarihli vakıf malları listesinde yer almaktadır.",
+			"coordinates": {
+				"lat": 34.862695,
+				"lng": 33.316391,
+				"osmUrl": "https://www.openstreetmap.org/node/8241716943",
+				"wikiUrls": []
+			}
+		},
+		{
+			"doc": "camiler",
+			"num": 49,
+			"docName": "LİMASOL CAM-İ KEBİR (BÜYÜK CAMİ -ULU CAMİ)",
+			"slug": "limasol-ulu-camii",
+			"name": "Limasol Ulu Camii",
+			"aliases": [
+				"Limasol Büyük Camii",
+				"Limasol Cam-i Kebir"
+			],
+			"district": "larnaka",
+			"category": "cami",
+			"builtFrom": 1906,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"queries": [
+				"Limasol Ulu Camii",
+				"Limassol Grand Mosque",
+				"Limasol Büyük Cami"
+			],
+			"note": "Yeni cami 1906'da yapılmıştır; ortadaçağa ait bir kilisenin üzerine inşa edilmiştir. Limasol eski şehir merkezi, Anexartisias (OpenStreetMap). Limasol eski şehir merkezi, Anexartisias (OpenStreetMap). Limasol eski şehir merkezi, Anexartisias (OpenStreetMap). Limasol eski şehir merkezi, Anexartisias (OpenStreetMap). Limasol eski şehir merkezi, Anexartisias (OpenStreetMap). Limasol eski şehir merkezi, Anexartisias (OpenStreetMap). Limasol eski şehir merkezi, Anexartisias (OpenStreetMap).",
+			"coordinates": {
+				"lat": 34.67829,
+				"lng": 33.04456,
+				"osmUrl": "https://www.openstreetmap.org/way/543556733"
+			},
+			"sourceQueries": [
+				"Anexartisias Limassol"
+			]
+		},
+		{
+			"doc": "camiler",
+			"num": 50,
+			"docName": "ANOYİRA (TAŞLICA) CAMİSİ VE OKULU",
+			"slug": "anoyira-camii",
+			"name": "Anoyira Camisi",
+			"aliases": [
+				"Taşlıca Camisi"
+			],
+			"village": "Taşlıca",
+			"district": "magusa",
+			"category": "cami",
+			"builtFrom": 1912,
+			"builtTo": null,
+			"eraSlug": "ingiliz-donem-2",
+			"queries": [
+				"Anoyira Camisi Limasol",
+				"Taşlıca Camisi Limasol"
+			],
+			"note": "Eski cami 18.12.1912 tarihinde tamir edilmiştir; kuzeyindeki okul binası bugün Etnografya Müzesi olarak kullanılmaktadır.",
+			"coordinates": {
+				"lat": 35.469783,
+				"lng": 34.214029,
+				"osmUrl": "https://www.openstreetmap.org/relation/16337162",
+				"wikiUrls": []
+			}
+		},
+		{
+			"doc": "camiler",
+			"num": 51,
+			"docName": "AYTUMA (MERSİNLİ) CAMİSİ",
+			"slug": "aytuma-camii",
+			"name": "Aytuma Camisi",
+			"aliases": [
+				"Mersinli Camisi"
+			],
+			"village": "Mersinli",
+			"district": "larnaka",
+			"category": "cami",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Aytuma Camisi Limasol",
+				"Mersinli Camisi Limasol"
+			],
+			"note": "Limasol kazasına bağlı, bir zamanlar tamamı Türk olan köyün camisidir. Limasol ilçe merkezi (köy adı kayıtlarda yok). Limasol ilçe merkezi (köy adı kayıtlarda yok). Limasol ilçe merkezi (köy adı kayıtlarda yok). Limasol ilçe merkezi (köy adı kayıtlarda yok). Limasol ilçe merkezi (köy adı kayıtlarda yok). Limasol ilçe merkezi (köy adı kayıtlarda yok). Limasol ilçe merkezi (köy adı kayıtlarda yok).",
+			"coordinates": {
+				"lat": 34.68529,
+				"lng": 33.033266,
+				"osmUrl": "https://www.openstreetmap.org/way/524256143"
+			},
+			"sourceQueries": [
+				"Limasol"
+			]
+		},
+		{
+			"doc": "camiler",
+			"num": 52,
+			"docName": "GİLAN (CEYLAN) CAMİSİ",
+			"slug": "gilan-camii",
+			"name": "Gilan Camisi",
+			"aliases": [
+				"Ceylan Camisi"
+			],
+			"village": "Ceylan",
+			"district": "larnaka",
+			"category": "cami",
+			"builtFrom": 1647,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Gilan Camisi Limasol",
+				"Ceylan Camisi Limasol"
+			],
+			"note": "Giriş kapısı üstündeki yazıtta 1647'de inşa edildiği, 1824'te temelleri üzerine başka bir cami yapıldığı yazılıdır. Limasol ilçe merkezi (köy adı kayıtlarda yok). Limasol ilçe merkezi (köy adı kayıtlarda yok). Limasol ilçe merkezi (köy adı kayıtlarda yok). Limasol ilçe merkezi (köy adı kayıtlarda yok). Limasol ilçe merkezi (köy adı kayıtlarda yok). Limasol ilçe merkezi (köy adı kayıtlarda yok). Limasol ilçe merkezi (köy adı kayıtlarda yok).",
+			"coordinates": {
+				"lat": 34.68529,
+				"lng": 33.033266,
+				"osmUrl": "https://www.openstreetmap.org/way/10568781"
+			},
+			"sourceQueries": [
+				"Limasol"
+			]
+		},
+		{
+			"doc": "camiler",
+			"num": 53,
+			"docName": "MONYAT (ELMALI) CAMİSİ",
+			"slug": "monyat-camii",
+			"name": "Monyat Camisi",
+			"aliases": [
+				"Elmalı Camisi"
+			],
+			"village": "Elmalı",
+			"district": "larnaka",
+			"category": "cami",
+			"builtFrom": 1897,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"queries": [
+				"Monyat Camisi Limasol",
+				"Elmalı Camisi Limasol"
+			],
+			"note": "Hayırsever Tuzlalı Abdül Hamit Bey'in 1897–1918 yılları arasındaki hayır işlerinden biridir.",
+			"coordinates": {
+				"lat": 34.869138,
+				"lng": 32.895249,
+				"osmUrl": "https://www.openstreetmap.org/relation/13199835",
+				"wikiUrls": []
+			}
+		},
+		{
+			"doc": "camiler",
+			"num": 54,
+			"docName": "PRASTYO (EVDİM PRASTYOSU) CAMİSİ",
+			"slug": "prastyo-camii",
+			"name": "Prasyo Camisi",
+			"aliases": [
+				"Evdim Prasyosi Camisi"
+			],
+			"district": "larnaka",
+			"category": "cami",
+			"builtFrom": 1896,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"queries": [
+				"Prasyo Camisi Limasol",
+				"Evdim Prasyosi Camii"
+			],
+			"note": "Prasyo Osman Ağa Vakfı'nın 1896–1899 arasında yaptığı kayıtlıdır; kuzeybatısındaki çeşme 1953'te yapılmıştır. Limasol ilçe merkezi (köy adı kayıtlarda yok). Limasol ilçe merkezi (köy adı kayıtlarda yok). Limasol ilçe merkezi (köy adı kayıtlarda yok). Limasol ilçe merkezi (köy adı kayıtlarda yok). Limasol ilçe merkezi (köy adı kayıtlarda yok). Limasol ilçe merkezi (köy adı kayıtlarda yok). Limasol ilçe merkezi (köy adı kayıtlarda yok).",
+			"coordinates": {
+				"lat": 34.68529,
+				"lng": 33.033266,
+				"osmUrl": "https://www.openstreetmap.org/node/9331795"
+			},
+			"sourceQueries": [
+				"Limasol"
+			]
+		},
+		{
+			"doc": "camiler",
+			"num": 55,
+			"docName": "ANADYU (GÖRMELİ) CAMİSİ",
+			"slug": "anadyu-camii",
+			"name": "Anadyu Camisi",
+			"aliases": [
+				"Görmeli Camisi"
+			],
+			"village": "Görmeli",
+			"district": "larnaka",
+			"category": "cami",
+			"builtFrom": 1953,
+			"builtTo": null,
+			"eraSlug": "cografya-antalya",
+			"queries": [
+				"Anadyu Camisi Baf",
+				"Görmeli Camisi"
+			],
+			"note": "Köyün eski camisi 10.9.1953 tarihindeki Baf depreminde hasara uğradığı için depremden sonra yapılmıştır.",
+			"coordinates": {
+				"lat": 34.944471,
+				"lng": 32.566024,
+				"osmUrl": "https://www.openstreetmap.org/node/266429238",
+				"wikiUrls": []
+			}
+		},
+		{
+			"doc": "camiler",
+			"num": 56,
+			"docName": "ASPROYA (AKTEPE) CAMİSİ",
+			"slug": "asproya-camii",
+			"name": "Asproya Camisi",
+			"aliases": [
+				"Aktepe Camisi"
+			],
+			"village": "Aktepe",
+			"district": "larnaka",
+			"category": "cami",
+			"builtFrom": 1951,
+			"builtTo": null,
+			"eraSlug": "cografya-antalya",
+			"queries": [
+				"Asproya Camisi Baf",
+				"Aktepe Camisi Baf"
+			],
+			"note": "Köylüler 1951'de arazi satın alarak burada cami yapılmasını talep etmiştir. Baf ilçe merkezi (Aktepe köyü kayıtlarda yok). Baf ilçe merkezi (Aktepe köyü kayıtlarda yok). Baf ilçe merkezi (Aktepe köyü kayıtlarda yok). Baf ilçe merkezi (Aktepe köyü kayıtlarda yok). Baf ilçe merkezi (Aktepe köyü kayıtlarda yok). Baf ilçe merkezi (Aktepe köyü kayıtlarda yok). Baf ilçe merkezi (Aktepe köyü kayıtlarda yok).",
+			"coordinates": {
+				"lat": 34.779838,
+				"lng": 32.419336,
+				"osmUrl": "https://www.openstreetmap.org/node/12083287577"
+			},
+			"sourceQueries": [
+				"Baf Camii"
+			]
+		},
+		{
+			"doc": "camiler",
+			"num": 57,
+			"docName": "AYANNİ (AYDIN) ÖMERZADE OSMAN CAMİSİ",
+			"slug": "ayanni-camii",
+			"name": "Ayanni Camisi",
+			"aliases": [
+				"Aydın Camisi",
+				"Ömerzade Osman Camisi"
+			],
+			"village": "Ayanni",
+			"district": "larnaka",
+			"category": "cami",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Ayanni Camisi Baf",
+				"Aydın Camisi Baf"
+			],
+			"note": "Vakıf malları listesinde “Baf kazasında Ayalı (Ayanni) köyünde Ömerzade Osman Camisi” olarak geçer. Baf ilçe merkezi (Aydın köyü kayıtlarda yok). Baf ilçe merkezi (Aydın köyü kayıtlarda yok). Baf ilçe merkezi (Aydın köyü kayıtlarda yok). Baf ilçe merkezi (Aydın köyü kayıtlarda yok). Baf ilçe merkezi (Aydın köyü kayıtlarda yok). Baf ilçe merkezi (Aydın köyü kayıtlarda yok). Baf ilçe merkezi (Aydın köyü kayıtlarda yok).",
+			"coordinates": {
+				"lat": 34.779838,
+				"lng": 32.419336,
+				"osmUrl": "https://www.openstreetmap.org/way/1031719915"
+			},
+			"sourceQueries": [
+				"Baf Camii"
+			]
+		},
+		{
+			"doc": "camiler",
+			"num": 58,
+			"docName": "SUSUZ CAMİSİ",
+			"slug": "susuz-camii",
+			"name": "Susuz Camisi",
+			"aliases": [],
+			"village": "Susuz",
+			"district": "larnaka",
+			"category": "cami",
+			"builtFrom": 1882,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"queries": [
+				"Susuz Camisi Baf"
+			],
+			"note": "1882'den önce Mustafa Hüseyin tarafından inşa edilmişti.",
+			"coordinates": {
+				"lat": 34.733114,
+				"lng": 32.60255,
+				"osmUrl": "https://www.openstreetmap.org/node/266814713",
+				"wikiUrls": []
+			}
+		},
+		{
+			"doc": "camiler",
+			"num": 59,
+			"docName": "TERA (ÇAKIRLAR) CAMİSİ",
+			"slug": "tera-camii",
+			"name": "Tera Camisi",
+			"aliases": [
+				"Çakırlar Camisi"
+			],
+			"village": "Çakırlar",
+			"district": "larnaka",
+			"category": "cami",
+			"builtFrom": 1901,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"queries": [
+				"Tera Camisi Baf",
+				"Çakırlar Camisi Baf"
+			],
+			"note": "1901'den önce var olduğu Evkaf kayıtlarından anlaşılmaktadır; avludaki çeşmede 21 Nisan 1813 kaydı vardır.",
+			"coordinates": {
+				"lat": 34.965672,
+				"lng": 32.4248,
+				"osmUrl": "https://www.openstreetmap.org/node/267187327",
+				"wikiUrls": []
+			}
+		},
+		{
+			"doc": "camiler",
+			"num": 60,
+			"docName": "VRETÇÇA (DAĞAŞAN) CAMİSİ",
+			"slug": "vretcca-camii",
+			"name": "Vretça Camisi",
+			"aliases": [
+				"Dağaşan Camisi"
+			],
+			"village": "Dağaşan",
+			"district": "larnaka",
+			"category": "cami",
+			"builtFrom": 1905,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"queries": [
+				"Vretça Camisi Baf",
+				"Dağaşan Camisi Baf"
+			],
+			"note": "1905'te şimdiki alana cami yapımına başlanmıştır. Vretça (Dağaşan) köyü (OpenStreetMap). Vretça (Dağaşan) köyü (OpenStreetMap). Vretça (Dağaşan) köyü (OpenStreetMap). Vretça (Dağaşan) köyü (OpenStreetMap).",
+			"coordinates": {
+				"lat": 34.891265,
+				"lng": 32.657658,
+				"osmUrl": "https://www.openstreetmap.org/way/1273069336"
+			},
+			"sourceQueries": [
+				"Vretça"
+			]
+		},
+		{
+			"doc": "mescidler",
+			"num": 1,
+			"docName": "AKKAVUK (ABU KAVUK MEHMET PAŞA) MESCİDİ",
+			"slug": "akkavuk-mescidi",
+			"name": "Akkavuk Mescidi",
+			"aliases": [
+				"Abu Kavuk Mehmet Paşa Mescidi"
+			],
+			"district": "lefkosa",
+			"category": "mescit",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Akkavuk Mescidi Lefkoşa",
+				"Abu Kavuk Mescidi Lefkoşa"
+			],
+			"note": "Mescid yapımcısından dolayı bu adı almıştır. Akkavuk Mahallesi (OpenStreetMap). Akkavuk Mahallesi (OpenStreetMap). Akkavuk Mahallesi (OpenStreetMap). Akkavuk Mahallesi (OpenStreetMap). Akkavuk Mahallesi (OpenStreetMap). Akkavuk Mahallesi (OpenStreetMap). Akkavuk Mahallesi (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.181404,
+				"lng": 33.363973,
+				"osmUrl": "https://www.openstreetmap.org/relation/14191180"
+			},
+			"sourceQueries": [
+				"Akkavuk Lefkoşa"
+			]
+		},
+		{
+			"doc": "mescidler",
+			"num": 2,
+			"docName": "KANLI MESCİT (MAHMUT PAŞA MESCİDİ)",
+			"slug": "kanli-mescit",
+			"name": "Kanlı Mescit",
+			"aliases": [
+				"Mahmut Paşa Mescidi"
+			],
+			"district": "lefkosa",
+			"category": "mescit",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Kanlı Mescit Lefkoşa",
+				"Mahmut Paşa Mescidi Lefkoşa"
+			],
+			"note": "1866/67 tarihli emlak tahrir defterinde sekiz numara ile kayıtlıdır. Kanlı Mescit Sokak, Mahmutpaşa (OpenStreetMap). Kanlı Mescit Sokak, Mahmutpaşa (OpenStreetMap). Kanlı Mescit Sokak, Mahmutpaşa (OpenStreetMap). Kanlı Mescit Sokak, Mahmutpaşa (OpenStreetMap). Kanlı Mescit Sokak, Mahmutpaşa (OpenStreetMap). Kanlı Mescit Sokak, Mahmutpaşa (OpenStreetMap). Kanlı Mescit Sokak, Mahmutpaşa (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.179314,
+				"lng": 33.359158,
+				"osmUrl": "https://www.openstreetmap.org/way/1374505987"
+			},
+			"sourceQueries": [
+				"Kanlı Mescit Lefkoşa"
+			]
+		},
+		{
+			"doc": "mescidler",
+			"num": 3,
+			"docName": "DELİKİPOS MESCİDİ",
+			"slug": "delikipos-mescidi",
+			"name": "Delikipos Mescidi",
+			"aliases": [],
+			"district": "larnaka",
+			"category": "mescit",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Delikipos Mescidi",
+				"Delikipos Camii Larnaka"
+			],
+			"note": "5.2.1893 tarihinden önce var olduğu Evkaf arşiv kayıtlarında bulunmaktadır. Delikipos köyü (OpenStreetMap). Delikipos köyü (OpenStreetMap). Delikipos köyü (OpenStreetMap). Delikipos köyü (OpenStreetMap). Delikipos köyü (OpenStreetMap). Delikipos köyü (OpenStreetMap). Delikipos köyü (OpenStreetMap).",
+			"coordinates": {
+				"lat": 34.917757,
+				"lng": 33.362221,
+				"osmUrl": "https://www.openstreetmap.org/node/1191395808"
+			},
+			"sourceQueries": [
+				"Delikipos"
+			]
+		},
+		{
+			"doc": "mescidler",
+			"num": 4,
+			"docName": "KARABABA (KARA BUBA) MESCİDİ",
+			"slug": "karababa-mescidi",
+			"name": "Karababa Mescidi",
+			"aliases": [
+				"Kara Buba Mescidi"
+			],
+			"district": "lefkosa",
+			"category": "mescit",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Karababa Mescidi Lefkoşa",
+				"Kara Buba Mescidi Lefkoşa"
+			],
+			"note": "Türbedeki mezarın Kadiri-Rufai-Nakşibendi tarikatı şeyhlerinden Karababa'ya ait olduğuna inanılır. Karababa Sokak (OpenStreetMap). Karababa Sokak (OpenStreetMap). Karababa Sokak (OpenStreetMap). Karababa Sokak (OpenStreetMap). Karababa Sokak (OpenStreetMap). Karababa Sokak (OpenStreetMap). Karababa Sokak (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.176248,
+				"lng": 33.367206,
+				"osmUrl": "https://www.openstreetmap.org/way/1363580941"
+			},
+			"sourceQueries": [
+				"Karababa Lefkoşa"
+			]
+		},
+		{
+			"doc": "mescidler",
+			"num": 5,
+			"docName": "NÖVBETHANE MESCİDİ",
+			"slug": "novbethane-mescidi",
+			"name": "Növbethane Mescidi",
+			"aliases": [],
+			"district": "lefkosa",
+			"category": "mescit",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Növbethane Mescidi Lefkoşa"
+			],
+			"note": "15.11.1878 tarihli beratla imamlığa Hafız Mustafa Efendi'nin getirildiği kayıttadır. Atatürk Meydanı; Növbethane kapısının bulunduğu yer (OpenStreetMap). Atatürk Meydanı; Növbethane kapısının bulunduğu yer (OpenStreetMap). Atatürk Meydanı; Növbethane kapısının bulunduğu yer (OpenStreetMap). Atatürk Meydanı; Növbethane kapısının bulunduğu yer (OpenStreetMap). Atatürk Meydanı; Növbethane kapısının bulunduğu yer (OpenStreetMap). Atatürk Meydanı; Növbethane kapısının bulunduğu yer (OpenStreetMap). Atatürk Meydanı; Növbethane kapısının bulunduğu yer (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.17794,
+				"lng": 33.360912,
+				"osmUrl": "https://www.openstreetmap.org/way/697772851"
+			},
+			"sourceQueries": [
+				"Atatürk Meydanı Lefkoşa"
+			]
+		},
+		{
+			"doc": "mescidler",
+			"num": 6,
+			"docName": "ORNUTA HACI HAMİD MESCİDİ",
+			"slug": "ornuta-haci-hamid-mescidi",
+			"name": "Ornuta Hacı Hamid Mescidi",
+			"aliases": [
+				"Ornuta Mescidi"
+			],
+			"village": "Afanya",
+			"district": "magusa",
+			"category": "mescit",
+			"builtFrom": 1901,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"queries": [
+				"Ornuta Mescidi Lefkoşa",
+				"Ornuta Camii"
+			],
+			"note": "Afanya ile Aya köyleri yol kavşağının güneybatısında 1901'de yaptırılmıştır.",
+			"coordinates": {
+				"lat": 35.158119,
+				"lng": 33.586351,
+				"osmUrl": "https://www.openstreetmap.org/relation/16283794",
+				"wikiUrls": []
+			}
+		},
+		{
+			"doc": "mescidler",
+			"num": 7,
+			"docName": "ORUNDA MECLİSİ",
+			"slug": "orunda-meclisi",
+			"name": "Orunda Meclisi",
+			"aliases": [
+				"Orunda Mescidi"
+			],
+			"village": "Orunda",
+			"district": "lefkosa",
+			"category": "mescit",
+			"builtFrom": 1888,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"queries": [
+				"Orunda Mescidi Lefkoşa",
+				"Orunda Camii Lefkoşa"
+			],
+			"note": "1888 itibarıyla tamir edilmesi gerektiğine dair talep Evkaf belgelerinde yer alır; 19. yüzyılda inşa edildiği düşünülmektedir. Orunda köyü (OpenStreetMap). Orunda köyü (OpenStreetMap). Orunda köyü (OpenStreetMap). Orunda köyü (OpenStreetMap). Orunda köyü (OpenStreetMap). Orunda köyü (OpenStreetMap). Orunda köyü (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.101424,
+				"lng": 33.093839,
+				"osmUrl": "https://www.openstreetmap.org/node/5619876572"
+			},
+			"sourceQueries": [
+				"Orunda"
+			]
+		},
+		{
+			"doc": "mescidler",
+			"num": 8,
+			"docName": "TABAKHANE (DEBBAĞHANE-ÇEKTİROĞLU) MESCİDİ",
+			"slug": "tabakhane-mescidi",
+			"name": "Tabakhane Mescidi",
+			"aliases": [
+				"Debbağhane Mescidi",
+				"Çektiroğlu Mescidi"
+			],
+			"district": "lefkosa",
+			"category": "mescit",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Tabakhane Mescidi Lefkoşa",
+				"Çektiroğlu Mescidi Lefkoşa"
+			],
+			"note": "Mescid ve yanındaki sıbyan mektebi Ruznameci Mehmet Efendi tarafından yaptırılmıştır. Agios Andreas (Tophane) mahallesi (OpenStreetMap). Agios Andreas (Tophane) mahallesi (OpenStreetMap). Agios Andreas (Tophane) mahallesi (OpenStreetMap). Agios Andreas (Tophane) mahallesi (OpenStreetMap). Agios Andreas (Tophane) mahallesi (OpenStreetMap). Agios Andreas (Tophane) mahallesi (OpenStreetMap). Agios Andreas (Tophane) mahallesi (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.173806,
+				"lng": 33.348296,
+				"osmUrl": "https://www.openstreetmap.org/relation/18748077"
+			},
+			"sourceQueries": [
+				"Tophane Lefkoşa"
+			]
+		},
+		{
+			"doc": "mescidler",
+			"num": 9,
+			"docName": "TOPHANE MESCİDİ",
+			"slug": "tophane-mescidi",
+			"name": "Tophane Mescidi",
+			"aliases": [],
+			"district": "lefkosa",
+			"category": "mescit",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Tophane Mescidi Lefkoşa"
+			],
+			"note": "Kıbrıs Vakıf Malları listesinde “Lefkoşa'da Tophane Mescidi” olarak geçer. Agios Andreas (Tophane) mahallesi (OpenStreetMap). Agios Andreas (Tophane) mahallesi (OpenStreetMap). Agios Andreas (Tophane) mahallesi (OpenStreetMap). Agios Andreas (Tophane) mahallesi (OpenStreetMap). Agios Andreas (Tophane) mahallesi (OpenStreetMap). Agios Andreas (Tophane) mahallesi (OpenStreetMap). Agios Andreas (Tophane) mahallesi (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.173806,
+				"lng": 33.348296,
+				"osmUrl": "https://www.openstreetmap.org/relation/18748077"
+			},
+			"sourceQueries": [
+				"Tophane Lefkoşa"
+			]
+		},
+		{
+			"doc": "mescidler",
+			"num": 10,
+			"docName": "AKKULE MESCİDİ",
+			"slug": "akkule-mescidi",
+			"name": "Akkule Mescidi",
+			"aliases": [],
+			"district": "magusa",
+			"category": "mescit",
+			"builtFrom": 1618,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Akkule Mescidi Mağusa",
+				"Akkule Mağusa"
+			],
+			"note": "Mağusa'nın orijinal kara kapısı geçidinin şehre bakan tarafında 1618/19'da yapılmıştır. Akkule Sokak (OpenStreetMap). Akkule Sokak (OpenStreetMap). Akkule Sokak (OpenStreetMap). Akkule Sokak (OpenStreetMap). Akkule Sokak (OpenStreetMap). Akkule Sokak (OpenStreetMap). Akkule Sokak (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.12223,
+				"lng": 33.939828,
+				"osmUrl": "https://www.openstreetmap.org/way/31746188"
+			},
+			"sourceQueries": [
+				"Akkule Mağusa"
+			]
+		},
+		{
+			"doc": "mescidler",
+			"num": 11,
+			"docName": "BİLAL AĞA MESCİDİ",
+			"slug": "bilal-aga-mescidi",
+			"name": "Bilal Ağa Mescidi",
+			"aliases": [
+				"Varoshia Camisi"
+			],
+			"district": "magusa",
+			"category": "mescit",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Bilal Ağa Mescidi Mağusa",
+				"Varoshia Camisi Mağusa"
+			],
+			"note": "İngiliz dönemine ait resmi kayıtlarda “Bilal Ağa Mescidi” ve “Varoshia Camisi” olarak geçer. Mağusa sur içi / Maraş (OpenStreetMap). Mağusa sur içi / Maraş (OpenStreetMap). Mağusa sur içi / Maraş (OpenStreetMap). Mağusa sur içi / Maraş (OpenStreetMap). Mağusa sur içi / Maraş (OpenStreetMap). Mağusa sur içi / Maraş (OpenStreetMap). Mağusa sur içi / Maraş (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.124828,
+				"lng": 33.941709,
+				"osmUrl": "https://www.openstreetmap.org/node/11691620565"
+			},
+			"sourceQueries": [
+				"Mağusa Suriçi"
+			]
+		},
+		{
+			"doc": "mescidler",
+			"num": 12,
+			"docName": "LİTRANGOMİ (BOLTAŞLI) MESCİDİ VE OKULU",
+			"slug": "litrangomi-mescidi",
+			"name": "Litrangomi Mescidi",
+			"aliases": [
+				"Boltaşlı Mescidi"
+			],
+			"village": "Boltaşlı",
+			"district": "magusa",
+			"category": "mescit",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Boltaşlı Mescidi Mağusa",
+				"Litrangomi Mescidi"
+			],
+			"note": "Tuzlalı Abdülhamit (Hacı Hamit) Bey'in yardımlarıyla yapılmaya başlanmıştır. Boltaşlı köyü (OpenStreetMap). Boltaşlı köyü (OpenStreetMap). Boltaşlı köyü (OpenStreetMap). Boltaşlı köyü (OpenStreetMap). Boltaşlı köyü (OpenStreetMap). Boltaşlı köyü (OpenStreetMap). Boltaşlı köyü (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.478094,
+				"lng": 34.167402,
+				"osmUrl": "https://www.openstreetmap.org/relation/16337160"
+			},
+			"sourceQueries": [
+				"Boltaşlı"
+			]
+		},
+		{
+			"doc": "mescidler",
+			"num": 13,
+			"docName": "HASAN AĞA MESCİDİ (LiMASOL KALE MESCİDİ)",
+			"slug": "hasan-aga-mescidi",
+			"name": "Hasan Ağa Mescidi",
+			"aliases": [
+				"Limasol Kale Mescidi"
+			],
+			"district": "larnaka",
+			"category": "mescit",
+			"builtFrom": 1900,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"queries": [
+				"Hasan Ağa Mescidi Limasol",
+				"Limasol Kalesi"
+			],
+			"note": "Limasol Kalesi'nin alt katındaki büyük oda mescide dönüştürülmüş, 1900/1901'de Hasan Ağa tarafından yenilenmiştir.",
+			"coordinates": {
+				"lat": 34.665257,
+				"lng": 32.934115,
+				"osmUrl": "https://www.openstreetmap.org/way/83759314",
+				"wikiUrls": []
+			}
+		},
+		{
+			"doc": "mescidler",
+			"num": 14,
+			"docName": "DİP (AŞAĞI) BAF MESCİDİ",
+			"slug": "dip-baf-mescidi",
+			"name": "Dip (Aşağı Baf) Mescidi",
+			"aliases": [
+				"Aşağı Baf Mescidi"
+			],
+			"village": "Aşağı Baf",
+			"district": "larnaka",
+			"category": "mescit",
+			"builtFrom": 1927,
+			"builtTo": null,
+			"eraSlug": "ingiliz-donem-2",
+			"queries": [
+				"Aşağı Baf Mescidi",
+				"Dip Baf Camii"
+			],
+			"note": "1908'den önce yıkılan eski caminin yerine 1927'de yeniden yapıldığı tahmin edilmektedir. Aşağı Baf (Dip) köyü (OpenStreetMap). Aşağı Baf (Dip) köyü (OpenStreetMap). Aşağı Baf (Dip) köyü (OpenStreetMap). Aşağı Baf (Dip) köyü (OpenStreetMap). Aşağı Baf (Dip) köyü (OpenStreetMap). Aşağı Baf (Dip) köyü (OpenStreetMap). Aşağı Baf (Dip) köyü (OpenStreetMap).",
+			"coordinates": {
+				"lat": 34.758759,
+				"lng": 32.410083,
+				"osmUrl": "https://www.openstreetmap.org/node/60392364"
+			},
+			"sourceQueries": [
+				"Aşağı Baf"
+			]
+		},
+		{
+			"doc": "hamamlar",
+			"num": 1,
+			"docName": "BÜYÜK HAMAM",
+			"slug": "buyuk-hamam-lefkosa",
+			"name": "Büyük Hamam (Lefkoşa)",
+			"aliases": [
+				"Lefkoşa Büyük Hamamı"
+			],
+			"district": "lefkosa",
+			"category": "hamam",
+			"builtFrom": 1800,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Büyük Hamam Lefkoşa",
+				"Great Hamam Nicosia"
+			],
+			"note": "19. yüzyılda yapılmış, Lala Mustafa Paşa Vakfı'na ait olmuştur.",
+			"coordinates": {
+				"lat": 35.176667,
+				"lng": 33.361667,
+				"osmUrl": "https://www.openstreetmap.org/way/238377747",
+				"wikiUrls": [
+					"https://tr.wikipedia.org/wiki/B%C3%BCy%C3%BCk_Hamam_(Lefko%C5%9Fa)"
+				]
+			}
+		},
+		{
+			"doc": "hamamlar",
+			"num": 2,
+			"docName": "KORKUT HAMAMI",
+			"slug": "korkut-hamami",
+			"name": "Korkut Hamamı",
+			"aliases": [
+				"Çukur Hamam"
+			],
+			"district": "lefkosa",
+			"category": "hamam",
+			"builtFrom": 1895,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"queries": [
+				"Korkut Hamamı Lefkoşa",
+				"Çukur Hamam Lefkoşa"
+			],
+			"note": "1895 itibarıyla suyunu yanındaki Turunçlu Camii'den aldığı arşiv belgelerinde kayıtlıdır.",
+			"coordinates": {
+				"lat": 35.176111,
+				"lng": 33.359167,
+				"osmUrl": "",
+				"wikiUrls": [
+					"https://tr.wikipedia.org/wiki/Arabahmet_Camii",
+					"https://www.openstreetmap.org/way/322111057"
+				]
+			}
+		},
+		{
+			"doc": "hamamlar",
+			"num": 3,
+			"docName": "EMİR HAMAMI (KADINLAR HAMAMI)",
+			"slug": "emir-hamami",
+			"name": "Emir Hamamı",
+			"aliases": [
+				"Kadınlar Hamamı"
+			],
+			"district": "lefkosa",
+			"category": "hamam",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Emir Hamamı Lefkoşa",
+				"Kadınlar Hamamı Lefkoşa"
+			],
+			"note": "Çoğu bölümü günümüze gelememiştir. Lefkoşa sur içi referans noktası (Bandabuliya mekân kaydı). Lefkoşa sur içi referans noktası (Bandabuliya mekân kaydı). Lefkoşa sur içi referans noktası (Bandabuliya mekân kaydı). Lefkoşa sur içi referans noktası (Bandabuliya mekân kaydı). Lefkoşa sur içi referans noktası (Bandabuliya mekân kaydı). Lefkoşa sur içi referans noktası (Bandabuliya mekân kaydı). Lefkoşa sur içi referans noktası (Bandabuliya mekân kaydı).",
+			"coordinates": {
+				"lat": 35.175556,
+				"lng": 33.364444,
+				"wikiUrls": [
+					"https://tr.wikipedia.org/wiki/Arap_Ahmed_Medresesi"
+				]
+			}
+		},
+		{
+			"doc": "hamamlar",
+			"num": 4,
+			"docName": "TANDİ’NİN HAMAMI",
+			"slug": "tandinin-hamami",
+			"name": "Tandi'nin Hamamı",
+			"aliases": [],
+			"district": "lefkosa",
+			"category": "hamam",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Tandi'nin Hamamı Lefkoşa",
+				"Tandinin Hamami Lefkosa"
+			],
+			"note": "Klasik Osmanlı mimarisine sahiptir; kuzeybatı eyvanı sonradan kapatılmıştır.",
+			"coordinates": {
+				"lat": 35.178611,
+				"lng": 33.368611,
+				"osmUrl": "",
+				"wikiUrls": [
+					"https://tr.wikipedia.org/wiki/Haydarpa%C5%9Fa_Camii"
+				]
+			}
+		},
+		{
+			"doc": "hamamlar",
+			"num": 5,
+			"docName": "ELMASLI HAMAM",
+			"slug": "elmasli-hamam",
+			"name": "Elmaslı Hamam",
+			"aliases": [
+				"Asmalı Meydanı Hamamı"
+			],
+			"district": "lefkosa",
+			"category": "hamam",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Elmaslı Hamam Lefkoşa",
+				"Asmalı Meydanı Lefkoşa"
+			],
+			"note": "Asmalı Meydanında bulunur. Asmalı Meydanı çevresi (mekân kaydı). Asmalı Meydanı çevresi (mekân kaydı). Asmalı Meydanı çevresi (mekân kaydı). Asmalı Meydanı çevresi (mekân kaydı). Asmalı Meydanı çevresi (mekân kaydı). Asmalı Meydanı çevresi (mekân kaydı). Asmalı Meydanı çevresi (mekân kaydı).",
+			"coordinates": {
+				"lat": 35.176944,
+				"lng": 33.3625,
+				"wikiUrls": [
+					"https://tr.wikipedia.org/wiki/Akkavuk_Mescidi"
+				]
+			}
+		},
+		{
+			"doc": "hamamlar",
+			"num": 6,
+			"docName": "ÖMERGE HAMAMI",
+			"slug": "omerge-hamami",
+			"name": "Ömerge Hamamı",
+			"aliases": [
+				"Hamam-ı Cedid",
+				"Yeni Hamam (Lefkoşa)"
+			],
+			"district": "lefkosa",
+			"category": "hamam",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Ömerge Hamamı Lefkoşa",
+				"Hamam-ı Cedid Lefkoşa"
+			],
+			"note": "İlk hamam yıkıldıktan sonra daha büyüğü yapılmıştır; 2003–2004 arasında restore edilmiştir. Lefkoşa sur içi referans noktası (Bandabuliya mekân kaydı). Lefkoşa sur içi referans noktası (Bandabuliya mekân kaydı). Lefkoşa sur içi referans noktası (Bandabuliya mekân kaydı). Lefkoşa sur içi referans noktası (Bandabuliya mekân kaydı). Lefkoşa sur içi referans noktası (Bandabuliya mekân kaydı). Lefkoşa sur içi referans noktası (Bandabuliya mekân kaydı). Lefkoşa sur içi referans noktası (Bandabuliya mekân kaydı).",
+			"coordinates": {
+				"lat": 35.175556,
+				"lng": 33.364444,
+				"wikiUrls": [
+					"https://tr.wikipedia.org/wiki/Arap_Ahmed_Medresesi"
+				]
+			}
+		},
+		{
+			"doc": "hamamlar",
+			"num": 7,
+			"docName": "CAFER PAŞA HAMAMI",
+			"slug": "cafer-pasa-hamami",
+			"name": "Cafer Paşa Hamamı",
+			"aliases": [],
+			"district": "magusa",
+			"category": "hamam",
+			"builtFrom": 1601,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Cafer Paşa Hamamı Mağusa"
+			],
+			"note": "1601'de Cafer Paşa tarafından yaptırılmıştır. Cafer Paşa Hamamı (OpenStreetMap, public_bath). Cafer Paşa Hamamı (OpenStreetMap, public_bath). Cafer Paşa Hamamı (OpenStreetMap, public_bath). Cafer Paşa Hamamı (OpenStreetMap, public_bath). Cafer Paşa Hamamı (OpenStreetMap, public_bath). Cafer Paşa Hamamı (OpenStreetMap, public_bath). Cafer Paşa Hamamı (OpenStreetMap, public_bath).",
+			"coordinates": {
+				"lat": 35.125014,
+				"lng": 33.941082,
+				"osmUrl": "https://www.openstreetmap.org/way/760241245"
+			},
+			"sourceQueries": [
+				"Cafer Paşa Sokak Mağusa"
+			]
+		},
+		{
+			"doc": "hamamlar",
+			"num": 8,
+			"docName": "KIZIL HAMAM",
+			"slug": "kizil-hamam",
+			"name": "Kızıl Hamam",
+			"aliases": [],
+			"district": "magusa",
+			"category": "hamam",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Kızıl Hamam Mağusa",
+				"Akkule Mağusa"
+			],
+			"note": "Mağusa Akkule giriş kapısının kuzeyinde, taştan yapılmış bir Osmanlı yapısıdır.",
+			"coordinates": {
+				"lat": 35.122894,
+				"lng": 33.939549,
+				"osmUrl": "https://www.openstreetmap.org/way/31746190",
+				"wikiUrls": []
+			}
+		},
+		{
+			"doc": "hamamlar",
+			"num": 9,
+			"docName": "LiMASOL HAMAM-I CEDİD (YENİ HAMAM)",
+			"slug": "limasol-yeni-hamam",
+			"name": "Limasol Hamam-ı Cedid",
+			"aliases": [
+				"Yeni Hamam (Limasol)"
+			],
+			"district": "larnaka",
+			"category": "hamam",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Yeni Hamam Limassol",
+				"Limasol Hamam-ı Cedid"
+			],
+			"note": "Limasol'da Büyük Cami yanındaki eski bir yapıdır. Limasol eski şehir merkezi (OpenStreetMap). Limasol eski şehir merkezi (OpenStreetMap). Limasol eski şehir merkezi (OpenStreetMap). Limasol eski şehir merkezi (OpenStreetMap). Limasol eski şehir merkezi (OpenStreetMap). Limasol eski şehir merkezi (OpenStreetMap). Limasol eski şehir merkezi (OpenStreetMap).",
+			"coordinates": {
+				"lat": 34.67829,
+				"lng": 33.04456,
+				"osmUrl": "https://www.openstreetmap.org/way/543556733"
+			},
+			"sourceQueries": [
+				"Anexartisias Limassol"
+			]
+		},
+		{
+			"doc": "hamamlar",
+			"num": 10,
+			"docName": "PİSKOBU (YALOVA) MUSLU ÇAVUŞ VAKFI HAMAMI",
+			"slug": "piskobu-hamami",
+			"name": "Piskobu Hamamı",
+			"aliases": [
+				"Yalova Muslu Çavuş Vakfı Hamamı"
+			],
+			"village": "Piskobu",
+			"district": "larnaka",
+			"category": "hamam",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Piskobu Hamamı Limasol",
+				"Yalova Camii Limasol"
+			],
+			"note": "Alttan ısıtmalı bir yapıdır; Piskobu (Yalova) Camisi'nin güneydoğusunda bulunur.",
+			"coordinates": {
+				"lat": 34.670434,
+				"lng": 32.901855,
+				"osmUrl": "https://www.openstreetmap.org/relation/13013918",
+				"wikiUrls": []
+			}
+		},
+		{
+			"doc": "hamamlar",
+			"num": 11,
+			"docName": "MEHMET BEY EBUBEKİR HAMAMI (BAF YENİCAMİ HAMAMI)",
+			"slug": "mehmet-bey-ebubekir-hamami",
+			"name": "Mehmet Bey Ebubekir Hamamı",
+			"aliases": [
+				"Baf Yeni Cami Hamamı"
+			],
+			"district": "larnaka",
+			"category": "hamam",
+			"builtFrom": 1592,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Baf Yeni Cami",
+				"Yeni Cami Hamamı Baf"
+			],
+			"note": "Yapımcısı Baf sancakbeyi Mehmet Bey Ebubekir'dir; 6 Kasım 1592 tarihli vakfiyeye dâhil edilmiştir. Baf kasabası, Yeni Cami (OpenStreetMap). Baf kasabası, Yeni Cami (OpenStreetMap). Baf kasabası, Yeni Cami (OpenStreetMap). Baf kasabası, Yeni Cami (OpenStreetMap). Baf kasabası, Yeni Cami (OpenStreetMap). Baf kasabası, Yeni Cami (OpenStreetMap). Baf kasabası, Yeni Cami (OpenStreetMap).",
+			"coordinates": {
+				"lat": 34.779838,
+				"lng": 32.419336,
+				"osmUrl": "https://www.openstreetmap.org/way/1031719915"
+			},
+			"sourceQueries": [
+				"Baf Camii"
+			]
+		},
+		{
+			"doc": "hamamlar",
+			"num": 12,
+			"docName": "HASAN AĞA TEKKESİ HAMAMI",
+			"slug": "hasan-aga-tekkesi-hamami",
+			"name": "Hasan Ağa Tekkesi Hamamı",
+			"aliases": [
+				"Aşağı Baf Türk Hamamı"
+			],
+			"village": "Aşağı Baf",
+			"district": "larnaka",
+			"category": "hamam",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Hasan Ağa Tekkesi Aşağı Baf",
+				"Aşağı Baf Türk Hamamı"
+			],
+			"note": "Aşağı Baf'ta Hacı Mehmet Buba Türbesi'nin yaklaşık elli metre kuzeydoğusunda bulunur. Aşağı Baf (Dip) köyü (OpenStreetMap). Aşağı Baf (Dip) köyü (OpenStreetMap). Aşağı Baf (Dip) köyü (OpenStreetMap). Aşağı Baf (Dip) köyü (OpenStreetMap). Aşağı Baf (Dip) köyü (OpenStreetMap). Aşağı Baf (Dip) köyü (OpenStreetMap). Aşağı Baf (Dip) köyü (OpenStreetMap).",
+			"coordinates": {
+				"lat": 34.758759,
+				"lng": 32.410083,
+				"osmUrl": "https://www.openstreetmap.org/node/60392364"
+			},
+			"sourceQueries": [
+				"Aşağı Baf"
+			]
+		},
+		{
+			"doc": "kaleler",
+			"num": 1,
+			"docName": "NAMIK KEMAL ZİNDANI",
+			"slug": "namik-kemal-zindani",
+			"name": "Namık Kemal Zindanı",
+			"aliases": [
+				"Mağusa Venedik Sarayı Kalıntıları",
+				"Topçu Kışlası"
+			],
+			"district": "magusa",
+			"category": "kale",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Namık Kemal Zindanı Mağusa",
+				"Namık Kemal Museum Famagusta"
+			],
+			"note": "Venedik Sarayı kalıntıları üzerine kesme taştan yapılmış iki katlı bir Osmanlı yapısıdır. Mağusa sur içi; Venedik Sarayı kalıntıları (OpenStreetMap). Mağusa sur içi; Venedik Sarayı kalıntıları (OpenStreetMap). Mağusa sur içi; Venedik Sarayı kalıntıları (OpenStreetMap). Mağusa sur içi; Venedik Sarayı kalıntıları (OpenStreetMap). Mağusa sur içi; Venedik Sarayı kalıntıları (OpenStreetMap). Mağusa sur içi; Venedik Sarayı kalıntıları (OpenStreetMap). Mağusa sur içi; Venedik Sarayı kalıntıları (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.124828,
+				"lng": 33.941709,
+				"osmUrl": "https://www.openstreetmap.org/node/12326117002"
+			},
+			"sourceQueries": [
+				"Mağusa Suriçi"
+			]
+		},
+		{
+			"doc": "kaleler",
+			"num": 2,
+			"docName": "LARNAKA KALESİ",
+			"slug": "larnaka-kalesi",
+			"name": "Larnaka Kalesi",
+			"aliases": [
+				"İskele Kalesi"
+			],
+			"district": "larnaka",
+			"category": "kale",
+			"builtFrom": 1605,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Larnaka Kalesi",
+				"Larnaca Castle"
+			],
+			"note": "1605/1606'da Kıbrıs Beylerbeyi Ferhat Paşa tarafından yaptırılmıştır; bugün Liman İdare Binası olarak kullanılmaktadır.",
+			"coordinates": {
+				"lat": 34.910556,
+				"lng": 33.637778,
+				"osmUrl": "https://www.openstreetmap.org/way/116724647",
+				"wikiUrls": [
+					"https://tr.wikipedia.org/wiki/Larnaka_Kalesi"
+				]
+			}
+		},
+		{
+			"doc": "kaleler",
+			"num": 3,
+			"docName": "AKÇA KALE (AŞAĞI BAF KALESİ)",
+			"slug": "akca-kale",
+			"name": "Akça Kale",
+			"aliases": [
+				"Aşağı Baf Kalesi"
+			],
+			"district": "larnaka",
+			"category": "kale",
+			"builtFrom": 1592,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Akça Kale Aşağı Baf",
+				"Aşağı Baf Kalesi"
+			],
+			"note": "M.S. 13. yüzyıla ait Lüzinyan kalesinin yıkıntıları üzerine 1592'de yaptırılmıştır.",
+			"coordinates": {
+				"lat": 34.75367,
+				"lng": 32.406959,
+				"osmUrl": "https://www.openstreetmap.org/way/8052789",
+				"wikiUrls": []
+			}
+		},
+		{
+			"doc": "konutlar",
+			"num": 1,
+			"docName": "DERVİŞ PAŞA KONAĞI",
+			"slug": "dervis-pasa-konagi",
+			"name": "Derviş Paşa Konağı",
+			"aliases": [],
+			"district": "lefkosa",
+			"category": "ev",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Derviş Paşa Konağı Lefkoşa",
+				"Derviş Paşa Hanı Lefkoşa"
+			],
+			"note": "Yapım tarihi kesin olarak bilinmemektedir; 1988'de restore edilerek etnografya müzesi olarak açılmıştır.",
+			"coordinates": {
+				"lat": 35.176379,
+				"lng": 33.358505,
+				"osmUrl": "https://www.openstreetmap.org/way/1350045622",
+				"wikiUrls": []
+			}
+		},
+		{
+			"doc": "konutlar",
+			"num": 2,
+			"docName": "SAÇAKLI EV",
+			"slug": "sacakli-ev",
+			"name": "Saçaklı Ev",
+			"aliases": [],
+			"district": "lefkosa",
+			"category": "ev",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Saçaklı Ev Lefkoşa",
+				"Sacakli Ev Nicosia"
+			],
+			"note": "Yapım tarihi bilinmemektedir; ortaçağ kalıntıları üzerine Osmanlı tarzı konut olarak geliştirilmiştir.",
+			"coordinates": {
+				"lat": 35.176389,
+				"lng": 33.365556,
+				"osmUrl": "",
+				"wikiUrls": [
+					"https://tr.wikipedia.org/wiki/Akkavuk_Mescidi"
+				]
+			}
+		},
+		{
+			"doc": "konutlar",
+			"num": 3,
+			"docName": "SAMAN BAHÇA (ŞABAN PAŞA) MAHALLESİ VE EVLERİ",
+			"slug": "saman-bahca",
+			"name": "Saman Bahça",
+			"aliases": [
+				"Şaban Paşa Mahallesi"
+			],
+			"district": "lefkosa",
+			"category": "ev",
+			"builtFrom": 1918,
+			"builtTo": null,
+			"eraSlug": "ingiliz-donem-2",
+			"queries": [
+				"Saman Bahça Lefkoşa",
+				"Şaban Paşa Mahallesi Lefkoşa"
+			],
+			"note": "1918–1925 yılları arasında ilk etaptaki evler yapılmıştır.",
+			"coordinates": {
+				"lat": 35.179974,
+				"lng": 33.360183,
+				"osmUrl": "https://www.openstreetmap.org/way/28943594",
+				"wikiUrls": []
+			}
+		},
+		{
+			"doc": "konutlar",
+			"num": 4,
+			"docName": "KEMERLİ EVLER",
+			"slug": "kemerli-evler",
+			"name": "Kemerli Evler",
+			"aliases": [
+				"Erenler Sokak Evleri",
+				"Çelebi Sokağı Evleri"
+			],
+			"district": "magusa",
+			"category": "ev",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Kemerli Evler Mağusa",
+				"Erenler Sokak Mağusa"
+			],
+			"note": "Mağusa surlar içinde yer alan iki örnek 1982'de restore edilmiştir. Mağusa sur içi (OpenStreetMap). Mağusa sur içi (OpenStreetMap). Mağusa sur içi (OpenStreetMap). Mağusa sur içi (OpenStreetMap). Mağusa sur içi (OpenStreetMap). Mağusa sur içi (OpenStreetMap). Mağusa sur içi (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.124828,
+				"lng": 33.941709,
+				"osmUrl": "https://www.openstreetmap.org/way/31746098"
+			},
+			"sourceQueries": [
+				"Mağusa Suriçi"
+			]
+		},
+		{
+			"doc": "konutlar",
+			"num": 5,
+			"docName": "ARAPAHMET MAHALLESİ",
+			"slug": "arabahmet-mahallesi",
+			"name": "Arabahmet Mahallesi",
+			"aliases": [
+				"Arapahmet Mahallesi"
+			],
+			"district": "lefkosa",
+			"category": "ev",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Arabahmet Mahallesi Lefkoşa",
+				"Arapahmet Mahallesi Lefkosa"
+			],
+			"note": "Evlerin alt kısmı Lüzinyan, üst kısmı Osmanlı dönemine aittir.",
+			"coordinates": {
+				"lat": 35.176848,
+				"lng": 33.357368,
+				"osmUrl": "https://www.openstreetmap.org/relation/14191175",
+				"wikiUrls": []
+			}
+		},
+		{
+			"doc": "konutlar",
+			"num": 6,
+			"docName": "AHMET BELİĞ PAŞA’NIN KIZI HİDAYET HANIM KONAĞI",
+			"slug": "hidayet-hanim-konagi",
+			"name": "Hidayet Hanım Konağı",
+			"aliases": [
+				"Ahmet Beliğ Paşa'nın Kızı Hidayet Hanım Konağı"
+			],
+			"district": "lefkosa",
+			"category": "ev",
+			"builtFrom": 1900,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"queries": [
+				"Hidayet Hanım Konağı Lefkoşa",
+				"Hidayet Hanim KOnagi Lefkosa"
+			],
+			"note": "Ahmet Beliğ Paşa, 1900'de Kaytazzade ailesinden satın aldığı evi düğün hediyesi olarak vermiştir. Arapahmet Mahallesi (OpenStreetMap). Arapahmet Mahallesi (OpenStreetMap). Arapahmet Mahallesi (OpenStreetMap). Arapahmet Mahallesi (OpenStreetMap). Arapahmet Mahallesi (OpenStreetMap). Arapahmet Mahallesi (OpenStreetMap). Arapahmet Mahallesi (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.176848,
+				"lng": 33.357368,
+				"wikiUrls": [
+					"https://tr.wikipedia.org/wiki/Arabahmet_Camii",
+					"https://www.openstreetmap.org/way/322111057"
+				]
+			}
+		},
+		{
+			"doc": "konutlar",
+			"num": 7,
+			"docName": "KÖŞKLÜ ÇİFTLİK EVLERİ VE TÜCCARBAŞIZADE HÜRMÜS MÜFTÜ ZİYA HANIM KONAĞI",
+			"slug": "kosklu-ciftlik",
+			"name": "Köşklü Çiftlik",
+			"aliases": [
+				"Tüccarbaşızade Köşkleri",
+				"Büyük Köşk"
+			],
+			"district": "lefkosa",
+			"category": "ev",
+			"builtFrom": 1880,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Köşklü Çiftlik Lefkoşa",
+				"Tüccarbaşızade Konağı Lefkoşa"
+			],
+			"note": "19. yüzyılın ilk on yılında üç köşk yaptırılmıştır. Arapahmet mahallesi; sur dışındaki Türk mahallesi (OpenStreetMap). Arapahmet mahallesi; sur dışındaki Türk mahallesi (OpenStreetMap). Arapahmet mahallesi; sur dışındaki Türk mahallesi (OpenStreetMap). Arapahmet mahallesi; sur dışındaki Türk mahallesi (OpenStreetMap). Arapahmet mahallesi; sur dışındaki Türk mahallesi (OpenStreetMap). Arapahmet mahallesi; sur dışındaki Türk mahallesi (OpenStreetMap). Arapahmet mahallesi; sur dışındaki Türk mahallesi (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.176848,
+				"lng": 33.357368,
+				"wikiUrls": [
+					"https://tr.wikipedia.org/wiki/Arabahmet_Camii",
+					"https://www.openstreetmap.org/way/322111057"
+				]
+			}
+		},
+		{
+			"doc": "konutlar",
+			"num": 8,
+			"docName": "LEFKE EVLERİ",
+			"slug": "lefke-evleri",
+			"name": "Lefke Evleri",
+			"aliases": [],
+			"district": "lefke",
+			"category": "ev",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Lefke Evleri",
+				"Lefke konutları"
+			],
+			"note": "1571'den hemen sonra Türklerin yerleştiği yol kenarı konutlarıdır; 1900–1938 arasındaki konutlar Osmanlı mimarisini yansıtır. Lefke kasabası (OpenStreetMap). Lefke kasabası (OpenStreetMap). Lefke kasabası (OpenStreetMap). Lefke kasabası (OpenStreetMap). Lefke kasabası (OpenStreetMap). Lefke kasabası (OpenStreetMap). Lefke kasabası (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.113781,
+				"lng": 32.849597,
+				"osmUrl": "https://www.openstreetmap.org/relation/16264684"
+			},
+			"sourceQueries": [
+				"Lefke"
+			]
+		},
+		{
+			"doc": "konutlar",
+			"num": 9,
+			"docName": "DİLEKKAYA (AYAKEBİR) MUSTAFA TÜRK HÜSEYİN KAHVEHANESİ",
+			"slug": "mustafa-turk-huseyin-kahvehanesi",
+			"name": "Mustafa Türk Hüseyin Kahvehanesi",
+			"aliases": [
+				"Dilekkaya Kahvehanesi"
+			],
+			"village": "Ayakebir",
+			"district": "lefkosa",
+			"category": "ev",
+			"builtFrom": 1922,
+			"builtTo": null,
+			"eraSlug": "ingiliz-donem-2",
+			"queries": [
+				"Mustafa Türk Hüseyin Kahvehanesi",
+				"Dilekkaya Kahvehanesi Ayakebir"
+			],
+			"note": "Ayakebir köy meydanında yer alan kerpiç yapıdır; kilit taşında Eylül 1922 tarihli yazıt bulunur. Dilekkaya (Ayakebir) köyü (OpenStreetMap). Dilekkaya (Ayakebir) köyü (OpenStreetMap). Dilekkaya (Ayakebir) köyü (OpenStreetMap). Dilekkaya (Ayakebir) köyü (OpenStreetMap). Dilekkaya (Ayakebir) köyü (OpenStreetMap). Dilekkaya (Ayakebir) köyü (OpenStreetMap). Dilekkaya (Ayakebir) köyü (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.10911,
+				"lng": 33.564412,
+				"osmUrl": "https://www.openstreetmap.org/node/12833862100"
+			},
+			"sourceQueries": [
+				"Dilekkaya Camii"
+			]
+		},
+		{
+			"doc": "konutlar",
+			"num": 10,
+			"docName": "DEĞİRMENLİK OSMANLI HÜKÜMET KONAĞI",
+			"slug": "degirmenlik-hukumet-konagi",
+			"name": "Değirmenlik Osmanlı Hükümet Konağı",
+			"aliases": [
+				"Değirmenlik Hükümet Konağı"
+			],
+			"village": "Değirmenlik",
+			"district": "lefkosa",
+			"category": "ev",
+			"builtFrom": 1850,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Değirmenlik Konağı Lefkoşa",
+				"Değirmenlik Hükümet Konağı"
+			],
+			"note": "19. yüzyılda yapıldığı tahmin edilmektedir; restorasyonu Nisan 1987'de tamamlanmıştır.",
+			"coordinates": {
+				"lat": 35.247646,
+				"lng": 33.480693,
+				"osmUrl": "https://www.openstreetmap.org/node/317794242",
+				"wikiUrls": []
+			}
+		},
+		{
+			"doc": "konutlar",
+			"num": 11,
+			"docName": "MAĞUSA ORTAÇAĞ-OSMANLI KONAĞI (ŞÖMİNELİ EV)",
+			"slug": "somineli-ev",
+			"name": "Şömineli Ev",
+			"aliases": [
+				"Mağusa Ortaçağ-Osmanlı Konağı",
+				"Türk Evi"
+			],
+			"district": "magusa",
+			"category": "ev",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Şömineli Ev Mağusa",
+				"Dwelling House Famagusta"
+			],
+			"note": "Mağusa surlar içinde yer alır; Latin, Osmanlı ve yerel uslüplerin sentezini sergiler. Mağusa sur içi (OpenStreetMap). Mağusa sur içi (OpenStreetMap). Mağusa sur içi (OpenStreetMap). Mağusa sur içi (OpenStreetMap). Mağusa sur içi (OpenStreetMap). Mağusa sur içi (OpenStreetMap). Mağusa sur içi (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.124828,
+				"lng": 33.941709,
+				"osmUrl": "https://www.openstreetmap.org/node/11691620565"
+			},
+			"sourceQueries": [
+				"Mağusa Suriçi"
+			]
+		},
+		{
+			"doc": "konutlar",
+			"num": 12,
+			"docName": "LİMASOL ESKİ POLİS BİNASI",
+			"slug": "limasol-eski-polis-binasi",
+			"name": "Limasol Eski Polis Binası",
+			"aliases": [
+				"Limasol Zabıtan Karargahı"
+			],
+			"district": "larnaka",
+			"category": "ev",
+			"builtFrom": 1946,
+			"builtTo": null,
+			"eraSlug": "ingiliz-donem-2",
+			"queries": [
+				"Limasol Eski Polis Binası",
+				"Limassol Old Police Station"
+			],
+			"note": "Giriş kapısı üzerindeki yazıtta 1946/47 tarihli ve “Limasol Zabıtan Karargahı” ibaresi vardır. Limasol şehir merkezi (OpenStreetMap). Limasol şehir merkezi (OpenStreetMap). Limasol şehir merkezi (OpenStreetMap). Limasol şehir merkezi (OpenStreetMap). Limasol şehir merkezi (OpenStreetMap). Limasol şehir merkezi (OpenStreetMap). Limasol şehir merkezi (OpenStreetMap).",
+			"coordinates": {
+				"lat": 34.68529,
+				"lng": 33.033266,
+				"osmUrl": "https://www.openstreetmap.org/node/9331795"
+			},
+			"sourceQueries": [
+				"Limasol"
+			]
+		},
+		{
+			"doc": "hanlar",
+			"num": 1,
+			"docName": "BÜYÜK HAN",
+			"slug": "buyuk-han",
+			"name": "Büyük Han",
+			"aliases": [],
+			"district": "lefkosa",
+			"category": "han",
+			"builtFrom": 1572,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Büyük Han Lefkoşa",
+				"Great Inn Nicosia"
+			],
+			"note": "Kıbrıs'ın ilk Osmanlı yöneticisi Muzaffer Paşa 1572'de inşasını emretmiştir. Büyük Han (OpenStreetMap). Büyük Han (OpenStreetMap). Büyük Han (OpenStreetMap). Büyük Han (OpenStreetMap). Büyük Han (OpenStreetMap). Büyük Han (OpenStreetMap). Büyük Han (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.176274,
+				"lng": 33.362785,
+				"osmUrl": "https://www.openstreetmap.org/relation/2580980"
+			}
+		},
+		{
+			"doc": "hanlar",
+			"num": 2,
+			"docName": "KUMARCILAR HANI",
+			"slug": "kumarcilar-hani",
+			"name": "Kumarcılar Hanı",
+			"aliases": [
+				"Hımarcılar Hanı",
+				"Çalgıcılar Hanı"
+			],
+			"district": "lefkosa",
+			"category": "han",
+			"builtFrom": 1680,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Kumarcılar Hanı Lefkoşa",
+				"Kumarcilar Hani Lefkosa"
+			],
+			"note": "17. yüzyılın sonlarına doğru inşa edilmiştir; 1800'lerin ilk çeyreğinde onarılmıştır.",
+			"coordinates": {
+				"lat": 35.177222,
+				"lng": 33.362778,
+				"osmUrl": "https://www.openstreetmap.org/relation/3403727",
+				"wikiUrls": [
+					"https://tr.wikipedia.org/wiki/Kumarc%C4%B1lar_Han%C4%B1"
+				]
+			}
+		},
+		{
+			"doc": "hanlar",
+			"num": 3,
+			"docName": "DEVECİLER HANI",
+			"slug": "deveciler-hani",
+			"name": "Deveciler Hanı",
+			"aliases": [],
+			"district": "lefkosa",
+			"category": "han",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Deveciler Hanı Lefkoşa",
+				"Deveciler Hani Lefkosa"
+			],
+			"note": "Selimiye Camisi'nin yanındaki Bedesten'in hemen yanında bulunur.",
+			"coordinates": {
+				"lat": 35.176111,
+				"lng": 33.364722,
+				"osmUrl": "",
+				"wikiUrls": [
+					"https://tr.wikipedia.org/wiki/Araplar_Camii"
+				]
+			}
+		},
+		{
+			"doc": "hanlar",
+			"num": 4,
+			"docName": "BEDESTEN",
+			"slug": "bedesten",
+			"name": "Bedesten",
+			"aliases": [
+				"St. Nicholas Kilisesi (Bedesten)",
+				"Lefkoşa Bedesteni"
+			],
+			"district": "lefkosa",
+			"category": "bedesten",
+			"builtFrom": 395,
+			"builtTo": null,
+			"eraSlug": "osmanli-oncesi",
+			"queries": [
+				"Bedesten Lefkoşa",
+				"St. Nicholas Church Lefkoşa",
+				"Lefkoşa Bedesten"
+			],
+			"note": "Bizanslılar döneminde M.S. 395–1191 yıllarında gotik nizamda kesme taştan inşa edilmiş, Osmanlı döneminde kapalı çarşı olarak kullanılmıştır.",
+			"coordinates": {
+				"lat": 35.176111,
+				"lng": 33.364167,
+				"osmUrl": "https://www.openstreetmap.org/way/305790575",
+				"wikiUrls": [
+					"https://tr.wikipedia.org/wiki/Bedesten_(Lefko%C5%9Fa)"
+				]
+			}
+		},
+		{
+			"doc": "hanlar",
+			"num": 5,
+			"docName": "BÜYÜK MEDRESE",
+			"slug": "buyuk-medrese",
+			"name": "Büyük Medrese",
+			"aliases": [],
+			"district": "lefkosa",
+			"category": "medrese",
+			"builtFrom": 1573,
+			"builtTo": 1939,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Büyük Medrese Lefkoşa",
+				"Büyük Medrese Nicosia"
+			],
+			"note": "1573'te II. Selim tarafından Kıbrıs'taki ilk medrese olarak yaptırılmış, 1936'da yıkılmıştır. Büyük Medrese (Lefkoşa) mekân kaydı. Büyük Medrese (Lefkoşa) mekân kaydı. Büyük Medrese (Lefkoşa) mekân kaydı. Büyük Medrese (Lefkoşa) mekân kaydı. Büyük Medrese (Lefkoşa) mekân kaydı. Büyük Medrese (Lefkoşa) mekân kaydı. Büyük Medrese (Lefkoşa) mekân kaydı.",
+			"coordinates": {
+				"lat": 35.1725,
+				"lng": 33.365,
+				"wikiUrls": [
+					"https://tr.wikipedia.org/wiki/Arap_Ahmed_Medresesi"
+				]
+			}
+		},
+		{
+			"doc": "hanlar",
+			"num": 6,
+			"docName": "KÜÇÜK MEDRESE",
+			"slug": "kucuk-medrese",
+			"name": "Küçük Medrese",
+			"aliases": [],
+			"district": "lefkosa",
+			"category": "medrese",
+			"builtFrom": 1579,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Küçük Medrese Lefkoşa",
+				"Küçük Medrese Nicosia"
+			],
+			"note": "1579–80'de inşa edilmiş, bugün tamamen yıkılmıştır; yalnızca Ali Ruhi Efendi Çeşmesi günümüze ulaşmıştır.",
+			"coordinates": {
+				"lat": 35.177841,
+				"lng": 33.364739,
+				"osmUrl": "https://www.openstreetmap.org/way/91712812",
+				"wikiUrls": [
+					"https://www.openstreetmap.org/way/91712812"
+				]
+			}
+		},
+		{
+			"doc": "hanlar",
+			"num": 7,
+			"docName": "SULTAN  II.MAHMUT KÜTÜPHANESİ",
+			"slug": "sultan-ii-mahmut-kutuphanesi",
+			"name": "Sultan II. Mahmut Kütüphanesi",
+			"aliases": [
+				"Kütüphane-i Amire",
+				"Lefkoşa Kütüphanesi"
+			],
+			"district": "lefkosa",
+			"category": "kutuphane",
+			"builtFrom": 1829,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"queries": [
+				"Sultan II. Mahmut Kütüphanesi Lefkoşa",
+				"Kütüphane-i Amire Lefkoşa"
+			],
+			"note": "1829'da Kıbrıs Valisi Ali Ruhi Efendi tarafından yaptırılmıştır. Kütüphane Sokak, Selimiye Camii'nin karşısı (OpenStreetMap). Kütüphane Sokak, Selimiye Camii'nin karşısı (OpenStreetMap). Kütüphane Sokak, Selimiye Camii'nin karşısı (OpenStreetMap). Kütüphane Sokak, Selimiye Camii'nin karşısı (OpenStreetMap). Kütüphane Sokak, Selimiye Camii'nin karşısı (OpenStreetMap). Kütüphane Sokak, Selimiye Camii'nin karşısı (OpenStreetMap). Kütüphane Sokak, Selimiye Camii'nin karşısı (OpenStreetMap).",
+			"coordinates": {
+				"lat": 35.176302,
+				"lng": 33.365476,
+				"wikiUrls": [
+					"https://tr.wikipedia.org/wiki/Araplar_Camii"
+				]
+			}
+		}
+	]
+}

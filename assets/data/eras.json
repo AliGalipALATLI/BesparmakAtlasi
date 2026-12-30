@@ -1,0 +1,82 @@
+[
+  {
+    "slug": "osmanli-oncesi",
+    "name": "Osmanlı Öncesi / Kıbrıs Krallığı",
+    "shortName": "Öncesi",
+    "startYear": -1389,
+    "endYear": 1571,
+    "color": "#991b1b",
+    "description": "Kıbrıs Krallığı dönemi. Osmanlı hâkimiyeti 1571'de başlar; o yıla kadar ada Kıbrıs Krallığı, sonra Ceneviz ve Venedik yönetimi altındadır. Ada üzerindeki antik kentler, kaleler ve limanlar bu dönemde bugünkü biçimlerini almıştır.",
+    "sortOrder": 1
+  },
+  {
+    "slug": "osmanli-ottoman",
+    "name": "Kıbrıs Beyliktimesi / Osmanlı Dönemi",
+    "shortName": "1571–1878",
+    "startYear": 1571,
+    "endYear": 1878,
+    "color": "#dc2626",
+    "description": "Osmanlı yönetiminde Lefkoşa'nın gelişimi, camiler, hanlar, mektep yapıları ve yöresel müzik geleneğinin şekillenmesi.",
+    "sortOrder": 2
+  },
+  {
+    "slug": "ingiliz",
+    "name": "İngiliz Yönetimi",
+    "shortName": "1878–1914",
+    "startYear": 1878,
+    "endYear": 1914,
+    "color": "#0f766e",
+    "description": "Kıbrıs'ın 1878'de İngiliz yönetimine geçişi; eğitim, hukuk ve idari düzenin yeniden kurulması.",
+    "sortOrder": 3
+  },
+  {
+    "slug": "ingiliz-donem-2",
+    "name": "İngiliz Dönemi (İlk Cumhuriyet Dönemi)",
+    "shortName": "1914–1945",
+    "startYear": 1914,
+    "endYear": 1945,
+    "color": "#14b8a6",
+    "description": "1925'te Cumhuriyetin ilanıyla birlikte Lefkoşa ve adanın diğer bölgelerinde modern yapılaşma ve Maarif çalışmaları.",
+    "sortOrder": 4
+  },
+  {
+    "slug": "cografya-antalya",
+    "name": "Dönüm Noktası: 1950'ler–1974",
+    "shortName": "1945–1974",
+    "startYear": 1945,
+    "endYear": 1974,
+    "color": "#2dd4bf",
+    "description": "Kıbrıs Türklerinin özgün kültürel kimliğini ve yerel müzik geleneğini belirginleştiren dönem; yeni cami, müze ve eğitim yapıları.",
+    "sortOrder": 5
+  },
+  {
+    "slug": "bolunme-1974",
+    "name": "Bölünme ve Yeni Dönem",
+    "shortName": "1974–1983",
+    "startYear": 1974,
+    "endYear": 1983,
+    "color": "#ef4444",
+    "description": "1974'te Kıbrıs'ın fiilî olarak ikiye ayrılması ve bölünmüş bir hat üzerinde yeni bir dönemin başlaması.",
+    "sortOrder": 6
+  },
+  {
+    "slug": "kibris-turkiye",
+    "name": "Kıbrıs Türkiye Cumhuriyeti Dönemi",
+    "shortName": "1983–2004",
+    "startYear": 1983,
+    "endYear": 2004,
+    "color": "#f97316",
+    "description": "Kıbrıs Türkiye Cumhuriyeti'nin kurulmasıyla birlikte eğitim, kültür ve bayındırlık alanında kurumsal yapılanma.",
+    "sortOrder": 7
+  },
+  {
+    "slug": "gunumuz",
+    "name": "Günümüz ve Yaşayan Miras",
+    "shortName": "2004–",
+    "startYear": 2004,
+    "endYear": 2026,
+    "color": "#0d9488",
+    "description": "Yaşayan kültürel mirasın, yerel sanatın ve müzik geleneğinin günümüzde sürdürülmesi.",
+    "sortOrder": 8
+  }
+]

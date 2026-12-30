@@ -1,0 +1,1002 @@
+{
+	"note": "Eser tarihleri — TÜBİTAK 'Eserler' klasöründeki docx belgelerinden çıkarılmış yapım/dönem kararları. Her kayıt bir belge maddesine dayanır; `basisKey`, o maddenin metninden birebir bir parçadır ve `tools/verify_work_dates.py` tarafından belge metninde aranarak doğrulanır. `tools/build_works.py` bu dosyayı tarih kaynağı olarak kullanır.",
+	"certaintyKinds": {
+		"kesin": "Belge yapım yılını doğrudan veriyor ('X yılında yapıldı/yaptırıldı/tamamlandı').",
+		"tahmini": "Belge yaklaşık bir yıl, yüzyıl ya da aralık veriyor ('19. Yüzyılda yapıldı', 'X yılından sonra').",
+		"belge": "Yapım yılı değil, ilk belgelenme yılı ('X yılına ait defterde kayıtlı', 'X tarihinden önce var olduğu').",
+		"donem": "Yalnızca tarihî dönem veriliyor, yıl verilmiyor ('Osmanlı döneminde yapılmıştır').",
+		"bilinmiyor": "Belge tarihi bilinmediğini söylüyor ya da hiç tarih vermiyor."
+	},
+	"records": [
+		{
+			"slug": "abohor-camii",
+			"builtFrom": 1775,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "tahmini",
+			"basisKey": "18. Yüzyılın ikinci yarısında inşa edildiği anlaşılmaktadır",
+			"note": ""
+		},
+		{
+			"slug": "afanya-camii",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "bilinmiyor",
+			"basisKey": "Yapım tarihi bilinmemektedir ancak 1882 yılı itibarıyla",
+			"note": ""
+		},
+		{
+			"slug": "aga-cafer-pasa-camii",
+			"builtFrom": 1589,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "kesin",
+			"basisKey": "1589/1590 yılında yaptırıldı",
+			"note": ""
+		},
+		{
+			"slug": "agirdag-camii",
+			"builtFrom": 1886,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"certainty": "tahmini",
+			"basisKey": "Mevcut caminin 1886 yılında yapıldığı tahmin edilir",
+			"note": ""
+		},
+		{
+			"slug": "akca-kale",
+			"builtFrom": 1592,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "kesin",
+			"basisKey": "1592 yılında Kıbrıs’ın 13’üncü Beylerbeyi Ahmet Paşa",
+			"note": ""
+		},
+		{
+			"slug": "akkavuk-mescidi",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "bilinmiyor",
+			"basisKey": "Yapımcısından dolayı mescidin adı",
+			"note": ""
+		},
+		{
+			"slug": "akkule-mescidi",
+			"builtFrom": 1618,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "kesin",
+			"basisKey": "1618/19 yıllında yapıldı",
+			"note": ""
+		},
+		{
+			"slug": "ambeligu-camii",
+			"builtFrom": 1919,
+			"builtTo": null,
+			"eraSlug": "ingiliz-donem-2",
+			"certainty": "kesin",
+			"basisKey": "1919 Tarihinde mevcut camii yıprandığı için yeniden inşa edildi",
+			"note": ""
+		},
+		{
+			"slug": "anadyu-camii",
+			"builtFrom": 1953,
+			"builtTo": null,
+			"eraSlug": "cografya-antalya",
+			"certainty": "kesin",
+			"basisKey": "10.9.1953 tarihindeki Baf depreminde hasara uğradığı için depremden sonra yapılmıştır",
+			"note": ""
+		},
+		{
+			"slug": "anoyira-camii",
+			"builtFrom": 1912,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"certainty": "tahmini",
+			"basisKey": "18.12.1912 tarihinde tamir edildi",
+			"note": "Eski cami muhtemelen Osmanlılar tarafından yapılmıştır."
+		},
+		{
+			"slug": "arabahmet-mahallesi",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "donem",
+			"basisKey": "alt kısmı Lüzinyan, üst kısmı ise Osmanlı dönemine aittir",
+			"note": ""
+		},
+		{
+			"slug": "arabahmet-pasa-camii",
+			"builtFrom": 1600,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "tahmini",
+			"basisKey": "16. Yüzyıl sonu ve 17. Yüzyıl başı eski bir katedral alanı üzerine yapıldığı düşünülür",
+			"note": ""
+		},
+		{
+			"slug": "arcoz-camisi",
+			"builtFrom": 1900,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"certainty": "kesin",
+			"basisKey": "şimdiki cami 1900 yılında okulun yanına yaptırılmış",
+			"note": ""
+		},
+		{
+			"slug": "arnai-camii",
+			"builtFrom": 1905,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"certainty": "kesin",
+			"basisKey": "7.2.1905 tarihinde tamamlandı",
+			"note": ""
+		},
+		{
+			"slug": "asproya-camii",
+			"builtFrom": 1951,
+			"builtTo": null,
+			"eraSlug": "cografya-antalya",
+			"certainty": "tahmini",
+			"basisKey": "Köylü 1951 yılında arazi satın alıp buraya bir cami yapılmasını Evkaf İdaresinden talep ettiler",
+			"note": ""
+		},
+		{
+			"slug": "avgalida-camii",
+			"builtFrom": 1919,
+			"builtTo": null,
+			"eraSlug": "ingiliz-donem-2",
+			"certainty": "kesin",
+			"basisKey": "Kilit taşının üzerinde 1919 tarihi vardır",
+			"note": ""
+		},
+		{
+			"slug": "ay-theodoros-camii",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "bilinmiyor",
+			"basisKey": "Ay. Theodoros (Çayırova) köyünde yer alır",
+			"note": ""
+		},
+		{
+			"slug": "ayakebir-camii",
+			"builtFrom": 1890,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"certainty": "tahmini",
+			"basisKey": "1891 yılından hemen önce yapımına başlandığı",
+			"note": ""
+		},
+		{
+			"slug": "ayanni-camii",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "bilinmiyor",
+			"basisKey": "Ayalı (Ayanni) köyünde Ömerzade Osman Camisi",
+			"note": ""
+		},
+		{
+			"slug": "ayios-andronikos-camii",
+			"builtFrom": 1936,
+			"builtTo": null,
+			"eraSlug": "ingiliz-donem-2",
+			"certainty": "kesin",
+			"basisKey": "1936 yılında başlandığı ve inşaatın aynı yıl içinde tamamlandığı",
+			"note": ""
+		},
+		{
+			"slug": "ayottoro-camii",
+			"builtFrom": 1896,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"certainty": "kesin",
+			"basisKey": "22.7.1896 tarihi civarında tamamlandığı kayıtlıdır",
+			"note": ""
+		},
+		{
+			"slug": "aytuma-camii",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "bilinmiyor",
+			"basisKey": "Bir zamanlar tamamı Türk olan Limasol kazasına bağlı olan köydür",
+			"note": ""
+		},
+		{
+			"slug": "bayraktar-camisi",
+			"builtFrom": 1571,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "tahmini",
+			"basisKey": "9 Eylül 1570’te Lefkoşa’nın fethinden sonra",
+			"note": "Lefkoşa'nın fethi (9 Eylül 1570) sonrasında önce türbe, sonra camii yapıldı; camiin yapım yılı Osmanlı döneminin başladığı 1571 olarak kabul edilmiştir."
+		},
+		{
+			"slug": "bedesten",
+			"builtFrom": 395,
+			"builtTo": null,
+			"eraSlug": "osmanli-oncesi",
+			"certainty": "kesin",
+			"basisKey": "M.S 395-1191 yıllarında Gotik nizamda kesme taştan inşa edilmiştir",
+			"note": "Osmanlı döneminde kapalı çarşı (bedesten) olarak kullanılmıştır."
+		},
+		{
+			"slug": "bilal-aga-mescidi",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"certainty": "donem",
+			"basisKey": "İngiliz dönemine ait resmi kayıtlarda",
+			"note": ""
+		},
+		{
+			"slug": "bladan-camii",
+			"builtFrom": 1905,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"certainty": "belge",
+			"basisKey": "1905 tarihli belgede cami yapımı için gerekli arazinin",
+			"note": ""
+		},
+		{
+			"slug": "bladanisyo-camii",
+			"builtFrom": 1641,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "kesin",
+			"basisKey": "1641 yılına ait caminin",
+			"note": "11 Mart 1904 tarihli dilekçede caminin harabe olduğu yazılıdır; minaresi 2000 yılında yenilenmiştir."
+		},
+		{
+			"slug": "bodamya-camii",
+			"builtFrom": 1931,
+			"builtTo": null,
+			"eraSlug": "ingiliz-donem-2",
+			"certainty": "kesin",
+			"basisKey": "7.1.1931 tarihinde Evkaf idaresine gönderdiği yazıda caminin inşa edilmiş olduğu kayıtlıdır",
+			"note": ""
+		},
+		{
+			"slug": "buyuk-hamam-lefkosa",
+			"builtFrom": 1850,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "tahmini",
+			"basisKey": "19. Yüzyılda yapıldı",
+			"note": ""
+		},
+		{
+			"slug": "buyuk-han",
+			"builtFrom": 1572,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "kesin",
+			"basisKey": "1572 yılında inşa edilmesi için emir vermiştir",
+			"note": ""
+		},
+		{
+			"slug": "buyuk-medrese",
+			"builtFrom": 1573,
+			"builtTo": 1940,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "kesin",
+			"basisKey": "1573 yılında Osmanlı padişahı II. Selim tarafından",
+			"note": "1828'de çeşme eklenmiş, 1936'da yıkılmış, 1939-40'ta kalıntılar terk edilmiştir."
+		},
+		{
+			"slug": "cafer-pasa-hamami",
+			"builtFrom": 1601,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "kesin",
+			"basisKey": "1601 yılında Cafer Paşa tarafından yaptırıldı",
+			"note": ""
+		},
+		{
+			"slug": "degirmenlik-hukumet-konagi",
+			"builtFrom": 1850,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "tahmini",
+			"basisKey": "19. Yüzyılda yapıldığı tahmin edilmektedir",
+			"note": ""
+		},
+		{
+			"slug": "delikipos-mescidi",
+			"builtFrom": 1893,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"certainty": "belge",
+			"basisKey": "5.2.1893 tarihinden önce var olduğu",
+			"note": ""
+		},
+		{
+			"slug": "dervis-pasa-konagi",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "bilinmiyor",
+			"basisKey": "Konağın yapım tarihi kesin olarak bilinmemektedir",
+			"note": ""
+		},
+		{
+			"slug": "deveciler-hani",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "bilinmiyor",
+			"basisKey": "Selimiye Camisi’nin yanındaki Bedesten’in hemen yanında bulunur",
+			"note": ""
+		},
+		{
+			"slug": "dip-baf-mescidi",
+			"builtFrom": 1927,
+			"builtTo": null,
+			"eraSlug": "ingiliz-donem-2",
+			"certainty": "tahmini",
+			"basisKey": "1927’de yeniden yapıldığı tahmin edlir",
+			"note": "Yerinde eski bir cami vardı; 1908'den önce yıkılmıştı."
+		},
+		{
+			"slug": "dizdarkoy-camii",
+			"builtFrom": 1905,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"certainty": "kesin",
+			"basisKey": "Ocak 1905 tarihinde cami mütevellisi Hacı Kamil zamanında yapıldığı kayıtlıdır",
+			"note": ""
+		},
+		{
+			"slug": "dukkanlaronu-camisi",
+			"builtFrom": 1816,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "kesin",
+			"basisKey": "1816 yılında yaptırıldığı kayıtlıdır",
+			"note": ""
+		},
+		{
+			"slug": "elmasli-hamam",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "bilinmiyor",
+			"basisKey": "Asmalı Meydanında bulunur",
+			"note": ""
+		},
+		{
+			"slug": "elye-camii",
+			"builtFrom": 1841,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "belge",
+			"basisKey": "1841 yılına ait muhasebe defterlerinde yer alır",
+			"note": "Yapım tarihi kesin olarak bilinmiyor."
+		},
+		{
+			"slug": "emir-hamami",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "bilinmiyor",
+			"basisKey": "Kıbrıs’taki klasik Osmanlı hamamlarından ayrıldığı belirlendi",
+			"note": ""
+		},
+		{
+			"slug": "ergenekon-camii",
+			"builtFrom": 1905,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"certainty": "tahmini",
+			"basisKey": "1905 Tarihinden sonra yapıldığı tahmin edilmektedir",
+			"note": ""
+		},
+		{
+			"slug": "fota-camii",
+			"builtFrom": 1906,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"certainty": "tahmini",
+			"basisKey": "21.6.1906 tarihinde Evkaf İdaresine başvurulmuş olduğu",
+			"note": ""
+		},
+		{
+			"slug": "galatya-camii",
+			"builtFrom": 1888,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"certainty": "tahmini",
+			"basisKey": "Yapım tarihi XIX. Yüzyılın son çeyreğine denk gelmektedir",
+			"note": ""
+		},
+		{
+			"slug": "gilan-camii",
+			"builtFrom": 1647,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "kesin",
+			"basisKey": "1647 yılında inşa edildiği",
+			"note": "1824 yılında aynı temeller üzerine başka bir cami yaptırılmıştır."
+		},
+		{
+			"slug": "gonyeli-camii",
+			"builtFrom": 1906,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"certainty": "belge",
+			"basisKey": "1906 yılından önce yeni bir cami inşa ettiler",
+			"note": ""
+		},
+		{
+			"slug": "hasan-aga-mescidi",
+			"builtFrom": 1900,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"certainty": "tahmini",
+			"basisKey": "1900/1901 yılında Hasan Ağa tarafından yenilenmiştir",
+			"note": "Mescit, Limasol Kalesi'nin alt katındaki büyük odadan dönüştürülmüştür."
+		},
+		{
+			"slug": "hasan-aga-tekkesi-hamami",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "bilinmiyor",
+			"basisKey": "Turizm broşürlerinde Türk Hamamı adıyla tanıtılır",
+			"note": ""
+		},
+		{
+			"slug": "haydarpaasa-camisi",
+			"builtFrom": 1390,
+			"builtTo": null,
+			"eraSlug": "osmanli-oncesi",
+			"certainty": "tahmini",
+			"basisKey": "XIV. Yüzyılın son yıllarında Güney Fransa’nın Gotik Alevli stilinin",
+			"note": "6 Aralık 1573'te Haydar Ağa tarafından kilise camiye çevrilmiştir."
+		},
+		{
+			"slug": "hidayet-hanim-konagi",
+			"builtFrom": 1900,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"certainty": "kesin",
+			"basisKey": "1900 yılında Kaytazzade ailesinden satın alarak",
+			"note": ""
+		},
+		{
+			"slug": "iplik-pazari-camisi",
+			"builtFrom": 1879,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"certainty": "belge",
+			"basisKey": "Büyük Hamam civarında yer almaktadır",
+			"note": "Kıbrıs'ın son muhassılı Hacı Ahmet Ağa'nın camisidir."
+		},
+		{
+			"slug": "kalavac-camii",
+			"builtFrom": 1900,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"certainty": "belge",
+			"basisKey": "1900 yılına gelindiğinde köylüler, caminin yanına minare amacıyla",
+			"note": ""
+		},
+		{
+			"slug": "kaleburnu-camii",
+			"builtFrom": 1887,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"certainty": "belge",
+			"basisKey": "7.12.1887 tarihli belgede tamir edilmesi gerektiği",
+			"note": ""
+		},
+		{
+			"slug": "kambilli-camii",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "donem",
+			"basisKey": "köyün en eski camisi Osmanlı döneminde yapılmıştır",
+			"note": ""
+		},
+		{
+			"slug": "kanli-mescit",
+			"builtFrom": 1866,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "belge",
+			"basisKey": "1866/67 yılına ait Emlak Tahrir Defterine",
+			"note": "Rivayete göre Osmanlıların Lefkoşa'yı fethi sırasında yapılmıştır."
+		},
+		{
+			"slug": "karababa-mescidi",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "bilinmiyor",
+			"basisKey": "Kutub Baba",
+			"note": ""
+		},
+		{
+			"slug": "kazafana-camii",
+			"builtFrom": 1917,
+			"builtTo": null,
+			"eraSlug": "ingiliz-donem-2",
+			"certainty": "belge",
+			"basisKey": "1917 yılından itibaren “Ömeriye Camisi” olduğu",
+			"note": ""
+		},
+		{
+			"slug": "kemerli-evler",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "donem",
+			"basisKey": "Osmanlı dönemine ait kemerli evlere sıkça rastlanmaktadır",
+			"note": ""
+		},
+		{
+			"slug": "kizil-hamam",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "donem",
+			"basisKey": "klasik Osmanlı dönemi hamamlarından",
+			"note": ""
+		},
+		{
+			"slug": "komikebir-camii",
+			"builtFrom": 1952,
+			"builtTo": null,
+			"eraSlug": "cografya-antalya",
+			"certainty": "tahmini",
+			"basisKey": "11.2.1952 tarihinde eski caminin yıkılıp yenisinin yapılmasına karar verildi",
+			"note": ""
+		},
+		{
+			"slug": "korkut-hamami",
+			"builtFrom": 1895,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"certainty": "belge",
+			"basisKey": "1895 yılı itibarıyla suyunu yanındaki Turunçlu Cami’den aldığı",
+			"note": ""
+		},
+		{
+			"slug": "kosklu-ciftlik",
+			"builtFrom": 1805,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "tahmini",
+			"basisKey": "19. Yüzyılın ilk on yılında bu alana 3 köşk (konak) yaptırılmıştır",
+			"note": ""
+		},
+		{
+			"slug": "kucuk-medrese",
+			"builtFrom": 1579,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "kesin",
+			"basisKey": "1579-80 yılında inşa edilmiştir",
+			"note": "Günümüzde tamamen yıkılmıştır; yalnızca Ali Ruhi Efendi Çeşmesi (1828) günümüze ulaşmıştır."
+		},
+		{
+			"slug": "kumarcilar-hani",
+			"builtFrom": 1680,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "tahmini",
+			"basisKey": "17.Yüzyılın sonlarına doğru inşa edilmiş",
+			"note": "Bugünkü biçimini 1800'lü yıllarının ilk çeyreğinde Fuat Tüccarbaşı yaptırmıştır."
+		},
+		{
+			"slug": "lala-mustafa-pasa-camii",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-oncesi",
+			"certainty": "donem",
+			"basisKey": "Lüzinyan döneminde gotik nizamda yapılmış bir yapıdır",
+			"note": "1 Mayıs 1571 tarihli buyruğa minare eklenerek camiye çevrilmiştir."
+		},
+		{
+			"slug": "lapta-asagi-camii",
+			"builtFrom": 1875,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "belge",
+			"basisKey": "1875 yılına ait arşiv belgesinde",
+			"note": ""
+		},
+		{
+			"slug": "lapta-yukari-camii",
+			"builtFrom": 1888,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"certainty": "belge",
+			"basisKey": "28 Nisan 1888 tarihinde onay verilmiştir",
+			"note": ""
+		},
+		{
+			"slug": "larnaka-kalesi",
+			"builtFrom": 1605,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "kesin",
+			"basisKey": "1605/06 yılında",
+			"note": ""
+		},
+		{
+			"slug": "larnaka-ulu-camii",
+			"builtFrom": 1835,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "kesin",
+			"basisKey": "1835/1836 yılında Seyyit Elhaç Mehmet Ağa tarafından yaptırıldığı",
+			"note": "16. yüzyıla ait bir Latin Kilisesi'nden camiye çevrildiği düşünülür."
+		},
+		{
+			"slug": "lefkara-camii",
+			"builtFrom": 1879,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"certainty": "belge",
+			"basisKey": "1879 yılında Kıbrıs’taki Vakıf malları listesinde yer almaktadır",
+			"note": ""
+		},
+		{
+			"slug": "lefke-evleri",
+			"builtFrom": 1571,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "tahmini",
+			"basisKey": "1571 yılından hemen sonra buraya Türkler yerleştirilmiş",
+			"note": "1900-1938 arasındaki konutlar Osmanlı mimarisini yansıtmaktadır."
+		},
+		{
+			"slug": "limasol-eski-polis-binasi",
+			"builtFrom": 1946,
+			"builtTo": null,
+			"eraSlug": "cografya-antalya",
+			"certainty": "kesin",
+			"basisKey": "1946/47 yılına air Miri Hasan Paşa tarafından",
+			"note": ""
+		},
+		{
+			"slug": "limasol-ulu-camii",
+			"builtFrom": 1906,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"certainty": "kesin",
+			"basisKey": "iki caminin yeni olanı 1906 yılında yapılmadan önce",
+			"note": "Cami, ortaçağa ait St. Katerina Kilisesi'nin üzerine inşa edilmiştir."
+		},
+		{
+			"slug": "limasol-yeni-hamam",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "bilinmiyor",
+			"basisKey": "Büyük Cami yanında eski bir yapıdır",
+			"note": ""
+		},
+		{
+			"slug": "litrangomi-mescidi",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"certainty": "bilinmiyor",
+			"basisKey": "Tuzlalı Abdülhamit (Hacı Hamit) Bey’in yardımlarıyla yapılmaya başlandı",
+			"note": ""
+		},
+		{
+			"slug": "mehmet-bey-ebubekir-hamami",
+			"builtFrom": 1592,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "belge",
+			"basisKey": "6 Kasın 1592 tarihinde",
+			"note": "Belge, kesin yapım tarihinin bilinmediğini açıkça söyler."
+		},
+		{
+			"slug": "monyat-camii",
+			"builtFrom": 1897,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"certainty": "tahmini",
+			"basisKey": "1897-1918 yılları arasında yaptığı hayır işlerinden biridir",
+			"note": ""
+		},
+		{
+			"slug": "mora-camii",
+			"builtFrom": 1909,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"certainty": "kesin",
+			"basisKey": "yerine 1909 yılında yeni bir cami yapıldığı anlaşılır",
+			"note": "Yerinde eski mescit 1888-1901 arasında yapılmıştı."
+		},
+		{
+			"slug": "mustafa-turk-huseyin-kahvehanesi",
+			"builtFrom": 1922,
+			"builtTo": null,
+			"eraSlug": "ingiliz-donem-2",
+			"certainty": "tahmini",
+			"basisKey": "Eylül 1922 tarihli yazıt bulunur",
+			"note": ""
+		},
+		{
+			"slug": "mustafa-zuhtu-efendi-turbesi",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "bilinmiyor",
+			"basisKey": "Lala Mustafa Paşa Cami’sinin avlusunda bulunur",
+			"note": ""
+		},
+		{
+			"slug": "namik-kemal-zindani",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "bilinmiyor",
+			"basisKey": "kesme taştan yapılmış iki katlı bir Osmanlı dönemi yapısıdır",
+			"note": "Namık Kemal 9 Nisan 1873 - 1876 arasında bu zindanda kalmıştır."
+		},
+		{
+			"slug": "novbethane-mescidi",
+			"builtFrom": 1878,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "belge",
+			"basisKey": "15.11.1878 tarihli beratla",
+			"note": ""
+		},
+		{
+			"slug": "omerge-hamami",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "bilinmiyor",
+			"basisKey": "Yapıldığı dönemde “Yeni Hamam” ile “Hamam-ı Cedid” olarak bilinmekteydi",
+			"note": ""
+		},
+		{
+			"slug": "ornuta-haci-hamid-mescidi",
+			"builtFrom": 1901,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"certainty": "kesin",
+			"basisKey": "1901 yılında yaptırıldı",
+			"note": ""
+		},
+		{
+			"slug": "orunda-meclisi",
+			"builtFrom": 1850,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "tahmini",
+			"basisKey": "19. Yüzyılda inşa edildiği düşünülür",
+			"note": "1888 yılı itibarıyla tamir edilmesi gerektiğine dair talep kayıtlıdır."
+		},
+		{
+			"slug": "piskobu-hamami",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "bilinmiyor",
+			"basisKey": "alttan ısıtmalı bir yapıdır",
+			"note": ""
+		},
+		{
+			"slug": "prastyo-camii",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "donem",
+			"basisKey": "1896-1899 yılları arasında yaptığı ve mütevellisinin Hacı Mehmet Kamil Efendi olduğu arşiv belgelerinde kayıtlı olduğu için Osmanlı döneminde yapıldığı anlaşılır",
+			"note": ""
+		},
+		{
+			"slug": "sacakli-ev",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "donem",
+			"basisKey": "Osmanlı tarzı konut olarak geliştir",
+			"note": ""
+		},
+		{
+			"slug": "sam-muftusu-mehmet-omer-efendi-turbesi",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "bilinmiyor",
+			"basisKey": "Namık Kemal meydanı ile Lala Mustafa Paşa Camisi arasındaki türbedir",
+			"note": ""
+		},
+		{
+			"slug": "saman-bahca",
+			"builtFrom": 1918,
+			"builtTo": null,
+			"eraSlug": "ingiliz-donem-2",
+			"certainty": "kesin",
+			"basisKey": "1918-1925 yılları arasında ilk etaptaki evler yapılmıştır",
+			"note": "Evler 1918-1925 arasında yapılmıştır."
+		},
+		{
+			"slug": "sarayonu-camisi",
+			"builtFrom": 1820,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "tahmini",
+			"basisKey": "1820-1824 yıllarında Ali Paşa adına yaptırıldığı öne sürülmüştür",
+			"note": ""
+		},
+		{
+			"slug": "selimiye-ayasofya-camii",
+			"builtFrom": 550,
+			"builtTo": null,
+			"eraSlug": "osmanli-oncesi",
+			"certainty": "tahmini",
+			"basisKey": "M.S. 6. Yüzyılda Bizans döneminde yapılan bir Ortodox Kilisesi kalıntıları üzerine kurulduğu öne sürülür",
+			"note": "9 Eylül 1570'de minare, mihrap ve minber eklenerek camiye çevrilmiştir."
+		},
+		{
+			"slug": "sinan-pasa-camisi",
+			"builtFrom": 1358,
+			"builtTo": null,
+			"eraSlug": "osmanli-oncesi",
+			"certainty": "kesin",
+			"basisKey": "1358-1369 yılları arasında inşa edildiği kaydedilir",
+			"note": ""
+		},
+		{
+			"slug": "somineli-ev",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"certainty": "donem",
+			"basisKey": "İngiliz Sömürge Dönemi kaynaklarında adından",
+			"note": ""
+		},
+		{
+			"slug": "sultan-ii-mahmut-kutuphanesi",
+			"builtFrom": 1829,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "kesin",
+			"basisKey": "1829 yılında Kıbrıs Valisi Ali Ruhi Efendi tarafından yaptırılmıştır",
+			"note": ""
+		},
+		{
+			"slug": "susuz-camii",
+			"builtFrom": 1882,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"certainty": "belge",
+			"basisKey": "1882 yılından önce Mustafa Hüseyin tarafından inşa edilmişti",
+			"note": ""
+		},
+		{
+			"slug": "tabakhane-mescidi",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "bilinmiyor",
+			"basisKey": "Ruznameci Mahmet Efendi tarafından yaptırılmıştır",
+			"note": ""
+		},
+		{
+			"slug": "tahtagala-camisi",
+			"builtFrom": 1827,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "kesin",
+			"basisKey": "18 ocak 1827 tarihinde kurulan vakıf aracılığıyla yapıldı",
+			"note": ""
+		},
+		{
+			"slug": "tandinin-hamami",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "donem",
+			"basisKey": "Klasik Osmanlı mimarisine sahiptir",
+			"note": ""
+		},
+		{
+			"slug": "templos-camii",
+			"builtFrom": 1925,
+			"builtTo": null,
+			"eraSlug": "ingiliz-donem-2",
+			"certainty": "belge",
+			"basisKey": "1925 yılında yapıldığı kayıtlı olduğundan bu tarihten önce yapıldığı düşünülür",
+			"note": ""
+		},
+		{
+			"slug": "tera-camii",
+			"builtFrom": 1901,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"certainty": "belge",
+			"basisKey": "1901 tarihinden önce var olduğu Evkaf kayıtlarından anlaşılmaktadır",
+			"note": ""
+		},
+		{
+			"slug": "tophane-mescidi",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "bilinmiyor",
+			"basisKey": "Tophane Mescidi",
+			"note": ""
+		},
+		{
+			"slug": "turunclu-camisi",
+			"builtFrom": 1824,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "kesin",
+			"basisKey": "1824/1825 yılında Kıbrıs muhassılı Seyyid Mehmet Emin Ağa tarafından yaptırılmıştır",
+			"note": ""
+		},
+		{
+			"slug": "vasilya-camii",
+			"builtFrom": 1571,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "kesin",
+			"basisKey": "1571 yılından sonra bu temeller üzerine Hoca Osman Dede Efendi tarafından bir mescit yapılırken",
+			"note": "1940 yılında üst kısmına ikamet amaçlı bir oda eklenmiştir."
+		},
+		{
+			"slug": "vretcca-camii",
+			"builtFrom": 1905,
+			"builtTo": null,
+			"eraSlug": "ingiliz",
+			"certainty": "kesin",
+			"basisKey": "1905 yılında şimdiki alana cami yapımı başlamıştır",
+			"note": ""
+		},
+		{
+			"slug": "yeni-camii-lefkosa",
+			"builtFrom": 1571,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "kesin",
+			"basisKey": "1571 yılında fethedilince",
+			"note": "M.S. 14. yüzyılda var olan St. Katerin Katedrali kalıntıları üzerine kurulmuştur."
+		},
+		{
+			"slug": "yennagra-camii",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "donem",
+			"basisKey": "Osmanlı dönemine ait çok eski bir cami vardı",
+			"note": ""
+		},
+		{
+			"slug": "yorgoz-camisi",
+			"builtFrom": null,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "bilinmiyor",
+			"basisKey": "Ahmet Beliğ Paşa tarafından yaptırılmıştır",
+			"note": ""
+		},
+		{
+			"slug": "ziya-pasa-camisi",
+			"builtFrom": 1837,
+			"builtTo": null,
+			"eraSlug": "osmanli-ottoman",
+			"certainty": "kesin",
+			"basisKey": "İlk olarak 1837 yılında yapılmış",
+			"note": "1862/1863 yılında Ziya Paşa adına yeniden düzenlenmiştir."
+		}
+	]
+}

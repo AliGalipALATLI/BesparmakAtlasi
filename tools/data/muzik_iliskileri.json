@@ -1,0 +1,57 @@
+{
+	"source": "Muzik/Kibrisin_Hafizasi_son veri.docx — “İlişkilendirilen Mekân / Eser” sütunu (TÜBİTAK 2204-A “Kıbrıs'ın Hafızası” proje raporu, sınıflandırılmış veri tablosu)",
+	"note": "Her kayıt için docx'teki mekân adı, uygulamadaki en yakın mekân/eser kayıtlarına karşılıklandırılmıştır. Bir ad karşılık bulamayan kayıtta liste boş bırakılır.",
+	"tracks": {
+		"hanaylar-yaptirdim": {
+			"places": [],
+			"works": ["limasol-eski-polis-binasi", "limasol-ulu-camii"]
+		},
+		"lokumcu-omer-agidi": {
+			"places": [
+				"sarayonu",
+				"sarayonu-camii",
+				"sarayonu-meydani",
+				"buyuk-han",
+				"kumarcilar-hani",
+				"deveciler-hani"
+			],
+			"works": ["sarayonu-camisi", "buyuk-medrese", "buyuk-hamam-lefkosa"]
+		},
+		"nazim-bey-agidi": {
+			"places": ["degirmenlik", "akincilar", "inonu", "alanici", "korkuteli"],
+			"works": ["degirmenlik-hukumet-konagi"]
+		},
+		"magusa-limani": {
+			"places": [
+				"magusa-sancak-kalesi",
+				"tabakhane-mescidi",
+				"minia-kibris-muzesi",
+				"akdogan-kutuphanesi"
+			],
+			"works": ["namik-kemal-zindani", "kizil-hamam"]
+		},
+		"leymosun-dedikleri": {
+			"places": [],
+			"works": ["limasol-ulu-camii", "limasol-yeni-hamam", "limasol-eski-polis-binasi"]
+		},
+		"vaporum-uc-borulu": {
+			"places": [
+				"girne-eski-limani",
+				"girne-antik-limani",
+				"girne-kalesi",
+				"alsancak-limani",
+				"akdeniz-limani",
+				"iskele-limani"
+			],
+			"works": []
+		},
+		"istanbul-dedikleri": {
+			"places": [
+				"kibris-turk-maarif-vakfi",
+				"kibris-turk-tarih-kurumu",
+				"bandabuliya-lefkosa"
+			],
+			"works": ["sultan-ii-mahmut-kutuphanesi"]
+		}
+	}
+}

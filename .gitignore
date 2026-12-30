@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# IDE ve editörler
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.user
+*.user.*
+
+# Node
+node_modules/
+npm-debug.log*
+package-lock.json
+
+# Platform
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Veri ve paketler
+*.db
+*.sqlite
+*.mbtiles
+assets/map/tiles/
+tools/data/osm_cyprus-parts/
+tools/data/*.backup.json
+
+# İçerik üretim araçlarının geçici dosyaları
+tools/.cache/
+tools/__pycache__/
+tools/*.backup.json
+tools/research_report.txt

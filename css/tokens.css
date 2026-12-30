@@ -1,0 +1,85 @@
+/**
+ * Tasarım belirteçleri (design tokens).
+ *
+ * Palet: **kırmızı + beyaz + turkuaz**.
+ *   - Vurgu rengi kırmızı (butonlar, etkin durumlar, harita vurguları)
+ *   - İkincil renk turkuaz (ikincil eylemler, deniz, aktif şerit)
+ *   - Yüzeyler saf beyaz; nötr tonlar açık gri tutulur
+ *
+ * **Gradyan kullanılmaz**: her zemin düz renktir.
+ *
+ * Renkler tüm dosyalarda yalnızca bu belirteçlerle paylaşılır; bileşenler
+ * kendi renklerini buradan okur.
+ */
+
+:root {
+	/* Vurgu — kırmızı */
+	--color-accent: #dc2626;
+	--color-accent-dark: #991b1b;
+	--color-accent-light: #ef4444;
+	--color-accent-soft: #fee2e2;
+
+	/* İkincil — turkuaz */
+	--color-secondary: #0f766e;
+	--color-secondary-light: #14b8a6;
+	--color-secondary-soft: #ccfbf1;
+
+	/* Uyarı alt tonu — turuncu (bölünme, etkin uyarılar) */
+	--color-pink: #ea580c;
+	--color-pink-light: #f97316;
+
+	--color-blue: #0369a1;
+	--color-green: #15803d;
+
+	/* Yüzeyler */
+	--surface-page: #f4f6f8;
+	--surface-panel: #ffffff;
+	--surface-raised: #ffffff;
+	--surface-border: #e2e8f0;
+	--surface-muted: #f1f5f9;
+	--surface-inverse: #1f2937;
+
+	/* Üst çubuk ve alt şerit */
+	--surface-topbar: #991b1b;
+	--surface-bottombar: #ffffff;
+	--accent-bar: #0f766e;
+
+	/* Metin */
+	--text-primary: #1f2937;
+	--text-secondary: #475569;
+	--text-muted: #64748b;
+	--text-on-accent: #ffffff;
+	--text-on-dark: rgba(255, 255, 255, 0.94);
+
+	/* Durum */
+	--danger: #b91c1c;
+
+	/* Ölçüler */
+	--radius-sm: 6px;
+	--radius-md: 12px;
+	--radius-lg: 18px;
+	--radius-pill: 999px;
+
+	--space-1: 4px;
+	--space-2: 6px;
+	--space-3: 10px;
+	--space-4: 14px;
+	--space-5: 20px;
+
+	--topbar-height: 56px;
+	--drawer-width: 380px;
+	--rail-height: 52px;
+
+	/* Zaman çizelgesi şeridi */
+	--rail-track: #e2e8f0;
+	--rail-tick: #14b8a6;
+
+	--font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+
+	--shadow-panel: 0 10px 30px rgb(15 23 42 / 16%);
+	--shadow-control: 0 2px 8px rgb(15 23 42 / 18%);
+	--shadow-accent: 0 6px 18px rgb(185 28 28 / 28%);
+
+	--transition-fast: 120ms ease;
+	--transition-drawer: 180ms cubic-bezier(0.455, 0.03, 0.515, 0.955);
+}

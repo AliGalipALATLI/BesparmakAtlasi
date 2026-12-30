@@ -1,0 +1,56 @@
+[
+	{
+		"prompt": "Selimiye Camii hangi ilçede yer alır?",
+		"options": ["Lefkoşa", "Girne", "Larnaka", "Mağusa"],
+		"answerIndex": 0,
+		"explanation": "Selimiye Camii, Lefkoşa'nın merkezinde ana cadde üzerindedir.",
+		"placeSlug": "selimiye-camii",
+		"eraSlug": "osmanli-ottoman",
+		"order": 1
+	},
+	{
+		"prompt": "Büyük Han hangi dönemde Lefkoşa'nın tarihî çarşısının merkezinde yer almıştır?",
+		"options": ["Osmanlı Dönemi", "İngiliz Yönetimi", "1950'ler–1974", "Günümüz"],
+		"answerIndex": 0,
+		"explanation": "Büyük Han, Osmanlı döneminde Lefkoşa'nın kervansaray ve ticaret merkezi olarak işlev gördü.",
+		"placeSlug": "buyuk-han",
+		"eraSlug": "osmanli-ottoman",
+		"order": 2
+	},
+	{
+		"prompt": "Hala Sultan Tekke hangi yıllar arasında inşa edilmiştir?",
+		"options": ["1820–1830", "1945–1955", "1969–1971", "1983–1990"],
+		"answerIndex": 2,
+		"explanation": "Larnaka Tuz Gölü kıyısındaki Hala Sultan Tekke 1969-1971 yıllarında inşa edilmiştir.",
+		"placeSlug": "hala-sultan-tekke",
+		"eraSlug": "cografya-antalya",
+		"order": 3
+	},
+	{
+		"prompt": "Adanın fiilî olarak ikiye ayrılması hangi yılda gerçekleşmiştir?",
+		"options": ["1878", "1960", "1974", "1983"],
+		"answerIndex": 2,
+		"explanation": "1974, proje zaman çizelgesinde 'Bölünme ve Yeni Dönem'in başlangıcıdır.",
+		"placeSlug": "",
+		"eraSlug": "bolunme-1974",
+		"order": 4
+	},
+	{
+		"prompt": "Girne Kalesi hangi ilçedeki tarihî merkezde yer alır?",
+		"options": ["Lefkoşa", "Girne", "Lefke", "İskele"],
+		"answerIndex": 1,
+		"explanation": "Girne Kalesi, Girne'nin tarihî merkezinde limana yakın konumdadır.",
+		"placeSlug": "girne-kalesi",
+		"eraSlug": "osmanli-oncesi",
+		"order": 5
+	},
+	{
+		"prompt": "Mevlevî geleneğine ait tarihî tekke hangi yerde bulunur?",
+		"options": ["Girne Tekke (Girne)", "Büyük Han (Lefkoşa)", "Lefke Sarayı (Lefke)", "Salamis (Mağusa)"],
+		"answerIndex": 0,
+		"explanation": "Girne Tekke, Mevlevî geleneğinin Kıbrıs'taki temsilidir.",
+		"placeSlug": "girne-tekke",
+		"eraSlug": "osmanli-ottoman",
+		"order": 6
+	}
+]
